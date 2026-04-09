@@ -1,3 +1,5 @@
+// ─── Existing Crop Types ───
+
 export interface Range {
   min: number;
   max: number;
@@ -67,6 +69,8 @@ export interface CropsData {
   dutchBucket: Crop[];
 }
 
+// ─── Checklist Types ───
+
 export interface ChecklistItem {
   id: string;
   task: string;
@@ -82,6 +86,8 @@ export interface ChecklistData {
   monthly: ChecklistItem[];
 }
 
+// ─── Troubleshooting Types ───
+
 export interface TroubleshootItem {
   id: string;
   problem: string;
@@ -90,6 +96,8 @@ export interface TroubleshootItem {
   system: string;
   severity: 'high' | 'medium' | 'low';
 }
+
+// ─── SOP Types ───
 
 export interface SOPSection {
   title: string;
@@ -103,6 +111,8 @@ export interface SOP {
   estimatedTime: string;
   sections: SOPSection[];
 }
+
+// ─── Quick Reference Types ───
 
 export interface SystemParams {
   name: string;
@@ -164,4 +174,145 @@ export interface QuickReferenceData {
     steps: string[];
   };
   revenueChannels: RevenueChannel[];
+}
+
+// ─── Setup Management Types ───
+
+export type SetupType = 'NFT' | 'DFT' | 'Dutch Bucket' | 'Kratky' | 'Aeroponics' | 'Wick';
+export type SetupStatus = 'active' | 'archived';
+
+export interface Setup {
+  id: string;
+  name: string;
+  type: SetupType;
+  capacity: number;
+  location: string;
+  startDate: string;
+  waterVolume: string;
+  notes: string;
+  status: SetupStatus;
+  activePlants: number;
+  imageUrl: string | null;
+}
+
+// ─── Plant Batch Types ───
+
+export type GrowthStage = 'germination' | 'seedling' | 'vegetative' | 'flowering' | 'fruiting' | 'harvest-ready';
+export type PlantStatus = 'active' | 'harvested' | 'failed' | 'discarded';
+
+export interface PlantBatch {
+  id: string;
+  cropId: string;
+  cropName: string;
+  setupId: string;
+  setupName: string;
+  quantity: number;
+  plantingDate: string;
+  expectedHarvestDate: string;
+  growthStage: GrowthStage;
+  status: PlantStatus;
+  notes: string;
+  daysToHarvest: number;
+}
+
+// ─── Inventory Types ───
+
+export type InventoryCategory = 'seeds' | 'media' | 'nutrients' | 'equipment' | 'packaging' | 'other';
+
+export interface InventoryItem {
+  id: string;
+  name: string;
+  category: InventoryCategory;
+  currentQuantity: number;
+  unit: string;
+  minimumStock: number;
+  lastRestocked: string;
+  isLowStock: boolean;
+  notes: string;
+}
+
+// ─── Daily Task Types ───
+
+export type TaskStatus = 'pending' | 'done' | 'skipped' | 'delayed';
+
+export interface DailyTask {
+  id: string;
+  setupId: string;
+  setupName: string;
+  task: string;
+  category: string;
+  status: TaskStatus;
+  dueTime: string;
+  estimatedMinutes: number;
+}
+
+// ─── Notification Types ───
+
+export type NotificationType = 'harvest' | 'low-stock' | 'checklist' | 'measurement' | 'maintenance' | 'alert';
+
+export interface AppNotification {
+  id: string;
+  type: NotificationType;
+  title: string;
+  message: string;
+  timestamp: string;
+  read: boolean;
+  actionRoute?: string;
+  actionParams?: Record<string, string>;
+}
+
+// ─── User Profile Types ───
+
+export interface UserProfile {
+  id: string;
+  name: string;
+  farmName: string;
+  location: string;
+  email: string;
+  avatarUrl: string | null;
+  setupCount: number;
+  activeCrops: number;
+  memberSince: string;
+  preferences: {
+    notifications: boolean;
+    dailyReminder: string;
+    measurementUnit: 'metric' | 'imperial';
+    theme: 'dark' | 'light';
+  };
+}
+
+// ─── Dashboard Types ───
+
+export interface DashboardStats {
+  activeSetups: number;
+  activePlantBatches: number;
+  cropsNearHarvest: number;
+  lowStockItems: number;
+  taskCompletionRate: number;
+  todayTasksTotal: number;
+  todayTasksDone: number;
+}
+
+export interface DashboardData {
+  stats: DashboardStats;
+  recentActivity: {
+    id: string;
+    action: string;
+    detail: string;
+    timestamp: string;
+    icon: string;
+  }[];
+  upcomingHarvests: {
+    id: string;
+    cropName: string;
+    setupName: string;
+    daysUntilHarvest: number;
+    quantity: number;
+  }[];
+  alerts: {
+    id: string;
+    type: 'warning' | 'danger' | 'info';
+    message: string;
+    timestamp: string;
+  }[];
 }

@@ -1,0 +1,167 @@
+[
+  {
+    "id": "inv-001",
+    "name": "Kangkong Seeds",
+    "category": "seeds",
+    "currentQuantity": 250,
+    "unit": "seeds",
+    "minimumStock": 100,
+    "lastRestocked": "2026-03-01",
+    "isLowStock": false,
+    "notes": "East-West Seed brand. Good germination rate ~90%."
+  },
+  {
+    "id": "inv-002",
+    "name": "Pechay Seeds",
+    "category": "seeds",
+    "currentQuantity": 180,
+    "unit": "seeds",
+    "minimumStock": 100,
+    "lastRestocked": "2026-03-01",
+    "isLowStock": false,
+    "notes": "Shanghai variety. 85% germination rate."
+  },
+  {
+    "id": "inv-003",
+    "name": "Lettuce Seeds (Mixed)",
+    "category": "seeds",
+    "currentQuantity": 45,
+    "unit": "seeds",
+    "minimumStock": 100,
+    "lastRestocked": "2026-02-15",
+    "isLowStock": true,
+    "notes": "Green coral + red romaine mix. Running low, need restock."
+  },
+  {
+    "id": "inv-004",
+    "name": "Tomato Seeds",
+    "category": "seeds",
+    "currentQuantity": 30,
+    "unit": "seeds",
+    "minimumStock": 20,
+    "lastRestocked": "2026-02-01",
+    "isLowStock": false,
+    "notes": "Cherry tomato variety from Ramgo."
+  },
+  {
+    "id": "inv-005",
+    "name": "Rockwool Cubes (1 inch)",
+    "category": "media",
+    "currentQuantity": 80,
+    "unit": "cubes",
+    "minimumStock": 100,
+    "lastRestocked": "2026-03-10",
+    "isLowStock": true,
+    "notes": "Grodan brand. Need to reorder before next germination cycle."
+  },
+  {
+    "id": "inv-006",
+    "name": "Hydroton (Clay Pebbles)",
+    "category": "media",
+    "currentQuantity": 15,
+    "unit": "liters",
+    "minimumStock": 10,
+    "lastRestocked": "2026-02-20",
+    "isLowStock": false,
+    "notes": "Used for Dutch Bucket fill. Can be cleaned and reused."
+  },
+  {
+    "id": "inv-007",
+    "name": "Nutrient Solution A",
+    "category": "nutrients",
+    "currentQuantity": 2.5,
+    "unit": "liters",
+    "minimumStock": 2,
+    "lastRestocked": "2026-03-15",
+    "isLowStock": false,
+    "notes": "Snap Hydroponics A. Mix 1:1 with Solution B."
+  },
+  {
+    "id": "inv-008",
+    "name": "Nutrient Solution B",
+    "category": "nutrients",
+    "currentQuantity": 1.8,
+    "unit": "liters",
+    "minimumStock": 2,
+    "lastRestocked": "2026-03-15",
+    "isLowStock": true,
+    "notes": "Snap Hydroponics B. Running lower than A, restock soon."
+  },
+  {
+    "id": "inv-009",
+    "name": "pH Down (Phosphoric Acid)",
+    "category": "nutrients",
+    "currentQuantity": 500,
+    "unit": "ml",
+    "minimumStock": 250,
+    "lastRestocked": "2026-03-01",
+    "isLowStock": false,
+    "notes": "General Hydroponics brand. Use sparingly, 1ml per 10L."
+  },
+  {
+    "id": "inv-010",
+    "name": "Net Cups (2 inch)",
+    "category": "equipment",
+    "currentQuantity": 35,
+    "unit": "pieces",
+    "minimumStock": 50,
+    "lastRestocked": "2026-02-20",
+    "isLowStock": true,
+    "notes": "Black plastic. For NFT and DFT systems."
+  },
+  {
+    "id": "inv-011",
+    "name": "Submersible Pump (25W)",
+    "category": "equipment",
+    "currentQuantity": 2,
+    "unit": "pieces",
+    "minimumStock": 1,
+    "lastRestocked": "2026-01-15",
+    "isLowStock": false,
+    "notes": "Spare pumps. One in use on NFT Channel A, one backup."
+  },
+  {
+    "id": "inv-012",
+    "name": "Plastic Bags (Clear)",
+    "category": "packaging",
+    "currentQuantity": 150,
+    "unit": "pieces",
+    "minimumStock": 100,
+    "lastRestocked": "2026-03-20",
+    "isLowStock": false,
+    "notes": "For retail packaging. 8x12 inch size with holes."
+  },
+  {
+    "id": "inv-013",
+    "name": "Drip Emitters (4 LPH)",
+    "category": "equipment",
+    "currentQuantity": 8,
+    "unit": "pieces",
+    "minimumStock": 10,
+    "lastRestocked": "2026-02-01",
+    "isLowStock": true,
+    "notes": "For Dutch Bucket drip lines. Need extras for Row 2 expansion."
+  },
+  {
+    "id": "inv-014",
+    "name": "Coco Coir",
+    "category": "media",
+    "currentQuantity": 20,
+    "unit": "liters",
+    "minimumStock": 15,
+    "lastRestocked": "2026-03-10",
+    "isLowStock": false,
+    "notes": "Pre-washed, buffered. Mixed with perlite for Dutch Buckets."
+  },
+  {
+    "id": "inv-015",
+    "name": "pH Test Kit Refills",
+    "category": "equipment",
+    "currentQuantity": 1,
+    "unit": "bottles",
+    "minimumStock": 2,
+    "lastRestocked": "2026-02-15",
+    "isLowStock": true,
+    "notes": "Liquid pH test solution. Enough for ~30 more tests."
+  }
+]

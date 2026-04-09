@@ -1,0 +1,17 @@
+{
+  "id": "user-001",
+  "name": "Kairus Tecson",
+  "farmName": "Real Solutions Hydroponics",
+  "location": "San Luis, Batangas",
+  "email": "kairus@realsolutions.ph",
+  "avatarUrl": null,
+  "setupCount": 5,
+  "activeCrops": 10,
+  "memberSince": "2026-01-10",
+  "preferences": {
+    "notifications": true,
+    "dailyReminder": "06:00",
+    "measurementUnit": "metric",
+    "theme": "dark"
+  }
+}

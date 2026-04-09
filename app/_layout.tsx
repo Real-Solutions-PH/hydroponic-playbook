@@ -1,7 +1,6 @@
 import '../global.css';
 import { Stack } from 'expo-router';
 import { StatusBar } from 'expo-status-bar';
-import { Colors } from '../constants/theme';
 
 export default function RootLayout() {
   return (
@@ -14,20 +13,14 @@ export default function RootLayout() {
         }}
       >
         <Stack.Screen name="(tabs)" options={{ headerShown: false }} />
-        <Stack.Screen
-          name="crop/[id]"
-          options={{
-            title: 'Crop Details',
-            presentation: 'card',
-          }}
-        />
-        <Stack.Screen
-          name="sop/[id]"
-          options={{
-            title: 'Procedure',
-            presentation: 'card',
-          }}
-        />
+        <Stack.Screen name="crop/[id]" options={{ title: 'Crop Details', presentation: 'card' }} />
+        <Stack.Screen name="sop/[id]" options={{ title: 'Procedure', presentation: 'card' }} />
+        <Stack.Screen name="setup/[id]" options={{ title: 'Setup Details', presentation: 'card' }} />
+        <Stack.Screen name="procedures" options={{ title: 'SOPs', presentation: 'card' }} />
+        <Stack.Screen name="troubleshoot" options={{ title: 'Troubleshooting', presentation: 'card' }} />
+        <Stack.Screen name="reference" options={{ title: 'Quick Reference', presentation: 'card' }} />
+        <Stack.Screen name="notifications" options={{ title: 'Notifications', presentation: 'card' }} />
+        <Stack.Screen name="profile" options={{ title: 'Profile', presentation: 'card' }} />
       </Stack>
     </>
   );

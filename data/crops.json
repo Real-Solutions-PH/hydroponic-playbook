@@ -6,7 +6,7 @@
       "altName": "Water Spinach",
       "system": "NFT",
       "icon": "leaf",
-      "image": null,
+      "image": "/assets/crops/kangkong_crop.png",
       "recommendedSystems": [
         "NFT",
         "DWC",
@@ -141,7 +141,7 @@
       "altName": "Bok Choy",
       "system": "NFT",
       "icon": "leaf",
-      "image": null,
+      "image": "/assets/crops/pechay_crop.png",
       "recommendedSystems": [
         "NFT",
         "DWC",
@@ -276,7 +276,7 @@
       "altName": "Mustasa",
       "system": "NFT",
       "icon": "leaf",
-      "image": null,
+      "image": "/assets/crops/mustard_greens_crop.png",
       "recommendedSystems": [
         "NFT",
         "DWC",
@@ -408,7 +408,7 @@
       "altName": "Salanova / Red Looseleaf / Batavia",
       "system": "NFT",
       "icon": "leaf",
-      "image": null,
+      "image": "/assets/crops/lettuce_crop.png",
       "recommendedSystems": [
         "NFT",
         "DWC",
@@ -554,7 +554,7 @@
       "altName": "Talbos ng Kamote",
       "system": "NFT",
       "icon": "leaf",
-      "image": null,
+      "image": "/assets/crops/sweet_potato_tops_crop.png",
       "recommendedSystems": [
         "NFT",
         "DWC"
@@ -674,7 +674,7 @@
       "altName": "Thai Basil / Sweet Basil",
       "system": "NFT",
       "icon": "leaf",
-      "image": null,
+      "image": "/assets/crops/basil_crop.png",
       "recommendedSystems": [
         "NFT",
         "DWC",
@@ -809,7 +809,7 @@
       "altName": "Screwpine",
       "system": "NFT",
       "icon": "leaf",
-      "image": null,
+      "image": "/assets/crops/pandan_crop.png",
       "recommendedSystems": [
         "NFT",
         "DWC",
@@ -932,7 +932,7 @@
       "altName": "Heat-Set Varieties",
       "system": "Dutch Bucket",
       "icon": "nutrition",
-      "image": null,
+      "image": "/assets/crops/tomatoes_crop.png",
       "recommendedSystems": [
         "Dutch Bucket",
         "DWC",
@@ -1095,7 +1095,7 @@
       "altName": "Talong",
       "system": "Dutch Bucket",
       "icon": "nutrition",
-      "image": null,
+      "image": "/assets/crops/eggplant_crop.png",
       "recommendedSystems": [
         "Dutch Bucket",
         "DWC",
@@ -1250,7 +1250,7 @@
       "altName": "Sili Labuyo / Sili Mahaba",
       "system": "Dutch Bucket",
       "icon": "nutrition",
-      "image": null,
+      "image": "/assets/crops/hot_peppers_crop.png",
       "recommendedSystems": [
         "Dutch Bucket",
         "DWC",
@@ -1394,7 +1394,7 @@
       "altName": "Sweet Pepper",
       "system": "Dutch Bucket",
       "icon": "nutrition",
-      "image": null,
+      "image": "/assets/crops/bell_peppers_crop.png",
       "recommendedSystems": [
         "Dutch Bucket",
         "DWC",
@@ -1548,7 +1548,7 @@
       "altName": "Pipino",
       "system": "Dutch Bucket",
       "icon": "nutrition",
-      "image": null,
+      "image": "/assets/crops/cucumbers_crop.png",
       "recommendedSystems": [
         "Dutch Bucket",
         "DWC",
@@ -1700,7 +1700,7 @@
       "altName": "Bitter Gourd",
       "system": "Dutch Bucket",
       "icon": "nutrition",
-      "image": null,
+      "image": "/assets/crops/ampalaya_crop.png",
       "recommendedSystems": [
         "Dutch Bucket",
         "Ebb and Flow"
@@ -1844,7 +1844,7 @@
       "altName": "String Beans / Yard-Long Beans",
       "system": "Dutch Bucket",
       "icon": "nutrition",
-      "image": null,
+      "image": "/assets/crops/sitaw_crop.png",
       "recommendedSystems": [
         "Dutch Bucket",
         "Ebb and Flow",

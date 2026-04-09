@@ -1,0 +1,87 @@
+[
+  {
+    "id": "notif-001",
+    "type": "harvest",
+    "title": "Harvest Ready",
+    "message": "Kangkong batch (30 plants) in Main NFT Channel A is ready for harvest.",
+    "timestamp": "2026-04-09T06:00:00Z",
+    "read": false,
+    "actionRoute": "/plant-batch/batch-001"
+  },
+  {
+    "id": "notif-002",
+    "type": "harvest",
+    "title": "Harvest Ready",
+    "message": "Basil batch (8 plants) in Kratky Herb Station is ready for first trim.",
+    "timestamp": "2026-04-09T06:00:00Z",
+    "read": false,
+    "actionRoute": "/plant-batch/batch-006"
+  },
+  {
+    "id": "notif-003",
+    "type": "low-stock",
+    "title": "Low Stock Alert",
+    "message": "Nutrient Solution B is below minimum (1.8L remaining, 2L min). Restock soon.",
+    "timestamp": "2026-04-09T06:00:00Z",
+    "read": false,
+    "actionRoute": "/inventory"
+  },
+  {
+    "id": "notif-004",
+    "type": "low-stock",
+    "title": "Low Stock Alert",
+    "message": "Lettuce Seeds (Mixed) — only 45 remaining. Minimum stock is 100.",
+    "timestamp": "2026-04-08T06:00:00Z",
+    "read": true,
+    "actionRoute": "/inventory"
+  },
+  {
+    "id": "notif-005",
+    "type": "checklist",
+    "title": "Daily Checklist",
+    "message": "You have 15 tasks for today. Start with water level checks across all setups.",
+    "timestamp": "2026-04-09T06:00:00Z",
+    "read": false,
+    "actionRoute": "/(tabs)/checklist"
+  },
+  {
+    "id": "notif-006",
+    "type": "measurement",
+    "title": "pH Check Reminder",
+    "message": "Time to measure pH across all active setups. Last check was 24h ago.",
+    "timestamp": "2026-04-09T06:30:00Z",
+    "read": false
+  },
+  {
+    "id": "notif-007",
+    "type": "maintenance",
+    "title": "Weekly Maintenance Due",
+    "message": "Dutch Bucket Row 1 emitters need cleaning. Last cleaned 8 days ago.",
+    "timestamp": "2026-04-08T06:00:00Z",
+    "read": true
+  },
+  {
+    "id": "notif-008",
+    "type": "alert",
+    "title": "Pump Check Required",
+    "message": "NFT Channel A pump running continuously for 72h. Inspect and reset timer.",
+    "timestamp": "2026-04-07T15:00:00Z",
+    "read": true
+  },
+  {
+    "id": "notif-009",
+    "type": "low-stock",
+    "title": "Low Stock Alert",
+    "message": "Rockwool cubes down to 80 pieces (min: 100). Order before next germination.",
+    "timestamp": "2026-04-07T06:00:00Z",
+    "read": true
+  },
+  {
+    "id": "notif-010",
+    "type": "harvest",
+    "title": "Upcoming Harvest",
+    "message": "Pechay batch (24 plants) expected harvest in 10 days. Plan your deliveries.",
+    "timestamp": "2026-04-06T06:00:00Z",
+    "read": true
+  }
+]

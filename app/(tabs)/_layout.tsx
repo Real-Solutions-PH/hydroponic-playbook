@@ -26,50 +26,45 @@ export default function TabLayout() {
       <Tabs.Screen
         name="index"
         options={{
-          title: 'Crops',
-          headerTitle: 'Crop Database',
+          title: 'Home',
           tabBarIcon: ({ color, focused }) => (
-            <Ionicons name={focused ? "leaf" : "leaf-outline"} size={22} color={color} />
+            <Ionicons name={focused ? 'home' : 'home-outline'} size={22} color={color} />
+          ),
+        }}
+      />
+      <Tabs.Screen
+        name="setups"
+        options={{
+          title: 'Setups',
+          tabBarIcon: ({ color, focused }) => (
+            <Ionicons name={focused ? 'grid' : 'grid-outline'} size={22} color={color} />
+          ),
+        }}
+      />
+      <Tabs.Screen
+        name="crops"
+        options={{
+          title: 'Crops',
+          tabBarIcon: ({ color, focused }) => (
+            <Ionicons name={focused ? 'leaf' : 'leaf-outline'} size={22} color={color} />
           ),
         }}
       />
       <Tabs.Screen
         name="checklist"
         options={{
-          title: 'Checklist',
-          headerTitle: 'Daily Checklist',
+          title: 'Tasks',
           tabBarIcon: ({ color, focused }) => (
-            <Ionicons name={focused ? "checkbox" : "checkbox-outline"} size={22} color={color} />
+            <Ionicons name={focused ? 'checkbox' : 'checkbox-outline'} size={22} color={color} />
           ),
         }}
       />
       <Tabs.Screen
-        name="procedures"
+        name="inventory"
         options={{
-          title: 'SOPs',
-          headerTitle: 'Procedures',
+          title: 'Inventory',
           tabBarIcon: ({ color, focused }) => (
-            <Ionicons name={focused ? "list" : "list-outline"} size={22} color={color} />
-          ),
-        }}
-      />
-      <Tabs.Screen
-        name="troubleshoot"
-        options={{
-          title: 'Fix',
-          headerTitle: 'Troubleshooting',
-          tabBarIcon: ({ color, focused }) => (
-            <Ionicons name={focused ? "build" : "build-outline"} size={22} color={color} />
-          ),
-        }}
-      />
-      <Tabs.Screen
-        name="reference"
-        options={{
-          title: 'Reference',
-          headerTitle: 'Quick Reference',
-          tabBarIcon: ({ color, focused }) => (
-            <Ionicons name={focused ? "book" : "book-outline"} size={22} color={color} />
+            <Ionicons name={focused ? 'cube' : 'cube-outline'} size={22} color={color} />
           ),
         }}
       />

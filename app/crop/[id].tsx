@@ -6,11 +6,7 @@ import { GradientBackground } from '../../components/GradientBackground';
 import { Card } from '../../components/Card';
 import { InfoGrid } from '../../components/InfoRow';
 import { SystemBadge, Badge } from '../../components/Badge';
-import type { Crop, CropsData } from '../../types/data';
-import cropsData from '../../data/crops.json';
-
-const typedCrops = cropsData as CropsData;
-const allCrops: Crop[] = [...typedCrops.nft, ...typedCrops.dutchBucket];
+import { useCrop } from '../../hooks/useCrops';
 
 interface StatCardProps {
   icon: keyof typeof Ionicons.glyphMap;
@@ -31,7 +27,17 @@ function StatCard({ icon, label, value, color = Colors.primaryLight }: StatCardP
 
 export default function CropDetailScreen() {
   const { id } = useLocalSearchParams<{ id: string }>();
-  const crop = allCrops.find((c) => c.id === id);
+  const { crop, loading } = useCrop(id);
+
+  if (loading) {
+    return (
+      <GradientBackground>
+        <View style={styles.center}>
+          <Text style={{ color: Colors.textMuted }}>Loading...</Text>
+        </View>
+      </GradientBackground>
+    );
+  }
 
   if (!crop) {
     return (

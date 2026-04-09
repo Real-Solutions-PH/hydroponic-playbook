@@ -1,354 +1,313 @@
-import { useState, useMemo } from 'react';
-import { View, Text, FlatList, StyleSheet, Pressable, Image } from 'react-native';
+import { View, Text, ScrollView, StyleSheet, Pressable } from 'react-native';
 import { useRouter } from 'expo-router';
 import { Ionicons } from '@expo/vector-icons';
 import { Colors, FontSize, Spacing, BorderRadius } from '../../constants/theme';
 import { GradientBackground } from '../../components/GradientBackground';
-import { SearchBar } from '../../components/SearchBar';
-import type { Crop, CropsData } from '../../types/data';
-import cropsData from '../../data/crops.json';
+import { useDashboard } from '../../hooks/useDashboard';
+import { useNotifications } from '../../hooks/useNotifications';
+import { useUserProfile } from '../../hooks/useUserProfile';
 
-const typedCrops = cropsData as CropsData;
-const allCrops: Crop[] = [...typedCrops.nft, ...typedCrops.dutchBucket];
-
-const FILTERS = ['All', 'NFT', 'Dutch Bucket'] as const;
-
-interface CropCardProps {
-  crop: Crop;
-  onPress: () => void;
-}
-
-function CropCard({ crop, onPress }: CropCardProps) {
-  const systemColor = crop.system === 'NFT' ? Colors.nft : Colors.dutchBucket;
-  const systemBg = crop.system === 'NFT' ? Colors.nftLight : Colors.dutchBucketLight;
-
+function StatCard({ icon, label, value, color }: { icon: string; label: string; value: string | number; color: string }) {
   return (
-    <Pressable
-      onPress={onPress}
-      style={({ pressed }) => [styles.card, pressed && styles.cardPressed]}
-    >
-      {/* Image Area */}
-      <View style={styles.imageContainer}>
-        {crop.image ? (
-          <Image source={{ uri: crop.image }} style={styles.cropImage} resizeMode="cover" />
-        ) : (
-          <View style={styles.imagePlaceholder}>
-            <Ionicons
-              name={crop.system === 'NFT' ? 'leaf' : 'nutrition'}
-              size={48}
-              color={systemColor}
-            />
-          </View>
-        )}
-        {/* System badge overlay */}
-        <View style={[styles.systemOverlay, { backgroundColor: systemBg }]}>
-          <Ionicons
-            name={crop.system === 'NFT' ? 'leaf' : 'nutrition'}
-            size={12}
-            color={systemColor}
-          />
-          <Text style={[styles.systemOverlayText, { color: systemColor }]}>{crop.system}</Text>
-        </View>
-        {/* Arrow button overlay */}
-        <Pressable style={styles.arrowOverlay}>
-          <Ionicons name="arrow-forward" size={18} color="#fff" />
-        </Pressable>
+    <View style={styles.statCard}>
+      <View style={[styles.statIcon, { backgroundColor: color + '26' }]}>
+        <Ionicons name={icon as any} size={20} color={color} />
       </View>
-
-      {/* Title Section */}
-      <View style={styles.cardBody}>
-        <Text style={styles.cardTitle}>{crop.name}</Text>
-        <Text style={styles.cardSubtitle}>{crop.altName}</Text>
-
-        {/* Stats Row */}
-        <View style={styles.statsRow}>
-          <View style={styles.statChip}>
-            <Ionicons name="water-outline" size={12} color={Colors.info} />
-            <Text style={styles.statChipText}>pH {crop.ph.min}-{crop.ph.max}</Text>
-          </View>
-          <View style={styles.statChip}>
-            <Ionicons name="flash-outline" size={12} color={Colors.warning} />
-            <Text style={styles.statChipText}>EC {crop.ec.min}-{crop.ec.max}</Text>
-          </View>
-          <View style={styles.statChip}>
-            <Ionicons name="sunny-outline" size={12} color={Colors.warning} />
-            <Text style={styles.statChipText}>{crop.sunlight}</Text>
-          </View>
-          <View style={styles.statChip}>
-            <Ionicons name="thermometer-outline" size={12} color={Colors.error} />
-            <Text style={styles.statChipText}>{crop.temperature.min}-{crop.temperature.max}°C</Text>
-          </View>
-        </View>
-
-        {/* Recommended Systems Tags */}
-        <View style={styles.tagsRow}>
-          {crop.recommendedSystems.map((sys) => (
-            <View key={sys} style={styles.systemTag}>
-              <Text style={styles.systemTagText}>{sys}</Text>
-            </View>
-          ))}
-        </View>
-
-        {/* Footer: Harvest + Price */}
-        <View style={styles.cardFooter}>
-          <View style={styles.footerItem}>
-            <Ionicons name="calendar-outline" size={14} color={Colors.primaryLight} />
-            <Text style={styles.footerLabel}>{crop.harvestCycle}</Text>
-          </View>
-          <View style={styles.priceBadge}>
-            <Ionicons name="pricetag-outline" size={13} color={Colors.primaryLight} />
-            <Text style={styles.priceText}>₱{crop.localPrice}</Text>
-          </View>
-        </View>
-      </View>
-    </Pressable>
+      <Text style={styles.statValue}>{value}</Text>
+      <Text style={styles.statLabel}>{label}</Text>
+    </View>
   );
 }
 
-export default function CropsScreen() {
+export default function DashboardScreen() {
   const router = useRouter();
-  const [search, setSearch] = useState('');
-  const [filter, setFilter] = useState<string>('All');
+  const { stats, recentActivity, upcomingHarvests, alerts, loading } = useDashboard();
+  const { unreadCount } = useNotifications();
+  const { user } = useUserProfile();
 
-  const filtered = useMemo(() => {
-    let results = allCrops;
-    if (filter !== 'All') {
-      results = results.filter((c) => c.system === filter);
-    }
-    if (search.trim()) {
-      const q = search.toLowerCase();
-      results = results.filter(
-        (c) =>
-          c.name.toLowerCase().includes(q) ||
-          c.altName.toLowerCase().includes(q)
-      );
-    }
-    return results;
-  }, [search, filter]);
+  if (loading || !stats) {
+    return (
+      <GradientBackground>
+        <View style={styles.loadingContainer}>
+          <Text style={styles.loadingText}>Loading dashboard...</Text>
+        </View>
+      </GradientBackground>
+    );
+  }
 
   return (
     <GradientBackground>
-      <SearchBar
-        value={search}
-        onChangeText={setSearch}
-        placeholder="Search crops (e.g. tomato, basil, kangkong)..."
-      />
+      <ScrollView style={styles.scrollView} showsVerticalScrollIndicator={false}>
+        {/* Header */}
+        <View style={styles.header}>
+          <View>
+            <Text style={styles.greeting}>Good morning,</Text>
+            <Text style={styles.userName}>{user?.name ?? 'Grower'}</Text>
+          </View>
+          <View style={styles.headerActions}>
+            <Pressable onPress={() => router.push('/notifications')} style={styles.headerBtn}>
+              <Ionicons name="notifications-outline" size={24} color={Colors.text} />
+              {unreadCount > 0 && (
+                <View style={styles.badge}>
+                  <Text style={styles.badgeText}>{unreadCount}</Text>
+                </View>
+              )}
+            </Pressable>
+            <Pressable onPress={() => router.push('/profile')} style={styles.headerBtn}>
+              <Ionicons name="person-circle-outline" size={28} color={Colors.text} />
+            </Pressable>
+          </View>
+        </View>
 
-      <View style={styles.filters}>
-        {FILTERS.map((f) => (
-          <Pressable
-            key={f}
-            onPress={() => setFilter(f)}
-            style={[styles.filterChip, filter === f && styles.filterActive]}
-          >
-            <Text style={[styles.filterText, filter === f && styles.filterTextActive]}>
-              {f}
+        {/* Task Progress */}
+        <View style={styles.progressCard}>
+          <View style={styles.progressHeader}>
+            <Text style={styles.progressTitle}>Today's Tasks</Text>
+            <Text style={styles.progressCount}>
+              {stats.todayTasksDone}/{stats.todayTasksTotal}
             </Text>
-          </Pressable>
-        ))}
-      </View>
+          </View>
+          <View style={styles.progressTrack}>
+            <View
+              style={[
+                styles.progressFill,
+                { width: `${stats.todayTasksTotal > 0 ? (stats.todayTasksDone / stats.todayTasksTotal) * 100 : 0}%` },
+              ]}
+            />
+          </View>
+          <Text style={styles.progressPercent}>{stats.taskCompletionRate}% completion rate</Text>
+        </View>
 
-      <FlatList
-        data={filtered}
-        keyExtractor={(item) => item.id}
-        renderItem={({ item }) => (
-          <CropCard crop={item} onPress={() => router.push(`/crop/${item.id}`)} />
+        {/* Stats Grid */}
+        <View style={styles.statsGrid}>
+          <StatCard icon="grid" label="Active Setups" value={stats.activeSetups} color={Colors.primary} />
+          <StatCard icon="leaf" label="Plant Batches" value={stats.activePlantBatches} color={Colors.nft} />
+          <StatCard icon="cut" label="Near Harvest" value={stats.cropsNearHarvest} color={Colors.warning} />
+          <StatCard icon="alert-circle" label="Low Stock" value={stats.lowStockItems} color={Colors.error} />
+        </View>
+
+        {/* Alerts */}
+        {alerts.length > 0 && (
+          <View style={styles.section}>
+            <Text style={styles.sectionTitle}>Alerts</Text>
+            {alerts.map((alert) => {
+              const alertColor = alert.type === 'danger' ? Colors.error : alert.type === 'warning' ? Colors.warning : Colors.info;
+              return (
+                <View key={alert.id} style={[styles.alertCard, { borderLeftColor: alertColor }]}>
+                  <Ionicons
+                    name={alert.type === 'danger' ? 'warning' : alert.type === 'warning' ? 'alert-circle' : 'information-circle'}
+                    size={18}
+                    color={alertColor}
+                  />
+                  <Text style={styles.alertText}>{alert.message}</Text>
+                </View>
+              );
+            })}
+          </View>
         )}
-        contentContainerStyle={styles.list}
-        showsVerticalScrollIndicator={false}
-        ListEmptyComponent={
-          <Text style={styles.empty}>No crops found matching "{search}"</Text>
-        }
-      />
+
+        {/* Upcoming Harvests */}
+        {upcomingHarvests.length > 0 && (
+          <View style={styles.section}>
+            <Text style={styles.sectionTitle}>Upcoming Harvests</Text>
+            {upcomingHarvests.map((harvest) => (
+              <View key={harvest.id} style={styles.harvestCard}>
+                <View style={[styles.harvestIcon, { backgroundColor: Colors.successLight }]}>
+                  <Ionicons name="cut-outline" size={18} color={Colors.success} />
+                </View>
+                <View style={styles.harvestInfo}>
+                  <Text style={styles.harvestCrop}>{harvest.cropName}</Text>
+                  <Text style={styles.harvestSetup}>{harvest.setupName} · {harvest.quantity} plants</Text>
+                </View>
+                <View style={styles.harvestDays}>
+                  <Text style={styles.harvestDaysNum}>{harvest.daysUntilHarvest}</Text>
+                  <Text style={styles.harvestDaysLabel}>days</Text>
+                </View>
+              </View>
+            ))}
+          </View>
+        )}
+
+        {/* Recent Activity */}
+        {recentActivity.length > 0 && (
+          <View style={styles.section}>
+            <Text style={styles.sectionTitle}>Recent Activity</Text>
+            {recentActivity.map((act) => (
+              <View key={act.id} style={styles.activityRow}>
+                <View style={styles.activityIcon}>
+                  <Ionicons name={act.icon as any} size={16} color={Colors.primaryLight} />
+                </View>
+                <View style={styles.activityInfo}>
+                  <Text style={styles.activityAction}>{act.action}</Text>
+                  <Text style={styles.activityDetail}>{act.detail}</Text>
+                </View>
+                <Text style={styles.activityTime}>
+                  {new Date(act.timestamp).toLocaleDateString('en-PH', { month: 'short', day: 'numeric' })}
+                </Text>
+              </View>
+            ))}
+          </View>
+        )}
+
+        {/* Quick Actions */}
+        <View style={styles.section}>
+          <Text style={styles.sectionTitle}>Quick Actions</Text>
+          <View style={styles.quickActions}>
+            {[
+              { icon: 'add-circle-outline', label: 'Add Setup', route: '/setup/new' },
+              { icon: 'leaf-outline', label: 'Add Batch', route: '/plant-batch/new' },
+              { icon: 'book-outline', label: 'Crop Guide', route: '/(tabs)/crops' },
+              { icon: 'build-outline', label: 'Troubleshoot', route: '/troubleshoot' },
+              { icon: 'list-outline', label: 'SOPs', route: '/procedures' },
+              { icon: 'bar-chart-outline', label: 'Reference', route: '/reference' },
+            ].map((action) => (
+              <Pressable key={action.label} style={styles.quickActionBtn} onPress={() => router.push(action.route as any)}>
+                <View style={styles.quickActionIcon}>
+                  <Ionicons name={action.icon as any} size={22} color={Colors.primaryLight} />
+                </View>
+                <Text style={styles.quickActionLabel}>{action.label}</Text>
+              </Pressable>
+            ))}
+          </View>
+        </View>
+
+        <View style={{ height: Spacing.jumbo }} />
+      </ScrollView>
     </GradientBackground>
   );
 }
 
 const styles = StyleSheet.create({
-  filters: {
-    flexDirection: 'row',
-    paddingHorizontal: Spacing.md,
-    paddingBottom: Spacing.xs,
-    gap: Spacing.xs,
-  },
-  filterChip: {
-    paddingHorizontal: Spacing.md,
-    paddingVertical: Spacing.xs,
-    borderRadius: BorderRadius.full,
-    backgroundColor: 'rgba(255, 255, 255, 0.06)',
-    borderWidth: 1,
-    borderColor: 'rgba(255, 255, 255, 0.12)',
-  },
-  filterActive: {
-    backgroundColor: Colors.primary,
-    borderColor: Colors.primary,
-  },
-  filterText: {
-    fontSize: FontSize.sm,
-    fontWeight: '500',
-    color: Colors.textSecondary,
-  },
-  filterTextActive: {
-    color: '#fff',
-    fontWeight: '600',
-  },
-  list: {
-    padding: Spacing.md,
-    paddingTop: Spacing.xs,
-    paddingBottom: Spacing.xxxl,
-  },
-  // Card
-  card: {
-    backgroundColor: 'rgba(255, 255, 255, 0.06)',
-    borderRadius: BorderRadius.xl,
-    marginBottom: Spacing.md,
-    borderWidth: 1,
-    borderColor: 'rgba(255, 255, 255, 0.12)',
-    overflow: 'hidden',
-  },
-  cardPressed: {
-    opacity: 0.92,
-    transform: [{ scale: 0.98 }],
-  },
-  // Image Area
-  imageContainer: {
-    height: 170,
-    backgroundColor: 'rgba(255, 255, 255, 0.03)',
-    position: 'relative',
-  },
-  cropImage: {
-    width: '100%',
-    height: '100%',
-  },
-  imagePlaceholder: {
-    flex: 1,
-    alignItems: 'center',
-    justifyContent: 'center',
-    backgroundColor: 'rgba(255, 255, 255, 0.03)',
-  },
-  systemOverlay: {
-    position: 'absolute',
-    top: Spacing.sm,
-    left: Spacing.sm,
-    flexDirection: 'row',
-    alignItems: 'center',
-    paddingHorizontal: Spacing.xs,
-    paddingVertical: Spacing.xxs,
-    borderRadius: BorderRadius.full,
-    gap: Spacing.xxs,
-  },
-  systemOverlayText: {
-    fontSize: FontSize.xs,
-    fontWeight: '700',
-    letterSpacing: 0.5,
-  },
-  arrowOverlay: {
-    position: 'absolute',
-    top: Spacing.sm,
-    right: Spacing.sm,
-    width: 36,
-    height: 36,
-    borderRadius: 18,
-    backgroundColor: Colors.primary,
-    alignItems: 'center',
-    justifyContent: 'center',
-  },
-  // Body
-  cardBody: {
-    padding: Spacing.md,
-  },
-  cardTitle: {
-    fontSize: FontSize.xl,
-    fontWeight: '700',
-    color: Colors.text,
-  },
-  cardSubtitle: {
-    fontSize: FontSize.sm,
-    color: Colors.textMuted,
-    marginBottom: Spacing.sm,
-  },
-  // Stats chips
-  statsRow: {
-    flexDirection: 'row',
-    flexWrap: 'wrap',
-    gap: Spacing.xs,
-    marginBottom: Spacing.sm,
-  },
-  statChip: {
-    flexDirection: 'row',
-    alignItems: 'center',
-    gap: Spacing.xxs,
-    backgroundColor: 'rgba(255, 255, 255, 0.08)',
-    paddingHorizontal: Spacing.xs,
-    paddingVertical: Spacing.xxs,
-    borderRadius: BorderRadius.full,
-  },
-  statChipText: {
-    fontSize: FontSize.xs,
-    color: Colors.textSecondary,
-    fontWeight: '600',
-  },
-  // System tags
-  tagsRow: {
-    flexDirection: 'row',
-    flexWrap: 'wrap',
-    gap: Spacing.xs,
-    marginBottom: Spacing.sm,
-  },
-  systemTag: {
-    backgroundColor: Colors.nftLight,
-    paddingHorizontal: Spacing.xs,
-    paddingVertical: Spacing.xxs,
-    borderRadius: BorderRadius.full,
-    borderWidth: 1,
-    borderColor: 'rgba(102, 187, 106, 0.25)',
-  },
-  systemTagText: {
-    fontSize: FontSize.xs,
-    color: Colors.nft,
-    fontWeight: '600',
-  },
-  // Footer
-  cardFooter: {
+  scrollView: { flex: 1 },
+  loadingContainer: { flex: 1, justifyContent: 'center', alignItems: 'center' },
+  loadingText: { color: Colors.textMuted, fontSize: FontSize.md },
+
+  header: {
     flexDirection: 'row',
     justifyContent: 'space-between',
     alignItems: 'center',
-    paddingTop: Spacing.xs,
-    borderTopWidth: 1,
-    borderTopColor: 'rgba(255, 255, 255, 0.08)',
+    paddingHorizontal: Spacing.md,
+    paddingTop: Spacing.md,
+    paddingBottom: Spacing.sm,
   },
-  footerItem: {
-    flexDirection: 'row',
+  greeting: { fontSize: FontSize.sm, color: Colors.textMuted },
+  userName: { fontSize: FontSize.xxl, fontWeight: '700', color: Colors.text },
+  headerActions: { flexDirection: 'row', alignItems: 'center', gap: Spacing.sm },
+  headerBtn: { padding: Spacing.xxs, position: 'relative' },
+  badge: {
+    position: 'absolute',
+    top: -2,
+    right: -2,
+    backgroundColor: Colors.error,
+    borderRadius: 10,
+    minWidth: 18,
+    height: 18,
     alignItems: 'center',
-    gap: Spacing.xxs,
+    justifyContent: 'center',
+    paddingHorizontal: 4,
+  },
+  badgeText: { color: '#fff', fontSize: 10, fontWeight: '700' },
+
+  progressCard: {
+    backgroundColor: 'rgba(255, 255, 255, 0.06)',
+    margin: Spacing.md,
+    padding: Spacing.md,
+    borderRadius: BorderRadius.lg,
+    borderWidth: 1,
+    borderColor: 'rgba(255, 255, 255, 0.12)',
+  },
+  progressHeader: { flexDirection: 'row', justifyContent: 'space-between', marginBottom: Spacing.xs },
+  progressTitle: { fontSize: FontSize.md, fontWeight: '700', color: Colors.text },
+  progressCount: { fontSize: FontSize.md, fontWeight: '700', color: Colors.primaryLight },
+  progressTrack: { height: 8, backgroundColor: Colors.surfaceVariant, borderRadius: 4, overflow: 'hidden' },
+  progressFill: { height: '100%', backgroundColor: Colors.primaryLight, borderRadius: 4 },
+  progressPercent: { fontSize: FontSize.xs, color: Colors.textMuted, marginTop: Spacing.xs },
+
+  statsGrid: {
+    flexDirection: 'row',
+    flexWrap: 'wrap',
+    paddingHorizontal: Spacing.md,
+    gap: Spacing.sm,
+  },
+  statCard: {
     flex: 1,
-    marginRight: Spacing.xs,
+    minWidth: '45%',
+    backgroundColor: 'rgba(255, 255, 255, 0.06)',
+    padding: Spacing.md,
+    borderRadius: BorderRadius.lg,
+    borderWidth: 1,
+    borderColor: 'rgba(255, 255, 255, 0.12)',
   },
-  footerLabel: {
-    fontSize: FontSize.sm,
-    color: Colors.textSecondary,
-    fontWeight: '600',
-    flexShrink: 1,
-  },
-  priceBadge: {
+  statIcon: { width: 36, height: 36, borderRadius: BorderRadius.md, alignItems: 'center', justifyContent: 'center', marginBottom: Spacing.xs },
+  statValue: { fontSize: FontSize.xxl, fontWeight: '700', color: Colors.text },
+  statLabel: { fontSize: FontSize.xs, color: Colors.textMuted, marginTop: 2 },
+
+  section: { marginTop: Spacing.lg, paddingHorizontal: Spacing.md },
+  sectionTitle: { fontSize: FontSize.lg, fontWeight: '700', color: Colors.text, marginBottom: Spacing.sm },
+
+  alertCard: {
     flexDirection: 'row',
     alignItems: 'center',
-    flexShrink: 0,
-    gap: Spacing.xxs,
+    gap: Spacing.sm,
+    backgroundColor: 'rgba(255, 255, 255, 0.06)',
+    padding: Spacing.sm,
+    borderRadius: BorderRadius.md,
+    borderLeftWidth: 3,
+    marginBottom: Spacing.xs,
+  },
+  alertText: { fontSize: FontSize.sm, color: Colors.textSecondary, flex: 1, lineHeight: 18 },
+
+  harvestCard: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    backgroundColor: 'rgba(255, 255, 255, 0.06)',
+    padding: Spacing.sm,
+    borderRadius: BorderRadius.md,
+    marginBottom: Spacing.xs,
+    borderWidth: 1,
+    borderColor: 'rgba(255, 255, 255, 0.08)',
+  },
+  harvestIcon: { width: 36, height: 36, borderRadius: BorderRadius.md, alignItems: 'center', justifyContent: 'center', marginRight: Spacing.sm },
+  harvestInfo: { flex: 1 },
+  harvestCrop: { fontSize: FontSize.md, fontWeight: '600', color: Colors.text },
+  harvestSetup: { fontSize: FontSize.xs, color: Colors.textMuted },
+  harvestDays: { alignItems: 'center', paddingHorizontal: Spacing.sm },
+  harvestDaysNum: { fontSize: FontSize.xl, fontWeight: '700', color: Colors.warning },
+  harvestDaysLabel: { fontSize: FontSize.xs, color: Colors.textMuted },
+
+  activityRow: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    paddingVertical: Spacing.sm,
+    borderBottomWidth: StyleSheet.hairlineWidth,
+    borderBottomColor: 'rgba(255, 255, 255, 0.08)',
+  },
+  activityIcon: {
+    width: 32,
+    height: 32,
+    borderRadius: 16,
     backgroundColor: Colors.glass,
-    borderRadius: BorderRadius.sm,
-    paddingHorizontal: Spacing.xs,
-    paddingVertical: Spacing.xxs,
+    alignItems: 'center',
+    justifyContent: 'center',
+    marginRight: Spacing.sm,
   },
-  priceText: {
-    fontSize: FontSize.md,
-    color: Colors.primaryLight,
-    fontWeight: '700',
+  activityInfo: { flex: 1 },
+  activityAction: { fontSize: FontSize.sm, fontWeight: '600', color: Colors.text },
+  activityDetail: { fontSize: FontSize.xs, color: Colors.textMuted },
+  activityTime: { fontSize: FontSize.xs, color: Colors.textMuted },
+
+  quickActions: { flexDirection: 'row', flexWrap: 'wrap', gap: Spacing.sm },
+  quickActionBtn: { width: '30%', alignItems: 'center', paddingVertical: Spacing.sm },
+  quickActionIcon: {
+    width: 48,
+    height: 48,
+    borderRadius: BorderRadius.lg,
+    backgroundColor: 'rgba(255, 255, 255, 0.06)',
+    alignItems: 'center',
+    justifyContent: 'center',
+    borderWidth: 1,
+    borderColor: 'rgba(255, 255, 255, 0.12)',
+    marginBottom: Spacing.xxs,
   },
-  empty: {
-    textAlign: 'center',
-    color: Colors.textMuted,
-    fontSize: FontSize.md,
-    marginTop: Spacing.xxxl,
-  },
+  quickActionLabel: { fontSize: FontSize.xs, color: Colors.textSecondary, textAlign: 'center' },
 });

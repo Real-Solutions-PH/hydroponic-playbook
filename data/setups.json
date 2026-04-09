@@ -1,0 +1,80 @@
+[
+  {
+    "id": "setup-001",
+    "name": "Main NFT Channel A",
+    "type": "NFT",
+    "capacity": 106,
+    "location": "Greenhouse 1 - East Wing",
+    "startDate": "2026-01-15",
+    "waterVolume": "80L reservoir",
+    "notes": "Primary leafy greens production. 4-inch channels, 6 rows. Connected to main pump system.",
+    "status": "active",
+    "activePlants": 94,
+    "imageUrl": null
+  },
+  {
+    "id": "setup-002",
+    "name": "Dutch Bucket Row 1",
+    "type": "Dutch Bucket",
+    "capacity": 8,
+    "location": "Greenhouse 1 - West Wing",
+    "startDate": "2026-02-01",
+    "waterVolume": "60L reservoir",
+    "notes": "Fruiting crops: tomatoes and eggplant. Perlite/coco coir mix. Drip irrigation on timer.",
+    "status": "active",
+    "activePlants": 8,
+    "imageUrl": null
+  },
+  {
+    "id": "setup-003",
+    "name": "DFT Lettuce Table",
+    "type": "DFT",
+    "capacity": 50,
+    "location": "Greenhouse 2",
+    "startDate": "2026-02-20",
+    "waterVolume": "120L reservoir",
+    "notes": "Deep flow technique for lettuce varieties. Styrofoam rafts with 2-inch net cups.",
+    "status": "active",
+    "activePlants": 42,
+    "imageUrl": null
+  },
+  {
+    "id": "setup-004",
+    "name": "Kratky Herb Station",
+    "type": "Kratky",
+    "capacity": 24,
+    "location": "Balcony - 2nd Floor",
+    "startDate": "2026-03-05",
+    "waterVolume": "5L per container",
+    "notes": "Passive system for basil, pandan, and mint. No pump needed. Good for demonstrations.",
+    "status": "active",
+    "activePlants": 18,
+    "imageUrl": null
+  },
+  {
+    "id": "setup-005",
+    "name": "NFT Channel B (Old)",
+    "type": "NFT",
+    "capacity": 54,
+    "location": "Outdoor Area - North",
+    "startDate": "2025-09-10",
+    "waterVolume": "40L reservoir",
+    "notes": "Original test setup. Archived after moving production indoors. Channels need cleaning.",
+    "status": "archived",
+    "activePlants": 0,
+    "imageUrl": null
+  },
+  {
+    "id": "setup-006",
+    "name": "Dutch Bucket Row 2",
+    "type": "Dutch Bucket",
+    "capacity": 12,
+    "location": "Greenhouse 1 - West Wing",
+    "startDate": "2026-03-20",
+    "waterVolume": "80L reservoir",
+    "notes": "Expansion row for peppers and cucumbers. Shares return line with Row 1.",
+    "status": "active",
+    "activePlants": 10,
+    "imageUrl": null
+  }
+]

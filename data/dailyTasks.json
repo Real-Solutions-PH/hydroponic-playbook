@@ -1,0 +1,152 @@
+[
+  {
+    "id": "task-001",
+    "setupId": "setup-001",
+    "setupName": "Main NFT Channel A",
+    "task": "Check water level and top up reservoir if below 60L mark",
+    "category": "Water Management",
+    "status": "done",
+    "dueTime": "06:30",
+    "estimatedMinutes": 5
+  },
+  {
+    "id": "task-002",
+    "setupId": "setup-001",
+    "setupName": "Main NFT Channel A",
+    "task": "Measure pH (target 5.5-6.5) and adjust if needed",
+    "category": "Nutrient Management",
+    "status": "done",
+    "dueTime": "06:45",
+    "estimatedMinutes": 5
+  },
+  {
+    "id": "task-003",
+    "setupId": "setup-001",
+    "setupName": "Main NFT Channel A",
+    "task": "Measure EC/PPM and record reading",
+    "category": "Nutrient Management",
+    "status": "pending",
+    "dueTime": "06:50",
+    "estimatedMinutes": 5
+  },
+  {
+    "id": "task-004",
+    "setupId": "setup-001",
+    "setupName": "Main NFT Channel A",
+    "task": "Inspect kangkong roots for browning or slime",
+    "category": "Plant Health",
+    "status": "pending",
+    "dueTime": "07:00",
+    "estimatedMinutes": 10
+  },
+  {
+    "id": "task-005",
+    "setupId": "setup-001",
+    "setupName": "Main NFT Channel A",
+    "task": "Harvest kangkong batch-001 — ready for first cut",
+    "category": "Harvest",
+    "status": "pending",
+    "dueTime": "07:30",
+    "estimatedMinutes": 20
+  },
+  {
+    "id": "task-006",
+    "setupId": "setup-002",
+    "setupName": "Dutch Bucket Row 1",
+    "task": "Check drip emitters — ensure even flow to all 8 buckets",
+    "category": "Equipment",
+    "status": "done",
+    "dueTime": "07:00",
+    "estimatedMinutes": 10
+  },
+  {
+    "id": "task-007",
+    "setupId": "setup-002",
+    "setupName": "Dutch Bucket Row 1",
+    "task": "Hand-pollinate eggplant flowers using vibration method",
+    "category": "Plant Health",
+    "status": "pending",
+    "dueTime": "08:00",
+    "estimatedMinutes": 10
+  },
+  {
+    "id": "task-008",
+    "setupId": "setup-002",
+    "setupName": "Dutch Bucket Row 1",
+    "task": "Prune tomato suckers and clip to trellis",
+    "category": "Plant Health",
+    "status": "pending",
+    "dueTime": "08:15",
+    "estimatedMinutes": 15
+  },
+  {
+    "id": "task-009",
+    "setupId": "setup-003",
+    "setupName": "DFT Lettuce Table",
+    "task": "Check air pump running and water level adequate",
+    "category": "Water Management",
+    "status": "pending",
+    "dueTime": "07:00",
+    "estimatedMinutes": 5
+  },
+  {
+    "id": "task-010",
+    "setupId": "setup-003",
+    "setupName": "DFT Lettuce Table",
+    "task": "Measure pH and EC for lettuce reservoir",
+    "category": "Nutrient Management",
+    "status": "pending",
+    "dueTime": "07:10",
+    "estimatedMinutes": 5
+  },
+  {
+    "id": "task-011",
+    "setupId": "setup-004",
+    "setupName": "Kratky Herb Station",
+    "task": "Check water levels in Kratky containers — refill if roots exposed",
+    "category": "Water Management",
+    "status": "pending",
+    "dueTime": "07:30",
+    "estimatedMinutes": 10
+  },
+  {
+    "id": "task-012",
+    "setupId": "setup-004",
+    "setupName": "Kratky Herb Station",
+    "task": "Harvest basil tops for meal prep delivery",
+    "category": "Harvest",
+    "status": "pending",
+    "dueTime": "08:00",
+    "estimatedMinutes": 10
+  },
+  {
+    "id": "task-013",
+    "setupId": "setup-006",
+    "setupName": "Dutch Bucket Row 2",
+    "task": "Inspect pepper and cucumber plants for pests",
+    "category": "Plant Health",
+    "status": "pending",
+    "dueTime": "08:30",
+    "estimatedMinutes": 10
+  },
+  {
+    "id": "task-014",
+    "setupId": "setup-006",
+    "setupName": "Dutch Bucket Row 2",
+    "task": "Train cucumber vines onto trellis",
+    "category": "Plant Health",
+    "status": "pending",
+    "dueTime": "08:45",
+    "estimatedMinutes": 10
+  },
+  {
+    "id": "task-015",
+    "setupId": "setup-001",
+    "setupName": "Main NFT Channel A",
+    "task": "Refill nutrient solution — mixing ratio 5ml A + 5ml B per 10L",
+    "category": "Nutrient Management",
+    "status": "pending",
+    "dueTime": "09:00",
+    "estimatedMinutes": 15
+  }
+]

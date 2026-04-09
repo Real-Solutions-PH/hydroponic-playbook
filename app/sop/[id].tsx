@@ -4,10 +4,7 @@ import { useLocalSearchParams, Stack } from 'expo-router';
 import { Ionicons } from '@expo/vector-icons';
 import { Colors, FontSize, Spacing, BorderRadius } from '../../constants/theme';
 import { GradientBackground } from '../../components/GradientBackground';
-import type { SOP } from '../../types/data';
-import sopData from '../../data/sop.json';
-
-const typedSopData = sopData as SOP[];
+import { useSop } from '../../hooks/useSops';
 
 interface StepItemProps {
   step: string;
@@ -41,11 +38,25 @@ function StepItem({ step, index, checked, onToggle }: StepItemProps) {
 
 export default function SOPDetailScreen() {
   const { id } = useLocalSearchParams<{ id: string }>();
-  const sop = typedSopData.find((s) => s.id === id);
+  const { sop, loading } = useSop(id);
   const [checked, setChecked] = useState<Record<string, boolean>>({});
-  const [expandedSections, setExpandedSections] = useState<Record<number, boolean>>(
-    Object.fromEntries((sop?.sections || []).map((_, i) => [i, true]))
-  );
+  const [expandedSections, setExpandedSections] = useState<Record<number, boolean>>({});
+
+  // Auto-expand all sections when sop loads
+  if (sop && Object.keys(expandedSections).length === 0 && sop.sections.length > 0) {
+    const initial = Object.fromEntries(sop.sections.map((_, i) => [i, true]));
+    setExpandedSections(initial);
+  }
+
+  if (loading) {
+    return (
+      <GradientBackground>
+        <View style={styles.center}>
+          <Text style={{ color: Colors.textMuted }}>Loading...</Text>
+        </View>
+      </GradientBackground>
+    );
+  }
 
   if (!sop) {
     return (
