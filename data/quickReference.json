@@ -1,0 +1,80 @@
+{
+  "systemComparison": {
+    "nft": {
+      "name": "Vertical NFT System",
+      "purpose": "Leafy Greens & Herbs",
+      "phTarget": "5.5-6.5",
+      "ecSeedling": "0.8-1.2 mS/cm",
+      "ecMature": "1.2-1.8 mS/cm",
+      "reservoirSize": "20L per 108-site unit",
+      "pumpCycle": "15 min ON / 15 min OFF (daylight)",
+      "topUpFrequency": "Every 2-3 days",
+      "fullReservoirChange": "Every 2 weeks",
+      "maxSolutionTemp": "Below 30C",
+      "harvestCycle": "21-45 days",
+      "dailyTime": "5-10 minutes",
+      "sites": 108,
+      "footprint": "~4 sq ft (0.37 sqm)"
+    },
+    "dutchBucket": {
+      "name": "Dutch Bucket System",
+      "purpose": "Fruit-Bearing Crops",
+      "phTarget": "5.5-6.5",
+      "ecSeedling": "0.5-1.0 mS/cm",
+      "ecMature": "2.0-3.5 mS/cm",
+      "reservoirSize": "40-60L per 8 buckets",
+      "pumpCycle": "3-4 cycles/day, 15-30 min each",
+      "topUpFrequency": "Daily in hot weather",
+      "fullReservoirChange": "Every 2 weeks",
+      "maxSolutionTemp": "Below 30C",
+      "harvestCycle": "50-90 days to first, then ongoing",
+      "dailyTime": "5-10 minutes",
+      "buckets": 8,
+      "footprint": "~1 sq ft per bucket"
+    }
+  },
+  "financials": {
+    "year1": {
+      "nftInvestment": 7200,
+      "nftAnnualGross": 9700,
+      "nftAnnualOpEx": 3000,
+      "nftAnnualNet": 6700,
+      "nftROI": "93%",
+      "dutchInvestment": 7100,
+      "dutchAnnualGross": 17100,
+      "dutchAnnualOpEx": 8300,
+      "dutchAnnualNet": 8800,
+      "dutchROI": "124%",
+      "combinedInvestment": 14300,
+      "combinedAnnualGross": 26800,
+      "combinedAnnualOpEx": 11300,
+      "combinedAnnualNet": 15500,
+      "combinedROI": "108%"
+    },
+    "scalePath": [
+      { "year": 1, "nftUnits": "1 (108)", "dutchBuckets": 8, "totalCapEx": 14300, "annualNet": 15500, "cumulativeNet": 15500 },
+      { "year": 2, "nftUnits": "2 (216)", "dutchBuckets": 16, "totalCapEx": 28600, "annualNet": 31000, "cumulativeNet": 46500 },
+      { "year": 3, "nftUnits": "3 (324)", "dutchBuckets": 24, "totalCapEx": 42900, "annualNet": 46500, "cumulativeNet": 93000 },
+      { "year": 4, "nftUnits": "5 (540)", "dutchBuckets": 32, "totalCapEx": 64300, "annualNet": 68000, "cumulativeNet": 161000 },
+      { "year": 5, "nftUnits": "5 (540)", "dutchBuckets": 32, "totalCapEx": 64300, "annualNet": 72000, "cumulativeNet": 233000 }
+    ]
+  },
+  "revenueChannels": [
+    { "channel": "CSA Subscriptions", "percent": 40, "bestFor": "Leafy greens weekly baskets", "pricing": "15-25% above wet market" },
+    { "channel": "Restaurant/Resort B2B", "percent": 35, "bestFor": "Tomatoes, peppers, herbs, premium lettuce", "pricing": "Wholesale, recurring weekly orders" },
+    { "channel": "Wet Market / Direct", "percent": 15, "bestFor": "Pechay, kangkong, eggplant", "pricing": "Cash flow, no minimum order" },
+    { "channel": "Meal Prep Business (internal)", "percent": 10, "bestFor": "All produce at cost", "pricing": "Eliminates ingredient cost" }
+  ],
+  "nutrientMixing": {
+    "steps": [
+      "Fill reservoir with clean water to target volume",
+      "Measure nutrient A concentrate (5-10mL per liter). Add to reservoir. Stir 30 seconds.",
+      "Measure nutrient B concentrate (same volume as A). Add to reservoir. Stir 60 seconds.",
+      "NEVER mix A and B concentrates directly - they will precipitate!",
+      "Wait 5 minutes for solution to stabilize.",
+      "Measure EC and adjust to target range.",
+      "Measure pH. Adjust to 5.5-6.5 using pH Up/Down (1-2mL at a time, wait 2 min, retest).",
+      "Record date, water volume, nutrient volumes, final pH, and final EC."
+    ]
+  }
+}

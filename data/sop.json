@@ -1,0 +1,478 @@
+[
+  {
+    "id": "nft-assembly",
+    "title": "NFT System Assembly",
+    "sopNumber": "SOP-01",
+    "estimatedTime": "1-1.5 hours",
+    "sections": [
+      {
+        "title": "Pre-Assembly Inspection",
+        "steps": [
+          "Unbox the 108-site NFT kit and verify all components: 12 PVC-U pipes, 108 net baskets, 108 sponges, pump (7-10W), timer, hoses, tweezers, frame hardware, 4 wheels",
+          "Inspect each pipe for cracks or manufacturing defects. Discard damaged pipes.",
+          "Check that all hose connections fit snugly. Test-fit the pump outlet to supply hose."
+        ]
+      },
+      {
+        "title": "Frame Assembly",
+        "steps": [
+          "Assemble the 3-layer metal frame per manufacturer's diagram. Secure all bolts tightly.",
+          "Attach 4 wheels to base. Lock at least 2 for stability.",
+          "Verify frame is level. Use a bubble level if available.",
+          "Confirm each pipe cradle has 2-3% downward slope from inlet to outlet (built into frame design)."
+        ]
+      },
+      {
+        "title": "Pipe Installation",
+        "steps": [
+          "Place each PVC pipe into its cradle (4 pipes per layer, 12 total across 3 layers).",
+          "Connect inlet hose to supply manifold feeding all 12 pipes.",
+          "Connect outlet/drain end of each pipe to return manifold or drain hose leading to reservoir.",
+          "Insert 108 net baskets into the holes (9 sites per pipe)."
+        ]
+      },
+      {
+        "title": "Reservoir Setup",
+        "steps": [
+          "Place 40-60L opaque reservoir tank below the frame's drain point.",
+          "Place submersible pump inside reservoir. Connect pump outlet to supply hose.",
+          "Install USB air pump and air stone inside reservoir for oxygenation.",
+          "Connect pump power cable to timer. Set timer: 15 min ON / 15 min OFF during daylight (6AM-6PM). OFF overnight."
+        ]
+      },
+      {
+        "title": "System Test (Dry Run)",
+        "steps": [
+          "Fill reservoir with plain water to the 20L mark.",
+          "Turn on pump and observe water flow through all 12 pipes.",
+          "Check every pipe: water should flow as thin, even film along the bottom.",
+          "Check all connections for leaks. Tighten or reseal as needed.",
+          "Let system run 30 minutes. Verify timer cycles correctly.",
+          "CRITICAL: System must pass with zero leaks and even flow before adding nutrients or plants."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dutch-bucket-assembly",
+    "title": "Dutch Bucket System Assembly",
+    "sopNumber": "SOP-02",
+    "estimatedTime": "1.5-2 hours",
+    "sections": [
+      {
+        "title": "Pre-Assembly Inspection",
+        "steps": [
+          "Verify all components: 8 Dutch buckets with lids, 8 siphon elbows, drip irrigation kit, 40-60L reservoir, drain line (1-2\" PVC), growing media, trellis materials.",
+          "Check each siphon elbow fits the bucket drain hole. Siphon should maintain ~1.5\" standing solution."
+        ]
+      },
+      {
+        "title": "Bucket Placement & Drain Line",
+        "steps": [
+          "Position buckets in a row, spaced ~12\" (30cm) apart (~1 sq ft each).",
+          "Elevate bucket row on slight incline (1-2% slope) so drain line gravity-feeds to reservoir.",
+          "Install shared drain line (1-2\" PVC pipe) along bottom/rear of bucket row.",
+          "Connect each bucket's siphon elbow to drain line.",
+          "Route drain line back to reservoir."
+        ]
+      },
+      {
+        "title": "Drip Irrigation Line",
+        "steps": [
+          "Mount 1/2\" supply line along top of bucket row.",
+          "Install drip emitter at each bucket position, delivering solution to root zone center.",
+          "Connect supply line to submersible pump in reservoir.",
+          "Set timer: 3-4 drip cycles/day, 15-30 min each (e.g., 7AM, 11AM, 2PM, 5PM)."
+        ]
+      },
+      {
+        "title": "Growing Media Fill",
+        "steps": [
+          "Rinse perlite or coco coir thoroughly to remove dust/fine particles.",
+          "Fill each bucket to ~2\" below the rim.",
+          "If using coco coir: pre-buffer with cal-mag solution (soak 1 hour, then drain)."
+        ]
+      },
+      {
+        "title": "Trellis Installation",
+        "steps": [
+          "Install vertical support: bamboo stakes (one per bucket) or horizontal wire/PVC frame at 6-7 feet.",
+          "Tie twine from trellis to base of each bucket.",
+          "Ensure trellis supports 5-10 kg per plant (loaded vines are heavy)."
+        ]
+      },
+      {
+        "title": "System Test (Dry Run)",
+        "steps": [
+          "Fill reservoir with plain water.",
+          "Run pump and verify each drip emitter delivers water evenly.",
+          "Check water drains from each bucket through siphon elbows into drain line and back to reservoir.",
+          "Verify siphon maintains ~1.5\" standing water in each bucket base.",
+          "Run 30 minutes. Check for leaks in all connections."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "nutrient-solution",
+    "title": "Nutrient Solution Preparation",
+    "sopNumber": "SOP-03",
+    "estimatedTime": "15-20 minutes",
+    "sections": [
+      {
+        "title": "Mixing Procedure",
+        "steps": [
+          "Fill reservoir with clean water to target volume (20L for NFT, 40-60L for Dutch Bucket).",
+          "Measure nutrient A concentrate (5-10mL per liter). Add to reservoir. Stir 30 seconds.",
+          "Measure nutrient B concentrate (same volume as A). Add to reservoir. Stir 60 seconds.",
+          "CRITICAL: Never mix A and B concentrates together before diluting!",
+          "Wait 5 minutes for solution to stabilize.",
+          "Measure EC with calibrated meter. Adjust to target range.",
+          "Measure pH. Adjust to 5.5-6.5 using pH Up/Down (1-2mL at a time, stir, wait 2 min, retest).",
+          "Record date, water volume, nutrient volumes, final pH, final EC in logbook."
+        ]
+      },
+      {
+        "title": "Reservoir Top-Up Protocol",
+        "steps": [
+          "NFT: Top up with plain water every 2-3 days. Do NOT add nutrients at every top-up.",
+          "Dutch Bucket: Top up daily in hot weather (plants consume 2-4L/plant/day in peak heat).",
+          "If EC drops below target after top-up, add small amounts of A+B until EC returns to range.",
+          "If EC rises above target, dilute with plain water."
+        ]
+      },
+      {
+        "title": "Full Reservoir Change (Every 2 Weeks)",
+        "steps": [
+          "Drain entire reservoir into garden bed (excellent soil fertilizer).",
+          "Scrub reservoir interior with clean water to remove biofilm/sediment.",
+          "Rinse pump and check for clogs.",
+          "Refill with fresh water and mix new nutrient batch.",
+          "Record the change in logbook."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "germination",
+    "title": "Seed Germination & Transplanting",
+    "sopNumber": "SOP-04",
+    "estimatedTime": "Varies",
+    "sections": [
+      {
+        "title": "Germination Setup",
+        "steps": [
+          "Fill seedling tray (128 or 72-hole) with pre-soaked rockwool cubes (pH 5.5-6.0, soak 30 min).",
+          "Shake excess water from cubes - moist but not waterlogged.",
+          "Plant seeds per crop-specific instructions.",
+          "Cover tray with plastic food wrap (humidity dome). Poke 3-4 holes for airflow.",
+          "Place in warm location (25-30C) with appropriate light conditions.",
+          "Mist with plain pH-adjusted water daily. Do not let cubes dry out.",
+          "Remove humidity dome once sprouts appear."
+        ]
+      },
+      {
+        "title": "Seedling Care (Days 1-14)",
+        "steps": [
+          "Once first true leaves appear, begin feeding with dilute nutrient solution (EC 0.4-0.8 mS/cm).",
+          "Provide 4-6 hours direct sunlight or 12-16 hours under grow lights.",
+          "Keep seedlings out of direct afternoon sun to prevent wilting.",
+          "Thin to one seedling per cube if multiple seeds sprouted."
+        ]
+      },
+      {
+        "title": "Transplanting to NFT System",
+        "steps": [
+          "Transplant when seedlings have 3-4 true leaves (7-14 days after sprouting).",
+          "Turn off pump temporarily.",
+          "Gently place seedling (in rockwool cube) into net basket.",
+          "Insert net basket into open NFT pipe site.",
+          "Ensure rockwool cube contacts the nutrient film flow.",
+          "Turn pump back on and verify nutrient solution touches roots.",
+          "Stagger plantings: transplant 9-18 seedlings every 7-10 days for continuous production."
+        ]
+      },
+      {
+        "title": "Transplanting to Dutch Buckets",
+        "steps": [
+          "Transplant when seedlings have 4-6 true leaves (14-21 days for fruiting crops).",
+          "Create hole in center of growing media deep enough for rockwool cube.",
+          "Place seedling into hole and gently pack media around it.",
+          "Position drip emitter to deliver solution to base of seedling.",
+          "Water immediately with manual pour of nutrient solution.",
+          "Attach twine clip to stem and begin training upward to trellis.",
+          "One plant per bucket for all fruiting crops."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "daily-operations",
+    "title": "Daily Operations Routine",
+    "sopNumber": "SOP-05",
+    "estimatedTime": "20-30 minutes",
+    "sections": [
+      {
+        "title": "Morning System Check (6:00-7:00 AM)",
+        "steps": [
+          "Walk entire grow area. Note any overnight changes, leaks, or pest activity.",
+          "Check reservoir water levels for both NFT and Dutch Bucket systems. Top up with plain water if below minimum mark.",
+          "Verify all pumps are running and timers are cycling correctly.",
+          "Verify NFT nutrient film is flowing through all 12 pipes evenly.",
+          "Verify drip emitters are flowing to all 8 Dutch Buckets.",
+          "Check air stone/air pump is running and producing visible bubbles in reservoirs."
+        ]
+      },
+      {
+        "title": "Water Quality Testing (7:00-7:15 AM)",
+        "steps": [
+          "Measure pH of both reservoirs using calibrated meter. Target: 5.5-6.5.",
+          "If pH is out of range, adjust with pH Up/Down (1-2mL at a time, stir, wait 2 min, retest).",
+          "Measure EC of both reservoirs. NFT target: 1.2-1.8 mS/cm. Dutch Bucket target: 2.0-3.5 mS/cm.",
+          "If EC is low, add small amounts of nutrient A then B. If EC is high, dilute with plain water.",
+          "Measure water temperature. Target: 18-24C. If above 26C, add frozen water bottles to reservoir.",
+          "Record pH, EC, water temp, and ambient temperature in logbook."
+        ]
+      },
+      {
+        "title": "Plant Inspection (7:15-7:30 AM)",
+        "steps": [
+          "Visual inspect all NFT plants: check for yellowing, wilting, tip burn, or pest damage.",
+          "Visual inspect all Dutch Bucket plants: check leaf color, fruit development, and stem health.",
+          "Check for aphids, whiteflies, or other insects on leaf undersides.",
+          "Look for signs of nutrient deficiency: yellow leaves (nitrogen), purple stems (phosphorus), brown edges (potassium).",
+          "Remove any dead or diseased leaves immediately. Dispose away from grow area.",
+          "Check Dutch Bucket trellis clips - re-clip any vines that have slipped."
+        ]
+      },
+      {
+        "title": "Evening Check (5:00-5:15 PM)",
+        "steps": [
+          "Verify pumps are still running. Check for any blockages that occurred during the day.",
+          "Re-check reservoir water levels (hot days can drop levels significantly).",
+          "Quick pH spot-check. Record any drift from morning reading.",
+          "Note ambient temperature and humidity for logbook.",
+          "Ensure shade cloth is properly positioned if temperatures exceeded 32C."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "harvest",
+    "title": "Harvest & Storage Procedures",
+    "sopNumber": "SOP-06",
+    "estimatedTime": "20-40 minutes",
+    "sections": [
+      {
+        "title": "NFT System Harvest (Leafy Greens)",
+        "steps": [
+          "Harvest early morning (before 8AM) when leaves are most turgid.",
+          "Use clean, sharp scissors. Cut entire plant at base, above rockwool cube.",
+          "For cut-and-come-again crops (kangkong, sweet potato tops, pandan): cut top 6-8\", leaving 3-4\" of stem.",
+          "Place harvested greens in clean container with damp cloth.",
+          "Remove spent net basket and rockwool cube. Clean the site.",
+          "Immediately transplant new seedling for continuous production.",
+          "Weigh all produce and record (crop type, weight, date)."
+        ]
+      },
+      {
+        "title": "Dutch Bucket Harvest (Fruit-Bearing)",
+        "steps": [
+          "Harvest when fruits reach full color and firmness.",
+          "Use clean pruning shears. Cut fruit stem 1-2cm above the fruit.",
+          "Handle fruits gently - bruised produce loses shelf life and market value.",
+          "Do NOT pull fruits by hand (damages plant, reduces future yields).",
+          "Weigh and record all harvested produce.",
+          "Sort by quality: Grade A (restaurant/CSA), Grade B (wet market), Grade C (meal prep/internal)."
+        ]
+      },
+      {
+        "title": "Post-Harvest Handling",
+        "steps": [
+          "Wash all leafy greens gently in clean, cool water immediately after harvest.",
+          "Spin or pat dry thoroughly - excess moisture accelerates spoilage.",
+          "Remove damaged, yellowed, or insect-damaged outer leaves before storage.",
+          "For fruits: wipe clean with damp cloth. Do NOT wash until ready to use (washing removes protective bloom).",
+          "Grade and separate produce: A-grade (pristine, uniform), B-grade (minor blemishes), C-grade (odd shapes, small damage).",
+          "Weigh each grade separately and record in logbook for revenue tracking."
+        ]
+      },
+      {
+        "title": "Storage - Leafy Greens",
+        "steps": [
+          "Wrap loosely in damp paper towel, then place in perforated plastic bag or sealed container.",
+          "Store in refrigerator at 2-5C. Do NOT freeze.",
+          "Kangkong: shelf life 5-7 days refrigerated. Best sold within 3 days.",
+          "Pechay: shelf life 5-7 days refrigerated. Wilts faster than kangkong if not kept moist.",
+          "Lettuce: shelf life 7-10 days refrigerated. Keep away from ethylene-producing fruits.",
+          "Mustard greens: shelf life 5-7 days. Flavor intensifies with age - sell fresh for milder taste.",
+          "Basil: Do NOT refrigerate below 4C (turns black). Store at 10-12C or in water on counter. Shelf life 5-7 days.",
+          "Sweet potato tops: shelf life 3-5 days refrigerated. Best sold same day or next day.",
+          "Pandan: shelf life 7-14 days refrigerated. Can be frozen for up to 3 months."
+        ]
+      },
+      {
+        "title": "Storage - Fruits & Vegetables",
+        "steps": [
+          "Tomatoes: store at 12-15C (NOT in fridge - cold kills flavor). Shelf life 7-14 days. Harvest slightly underripe for longer storage.",
+          "Eggplant: store at 10-12C. Shelf life 5-7 days. Wrap individually to prevent bruising.",
+          "Hot peppers: store at 7-10C. Shelf life 14-21 days. Can be dried for extended storage (months).",
+          "Bell peppers: store at 7-10C. Shelf life 7-14 days. Green peppers last longer than colored ones.",
+          "Cucumbers: store at 10-12C. Shelf life 7-10 days. Do NOT store near tomatoes or bananas (ethylene sensitivity).",
+          "Ampalaya: store at 10-12C. Shelf life 5-7 days. Harvest when still green and firm.",
+          "Sitaw: store at 7-10C. Shelf life 5-7 days. Bundle in 250g portions for wet market.",
+          "CRITICAL: Never store fruits and leafy greens together - ethylene from fruits causes rapid spoilage of greens."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "weekly-operations",
+    "title": "Weekly Operations Routine",
+    "sopNumber": "SOP-07",
+    "estimatedTime": "1-2 hours",
+    "sections": [
+      {
+        "title": "Harvest & Succession Planting",
+        "steps": [
+          "Harvest all mature NFT crops following SOP-06 harvest procedures.",
+          "Harvest ripe fruits from Dutch Bucket system following SOP-06.",
+          "Weigh and record all harvested produce by crop type and grade.",
+          "Transplant new seedlings into freshly harvested NFT sites for continuous production.",
+          "Sow new seeds in germination tray to maintain 2-week pipeline of seedlings.",
+          "Check seedling tray: thin overcrowded seedlings, feed with dilute nutrients (EC 0.4-0.8)."
+        ]
+      },
+      {
+        "title": "Root & Plant Health Inspection",
+        "steps": [
+          "Pull 2-3 random net baskets from NFT system. Roots should be white/cream colored.",
+          "Brown, slimy, or foul-smelling roots indicate root rot - treat immediately with hydrogen peroxide (3mL/L).",
+          "Inspect Dutch Bucket media surface for algae, salt buildup, or fungus.",
+          "Check all Dutch Bucket plants for proper trellis training. Re-clip as needed.",
+          "Prune any dead, yellowed, or diseased leaves from all plants. Dispose away from grow area.",
+          "For tomatoes and peppers: remove suckers, check for blossom end rot, ensure pollination."
+        ]
+      },
+      {
+        "title": "Equipment Calibration & Maintenance",
+        "steps": [
+          "Calibrate pH meter using pH 4.0 and pH 7.0 calibration solutions.",
+          "Calibrate EC meter using 1.413 mS/cm calibration solution.",
+          "Check pump flow rates - reduced flow may indicate clogging.",
+          "Inspect all hose connections and pipe joints for wear or slow leaks.",
+          "Clean air stones if bubble output has decreased.",
+          "Review week's logbook data for trends: pH drift, EC patterns, temperature highs/lows."
+        ]
+      },
+      {
+        "title": "Pest & Disease Scouting",
+        "steps": [
+          "Thoroughly inspect leaf undersides of all plants with magnifying glass if available.",
+          "Check for aphids (clusters on new growth), whiteflies (fly when disturbed), spider mites (fine webbing).",
+          "Look for fungal signs: powdery white coating, dark spots, fuzzy gray mold.",
+          "Apply preventive neem oil spray (5mL per liter) to all plants if no active pest treatment is ongoing.",
+          "Record any pest or disease findings in logbook with location and severity.",
+          "If active infestation found, isolate affected plants and begin treatment protocol immediately."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "biosecurity",
+    "title": "Biosecurity & Sanitation",
+    "sopNumber": "SOP-08",
+    "estimatedTime": "Ongoing",
+    "sections": [
+      {
+        "title": "Personal Hygiene",
+        "steps": [
+          "Wash hands with soap before handling plants, nutrients, or equipment.",
+          "Wear clean clothing/apron in grow area.",
+          "Do not enter grow area after working in soil garden without changing clothes and washing hands."
+        ]
+      },
+      {
+        "title": "Equipment Sanitation",
+        "steps": [
+          "Clean all cutting tools with rubbing alcohol before and after each use.",
+          "Sanitize net baskets between uses: soak in 10% bleach solution for 10 min, rinse.",
+          "Clean reservoirs with scrub brush and mild bleach during every full reservoir change.",
+          "Replace Dutch Bucket growing media every 12-18 months, sooner if disease appears."
+        ]
+      },
+      {
+        "title": "Pest Prevention",
+        "steps": [
+          "Inspect all new seedlings for pests before transplanting.",
+          "Remove and dispose of plants showing viral infection (mosaic patterns, severe stunting).",
+          "Apply preventive neem oil spray (5mL per liter) every 2 weeks on all plants.",
+          "Keep area around systems clean and free of dead plant material."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "monthly-operations",
+    "title": "Monthly Operations & Maintenance",
+    "sopNumber": "SOP-09",
+    "estimatedTime": "2-3 hours",
+    "sections": [
+      {
+        "title": "Deep System Cleaning",
+        "steps": [
+          "Flush all 12 NFT pipes with clean water to remove salt and biofilm buildup.",
+          "Flush Dutch Bucket drain lines with clean water. Check for blockages.",
+          "Clean or replace drip emitters showing signs of clogging (reduced/uneven flow).",
+          "Scrub reservoir interiors with brush and mild bleach solution (10mL bleach per liter).",
+          "Rinse all components thoroughly after bleach cleaning. Let air dry before refilling.",
+          "Inspect and clean pump intake filters. Replace if damaged."
+        ]
+      },
+      {
+        "title": "Infrastructure Inspection",
+        "steps": [
+          "Check NFT frame for stability. Tighten any loose bolts.",
+          "Verify NFT pipe slope is still at 2-3% grade (water should not pool).",
+          "Inspect Dutch Bucket trellis structure for stability. Repair or reinforce as needed.",
+          "Check all electrical connections: pump cables, timer, air pump. Look for fraying or water damage.",
+          "Inspect shade cloth for tears or UV degradation. Replace if compromised.",
+          "Check wheels/casters on NFT frame. Lubricate or replace if stuck."
+        ]
+      },
+      {
+        "title": "Growing Media & Supplies Audit",
+        "steps": [
+          "Inspect Dutch Bucket growing media condition. Replace if compacted, salt-crusted, or harboring disease.",
+          "Flush coco coir with plain water to leach accumulated salts if not replacing.",
+          "Inventory remaining supplies: nutrient A concentrate, nutrient B concentrate, pH Up, pH Down.",
+          "Inventory consumables: seeds, rockwool cubes, net baskets, sponges, vine clips.",
+          "Reorder any supplies below 2-week minimum stock level.",
+          "Check expiration dates on nutrient concentrates and calibration solutions."
+        ]
+      },
+      {
+        "title": "Data Review & Planning",
+        "steps": [
+          "Review monthly logbook: total yield per crop, average pH/EC, pest incidents, equipment issues.",
+          "Calculate revenue per crop and per system for the month.",
+          "Compare actual yield to expected yield. Investigate any crop underperforming by >20%.",
+          "Review succession planting schedule. Adjust timing if any gaps in production occurred.",
+          "Plan next month's planting: which crops to continue, add, or retire based on demand and performance.",
+          "Update financial records: expenses (nutrients, seeds, utilities) vs. revenue (sales by channel)."
+        ]
+      },
+      {
+        "title": "Quarterly Deep Maintenance (Every 3 Months)",
+        "steps": [
+          "Full system shutdown: drain both reservoirs completely.",
+          "Run dilute hydrogen peroxide (3%) through all pipes and lines to sterilize.",
+          "Replace air stones (they clog and lose efficiency over time).",
+          "Deep clean all net baskets - soak in bleach solution, scrub, rinse.",
+          "Inspect and replace any degraded hoses, fittings, or seals.",
+          "Recalibrate all meters with fresh calibration solutions. Replace probes if readings are unstable."
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,595 @@
+{
+  "designSystem": {
+    "colorTokens": {
+      "primary": {
+        "green500": "#4CAF50",
+        "green600": "#43A047",
+        "green700": "#388E3C",
+        "green800": "#2E7D32",
+        "greenBright": "#66BB6A",
+        "greenAccent": "#76FF03",
+        "description": "Primary action color — used for CTAs, active chips, FABs, and interactive affordances. The bright green (#76FF03 / #66BB6A) is reserved for high-emphasis buttons and iconography."
+      },
+      "surface": {
+        "darkForest": "#0D2818",
+        "darkForestMid": "#1A3C28",
+        "darkForestLight": "#264D38",
+        "cardDark": "rgba(20, 60, 35, 0.85)",
+        "cardGlass": "rgba(255, 255, 255, 0.08)",
+        "cardGlassHover": "rgba(255, 255, 255, 0.12)",
+        "description": "Deep forest greens form the primary background palette. Cards and panels use semi-transparent dark greens with subtle glassmorphism to create depth without competing with plant imagery."
+      },
+      "neutral": {
+        "white": "#FFFFFF",
+        "white90": "rgba(255, 255, 255, 0.9)",
+        "white70": "rgba(255, 255, 255, 0.7)",
+        "white50": "rgba(255, 255, 255, 0.5)",
+        "white30": "rgba(255, 255, 255, 0.3)",
+        "white10": "rgba(255, 255, 255, 0.1)",
+        "gray100": "#F5F5F5",
+        "gray200": "#E8E8E8",
+        "gray800": "#2D2D2D",
+        "description": "White at varying opacities is the primary text and icon color against dark backgrounds. Opacity levels create typographic hierarchy without introducing additional hues."
+      },
+      "semantic": {
+        "success": "#66BB6A",
+        "warning": "#FFB74D",
+        "error": "#EF5350",
+        "info": "#42A5F5"
+      },
+      "background": {
+        "screenPrimary": "#0D2818",
+        "screenGradient": "linear-gradient(180deg, #0D2818 0%, #1A3C28 50%, #0D2818 100%)",
+        "onboardingOverlay": "linear-gradient(180deg, rgba(0,0,0,0) 0%, rgba(13,40,24,0.85) 60%, rgba(13,40,24,0.95) 100%)",
+        "externalPageBg": "#E8F0E8",
+        "description": "Screens use solid dark forest green or subtle vertical gradients. The onboarding screen uses a bottom-heavy gradient overlay on photography. The outer frame/presentation background is a muted sage green (#E8F0E8)."
+      }
+    },
+
+    "typography": {
+      "fontFamily": {
+        "primary": "SF Pro Display, Inter, -apple-system, sans-serif",
+        "secondary": "SF Pro Text, Inter, -apple-system, sans-serif",
+        "display": "SF Pro Display, Inter, sans-serif",
+        "description": "System San Francisco stack for iOS nativity. Inter as cross-platform fallback."
+      },
+      "scale": {
+        "heroDisplay": {
+          "fontSize": "72-96px",
+          "fontWeight": 800,
+          "lineHeight": 0.95,
+          "letterSpacing": "-2px",
+          "textTransform": "uppercase",
+          "usage": "Onboarding splash hero text ('LEAF'). Mixed-weight treatment where individual letters alternate between outline/stroke and filled styles to create visual interest."
+        },
+        "h1": {
+          "fontSize": "28-32px",
+          "fontWeight": 700,
+          "lineHeight": 1.2,
+          "letterSpacing": "-0.5px",
+          "usage": "Screen titles — 'My Garden', product name on detail page ('Aloe Vera Alant')"
+        },
+        "h2": {
+          "fontSize": "20-22px",
+          "fontWeight": 600,
+          "lineHeight": 1.3,
+          "letterSpacing": "-0.3px",
+          "usage": "Section headers — 'Discover new plants'"
+        },
+        "h3": {
+          "fontSize": "17-18px",
+          "fontWeight": 600,
+          "lineHeight": 1.35,
+          "usage": "Card titles — plant names in list items ('Aloe Vera Plant')"
+        },
+        "bodyLarge": {
+          "fontSize": "15-16px",
+          "fontWeight": 400,
+          "lineHeight": 1.5,
+          "usage": "Primary body text, product descriptions"
+        },
+        "bodySmall": {
+          "fontSize": "13-14px",
+          "fontWeight": 400,
+          "lineHeight": 1.45,
+          "color": "white70",
+          "usage": "Subtitle text, secondary info — '(you have 5 plants)', onboarding description"
+        },
+        "caption": {
+          "fontSize": "11-12px",
+          "fontWeight": 500,
+          "lineHeight": 1.3,
+          "usage": "Plant labels under garden thumbnails ('Snake Plant', 'Peace Lily'), tab bar labels"
+        },
+        "price": {
+          "fontSize": "16px",
+          "fontWeight": 700,
+          "lineHeight": 1,
+          "usage": "Price tags displayed in pill/badge format ('$20')"
+        },
+        "button": {
+          "fontSize": "16-17px",
+          "fontWeight": 600,
+          "lineHeight": 1,
+          "usage": "CTA button text — 'Get Started', 'Add to cart'"
+        },
+        "chipLabel": {
+          "fontSize": "14px",
+          "fontWeight": 500,
+          "lineHeight": 1,
+          "usage": "Filter chip labels — 'All', 'Outdoor', 'Indoor', 'Garden'"
+        }
+      }
+    },
+
+    "spacing": {
+      "unit": 4,
+      "scale": {
+        "xxs": "4px",
+        "xs": "8px",
+        "sm": "12px",
+        "md": "16px",
+        "lg": "20px",
+        "xl": "24px",
+        "xxl": "32px",
+        "xxxl": "40px",
+        "jumbo": "48px"
+      },
+      "screenPadding": {
+        "horizontal": "20-24px",
+        "top": "safe-area-inset + 12px",
+        "bottom": "safe-area-inset + 16px"
+      },
+      "sectionGap": "24-28px",
+      "cardInternalPadding": "16px",
+      "gridGutter": "12-16px"
+    },
+
+    "borderRadius": {
+      "none": "0px",
+      "sm": "8px",
+      "md": "12px",
+      "lg": "16px",
+      "xl": "20px",
+      "xxl": "24px",
+      "pill": "999px",
+      "usage": {
+        "cards": "16-20px — product cards, garden plant thumbnails",
+        "buttons": "999px (pill) — primary CTAs, chip filters",
+        "thumbnails": "16px — garden plant image cards",
+        "fab": "50% — circular floating action buttons",
+        "bottomSheet": "24px top-left, 24px top-right — glassmorphism panels",
+        "priceBadge": "8px — small pill for price display"
+      }
+    },
+
+    "elevation": {
+      "level0": {
+        "boxShadow": "none",
+        "usage": "Flat elements on same surface plane"
+      },
+      "level1": {
+        "boxShadow": "0 2px 8px rgba(0, 0, 0, 0.15)",
+        "usage": "Subtle card lift — garden thumbnails"
+      },
+      "level2": {
+        "boxShadow": "0 4px 16px rgba(0, 0, 0, 0.25)",
+        "usage": "Product cards, floating panels"
+      },
+      "level3": {
+        "boxShadow": "0 8px 32px rgba(0, 0, 0, 0.35)",
+        "usage": "FABs, bottom CTAs, modal overlays"
+      },
+      "glassmorphism": {
+        "backdropFilter": "blur(20px)",
+        "background": "rgba(20, 60, 35, 0.7)",
+        "border": "1px solid rgba(255, 255, 255, 0.08)",
+        "usage": "Onboarding bottom panel, product description overlay, bottom navigation bar"
+      }
+    },
+
+    "iconography": {
+      "system": "SF Symbols / Lucide / Phosphor",
+      "style": "Outlined, 1.5-2px stroke weight, rounded caps",
+      "sizes": {
+        "xs": "16px",
+        "sm": "20px",
+        "md": "24px",
+        "lg": "28px",
+        "xl": "32px"
+      },
+      "instances": {
+        "hamburgerMenu": "Three horizontal lines — top-right on onboarding",
+        "home": "House outline — bottom tab, filled when active",
+        "search": "Magnifying glass — bottom tab",
+        "cart": "Shopping bag with checkmark — bottom tab, also in detail header",
+        "profile": "Person outline — bottom tab",
+        "add": "Plus symbol inside circle — FAB for adding plants",
+        "back": "Left arrow in circle — detail page navigation",
+        "play": "Right-pointing triangle in circle — onboarding video/start CTA",
+        "chevronDown": "Down-pointing chevron — expand/more indicator on detail page",
+        "arrowRight": "Right arrow — 'Get Started' button leading icon",
+        "chevronTriple": "Three right chevrons (>>>) — swipe affordance on onboarding CTA",
+        "notification": "Bell or message icon with dot indicator — home screen top-right"
+      },
+      "color": {
+        "default": "white (rgba(255,255,255,0.9))",
+        "onGreen": "#FFFFFF",
+        "active": "#66BB6A",
+        "inactive": "rgba(255,255,255,0.5)"
+      }
+    },
+
+    "components": {
+      "statusBar": {
+        "style": "light-content",
+        "time": "9:41 (iOS standard)",
+        "indicators": "Signal bars, WiFi, Battery — all white",
+        "background": "transparent (overlays screen content)"
+      },
+
+      "navigationBar": {
+        "topBar": {
+          "height": "44-56px (below safe area)",
+          "background": "transparent",
+          "leadingAction": "Back arrow (circle-enclosed) or Logo",
+          "trailingAction": "Hamburger menu or Cart icon",
+          "titleAlignment": "left-aligned below bar, not in bar itself"
+        }
+      },
+
+      "tabBar": {
+        "position": "bottom, fixed",
+        "height": "60-70px + safe area",
+        "background": "glassmorphism (rgba(20, 60, 35, 0.8) + blur(20px))",
+        "border": "1px solid rgba(255,255,255,0.06) top edge",
+        "items": 4,
+        "layout": "icon (24px) above label (11px), centered, equal width distribution",
+        "activeState": {
+          "iconColor": "#FFFFFF",
+          "labelColor": "#FFFFFF",
+          "indicator": "none visible (relies on opacity/color shift)"
+        },
+        "inactiveState": {
+          "iconColor": "rgba(255,255,255,0.5)",
+          "labelColor": "rgba(255,255,255,0.5)"
+        },
+        "tabs": ["Home", "Search", "Cart", "Profile"]
+      },
+
+      "fab": {
+        "size": "48-52px",
+        "borderRadius": "50%",
+        "background": "#4CAF50",
+        "iconColor": "#FFFFFF",
+        "icon": "plus",
+        "elevation": "level3",
+        "position": "contextual (next to section headers)",
+        "description": "Floating action button for adding plants to garden. Appears inline next to 'My Garden' header, not screen-fixed."
+      },
+
+      "gardenThumbnailCard": {
+        "width": "140-160px",
+        "height": "140-160px",
+        "borderRadius": "16px",
+        "background": "rgba(255,255,255,0.06)",
+        "border": "1px solid rgba(255,255,255,0.08)",
+        "layout": "horizontal scroll, snap-to-card",
+        "content": {
+          "image": "Center-aligned plant photo, ~100px tall, natural cutout (no background or transparent bg)",
+          "label": "Plant name below card, 12-13px, white70, center-aligned"
+        },
+        "scrollBehavior": "horizontalScroll with peek (next card partially visible to invite scroll)"
+      },
+
+      "filterChips": {
+        "height": "36-40px",
+        "borderRadius": "999px (pill)",
+        "paddingHorizontal": "16-20px",
+        "layout": "horizontal scroll row",
+        "gap": "8-10px",
+        "activeState": {
+          "background": "#4CAF50",
+          "textColor": "#FFFFFF",
+          "fontWeight": 600
+        },
+        "inactiveState": {
+          "background": "rgba(255,255,255,0.08)",
+          "textColor": "rgba(255,255,255,0.7)",
+          "border": "1px solid rgba(255,255,255,0.12)",
+          "fontWeight": 500
+        },
+        "options": ["All", "Outdoor", "Indoor", "Garden"]
+      },
+
+      "productListCard": {
+        "layout": "horizontal — image left, content right",
+        "height": "auto (~120-140px)",
+        "borderRadius": "16-20px",
+        "background": "rgba(255,255,255,0.06)",
+        "border": "1px solid rgba(255,255,255,0.08)",
+        "padding": "12-16px",
+        "content": {
+          "image": {
+            "size": "80-100px",
+            "position": "left, vertically centered",
+            "borderRadius": "12px",
+            "background": "transparent / slight dark overlay"
+          },
+          "textBlock": {
+            "title": "17-18px, white, semibold",
+            "description": "13-14px, white70, 2-3 lines max with ellipsis",
+            "price": {
+              "display": "pill badge",
+              "background": "rgba(255,255,255,0.1)",
+              "borderRadius": "8px",
+              "padding": "4px 10px",
+              "fontWeight": 700
+            }
+          },
+          "addButton": {
+            "position": "bottom-right of card",
+            "size": "36-40px",
+            "borderRadius": "50%",
+            "background": "#4CAF50",
+            "icon": "plus, white, 20px"
+          }
+        }
+      },
+
+      "productDetailPage": {
+        "layout": "full-screen vertical scroll",
+        "header": {
+          "background": "dark forest green, extends behind status bar",
+          "backButton": {
+            "icon": "left arrow",
+            "container": "40px circle, rgba(255,255,255,0.1)",
+            "position": "top-left"
+          },
+          "cartButton": {
+            "icon": "shopping bag",
+            "container": "40px circle, rgba(255,255,255,0.1)",
+            "position": "top-right"
+          }
+        },
+        "imageGallery": {
+          "layout": "vertical stack — large hero image (~55% of screen height) + 2 smaller thumbnails",
+          "heroImage": {
+            "width": "100%",
+            "height": "~280-320px",
+            "objectFit": "contain",
+            "background": "transparent over dark green"
+          },
+          "thumbnails": {
+            "count": 2,
+            "size": "80-90px",
+            "borderRadius": "12px",
+            "alignment": "right-aligned, stacked vertically",
+            "background": "rgba(255,255,255,0.06)"
+          }
+        },
+        "infoSection": {
+          "title": "28-32px, bold, white",
+          "description": "14-15px, white80, line-height 1.5, up to 5-6 lines",
+          "expandToggle": {
+            "icon": "chevron down in circle",
+            "size": "36px",
+            "alignment": "center"
+          }
+        },
+        "ctaButton": {
+          "position": "bottom-fixed (above safe area)",
+          "width": "calc(100% - 40px)",
+          "height": "52-56px",
+          "borderRadius": "999px",
+          "background": "linear-gradient(90deg, #43A047, #66BB6A)",
+          "textColor": "#FFFFFF",
+          "fontSize": "16-17px",
+          "fontWeight": 600,
+          "icon": "cart icon, left of text",
+          "label": "Add to cart",
+          "elevation": "level3"
+        }
+      },
+
+      "onboardingScreen": {
+        "layout": "full-bleed background image with gradient overlay bottom half",
+        "backgroundImage": {
+          "content": "Close-up macro shot of a young green seedling/plant in rich soil with shallow depth of field and warm-cool forest lighting",
+          "treatment": "full bleed, edge to edge, top to bottom"
+        },
+        "logo": {
+          "position": "top-left, below status bar",
+          "format": "Icon (leaf glyph) + 'LEAF TREE' wordmark, white",
+          "height": "28-32px"
+        },
+        "heroText": {
+          "content": "LEAF",
+          "treatment": "Mixed typography — 'L' outline stroke only, 'E' solid green fill, 'A' outline, 'F' solid green fill (alternating outline/fill pattern)",
+          "fontSize": "80-96px",
+          "fontWeight": 800,
+          "position": "center-left, middle third of screen",
+          "colors": {
+            "outlineLetters": "rgba(255,255,255,0.9), 2px stroke, no fill",
+            "filledLetters": "#4CAF50, solid fill"
+          }
+        },
+        "descriptionText": {
+          "content": "Leaf is a modern, user-friendly tree-focused app that easily lets you buy, identify, and care for plants.",
+          "position": "lower third, left-aligned",
+          "maxWidth": "280px",
+          "fontSize": "14-15px",
+          "color": "rgba(255,255,255,0.8)",
+          "emoji": "Plant emoji at end"
+        },
+        "playButton": {
+          "position": "lower-left area, above CTA bar",
+          "size": "56-64px",
+          "borderRadius": "50%",
+          "background": "#4CAF50",
+          "icon": "play triangle, white"
+        },
+        "ctaBar": {
+          "position": "bottom-fixed",
+          "height": "52-56px",
+          "borderRadius": "999px",
+          "background": "rgba(255,255,255,0.08)",
+          "border": "1px solid rgba(255,255,255,0.12)",
+          "layout": "three-part — left circle icon (arrow-right, green bg), center text ('Get Started'), right chevrons (>>>)",
+          "leftIcon": {
+            "size": "40px",
+            "borderRadius": "50%",
+            "background": "#4CAF50",
+            "icon": "arrow-right, white"
+          },
+          "centerText": {
+            "fontSize": "16px",
+            "fontWeight": 600,
+            "color": "white"
+          },
+          "rightIndicator": {
+            "content": ">>>",
+            "color": "rgba(255,255,255,0.4)",
+            "animation": "subtle right-slide pulse suggesting swipe gesture"
+          }
+        }
+      },
+
+      "avatarBadge": {
+        "size": "44-48px",
+        "borderRadius": "50%",
+        "border": "2px solid rgba(255,255,255,0.2)",
+        "position": "home screen, top-left below status bar",
+        "content": "User profile photo"
+      }
+    },
+
+    "imagery": {
+      "plantPhotography": {
+        "style": "High-quality studio-lit product photography with transparent or solid dark backgrounds. Plants are shot in their pots/containers with clean edges, no harsh shadows. Slightly desaturated to harmonize with the dark green UI.",
+        "formats": "PNG with transparency preferred for cards and detail views. JPEG for full-bleed backgrounds.",
+        "aspectRatios": {
+          "thumbnail": "1:1 (garden grid cards)",
+          "listCard": "1:1 (left-aligned in product list)",
+          "detailHero": "3:4 or 2:3 (product detail main image)",
+          "detailThumbnail": "1:1 (product detail gallery side thumbnails)"
+        }
+      },
+      "backgroundPhotography": {
+        "style": "Macro nature photography — close-up of seedlings, leaves, soil, moss. Warm-cool natural lighting with shallow depth of field. High resolution, atmospheric.",
+        "treatment": "Gradient overlay from transparent top to 85-95% opacity dark green bottom"
+      }
+    },
+
+    "motion": {
+      "transitions": {
+        "screenNavigation": "slide-left / slide-right, 300ms ease-in-out",
+        "cardAppear": "fade-up, 200ms ease-out, staggered 50ms per item",
+        "chipSelect": "background-color 150ms ease, scale 0.95 -> 1.0 on press",
+        "fabPress": "scale 0.9 on press, 1.05 on release, 120ms",
+        "bottomSheet": "slide-up 400ms cubic-bezier(0.16, 1, 0.3, 1)",
+        "scrollSnap": "smooth snap-x mandatory for horizontal scroll sections"
+      },
+      "microInteractions": {
+        "addToCart": "Icon rotates 90° (plus to check), badge count increment",
+        "plantSelect": "Card scale 0.97 on press, border glow green",
+        "swipeToStart": "Onboarding CTA bar — slide handle right with spring physics"
+      }
+    },
+
+    "patterns": {
+      "scrollBehavior": {
+        "gardenSection": "Horizontal scroll with snap-to-item, partial peek of next card (~20px visible)",
+        "discoverSection": "Vertical scroll, card list with 12px gap",
+        "filterChips": "Horizontal scroll, no snap, free scroll",
+        "detailGallery": "Vertical stack, no scroll — all images visible in viewport"
+      },
+      "informationArchitecture": {
+        "homeScreen": [
+          "1. User avatar + notification actions (top bar)",
+          "2. 'My Garden' section with count + add FAB",
+          "3. Horizontal garden plant carousel",
+          "4. 'Discover new plants' section header",
+          "5. Horizontal filter chips (All, Outdoor, Indoor, Garden)",
+          "6. Vertical product card list (scrollable)"
+        ],
+        "detailScreen": [
+          "1. Transparent top bar (back + cart)",
+          "2. Hero product image (large, centered)",
+          "3. Side thumbnail gallery",
+          "4. Product title",
+          "5. Product description (expandable)",
+          "6. Fixed bottom 'Add to cart' CTA"
+        ],
+        "onboardingScreen": [
+          "1. Full-bleed nature background",
+          "2. Logo (top-left)",
+          "3. Hero display typography (center)",
+          "4. App description text (lower-left)",
+          "5. Play button (lower-left)",
+          "6. 'Get Started' swipe CTA bar (bottom-fixed)"
+        ]
+      }
+    },
+
+    "accessibility": {
+      "contrastRatios": {
+        "primaryText": "White (#FFF) on dark green (#0D2818) — ~14.5:1 (AAA pass)",
+        "secondaryText": "White 70% on dark green — ~9.8:1 (AAA pass)",
+        "greenButton": "White on #4CAF50 — ~3.2:1 (AA large text pass, consider darkening to #388E3C for small text)",
+        "priceBadge": "White on glass panel — verify minimum 4.5:1 in implementation"
+      },
+      "touchTargets": {
+        "minimum": "44x44px (iOS HIG standard)",
+        "fab": "48-52px — passes",
+        "tabBarItems": "~80px wide x 60px tall — passes",
+        "chipFilters": "~60-80px wide x 36-40px tall — passes (height could be 44px for better accessibility)"
+      },
+      "dynamicType": "Support iOS Dynamic Type scaling for body and caption styles",
+      "voiceOver": {
+        "gardenCards": "Announce plant name + position ('Snake Plant, 1 of 5')",
+        "productCards": "Announce name + price + 'double tap to view details'",
+        "fab": "'Add new plant to garden, button'",
+        "filterChips": "Announce as toggle buttons with selected state"
+      }
+    },
+
+    "designTokensCSS": {
+      "description": "CSS custom properties for implementation reference",
+      "tokens": {
+        "--color-primary": "#4CAF50",
+        "--color-primary-light": "#66BB6A",
+        "--color-primary-dark": "#388E3C",
+        "--color-accent": "#76FF03",
+        "--color-bg-screen": "#0D2818",
+        "--color-bg-card": "rgba(20, 60, 35, 0.85)",
+        "--color-bg-glass": "rgba(255, 255, 255, 0.08)",
+        "--color-bg-glass-border": "rgba(255, 255, 255, 0.08)",
+        "--color-text-primary": "#FFFFFF",
+        "--color-text-secondary": "rgba(255, 255, 255, 0.7)",
+        "--color-text-tertiary": "rgba(255, 255, 255, 0.5)",
+        "--color-text-disabled": "rgba(255, 255, 255, 0.3)",
+        "--radius-sm": "8px",
+        "--radius-md": "12px",
+        "--radius-lg": "16px",
+        "--radius-xl": "20px",
+        "--radius-xxl": "24px",
+        "--radius-pill": "999px",
+        "--space-xs": "8px",
+        "--space-sm": "12px",
+        "--space-md": "16px",
+        "--space-lg": "20px",
+        "--space-xl": "24px",
+        "--space-xxl": "32px",
+        "--blur-glass": "blur(20px)",
+        "--shadow-card": "0 4px 16px rgba(0, 0, 0, 0.25)",
+        "--shadow-fab": "0 8px 32px rgba(0, 0, 0, 0.35)",
+        "--font-display": "'SF Pro Display', 'Inter', -apple-system, sans-serif",
+        "--font-body": "'SF Pro Text', 'Inter', -apple-system, sans-serif",
+        "--transition-fast": "150ms ease",
+        "--transition-normal": "300ms ease-in-out",
+        "--transition-slow": "400ms cubic-bezier(0.16, 1, 0.3, 1)"
+      }
+    }
+  }
+}

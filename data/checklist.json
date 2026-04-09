@@ -1,0 +1,39 @@
+{
+  "daily": [
+    { "id": "d1", "task": "Check reservoir water level - top up with plain water if below minimum mark", "system": "Both", "time": "2 min" },
+    { "id": "d2", "task": "Measure pH of both reservoirs - target 5.5-6.5. Adjust with pH Up/Down if out of range", "system": "Both", "time": "2 min" },
+    { "id": "d3", "task": "Measure EC - NFT target 1.2-1.8 mS/cm; Dutch Bucket target 2.0-3.5 mS/cm", "system": "Both", "time": "2 min" },
+    { "id": "d4", "task": "Record pH, EC, water temperature, and ambient temperature in logbook", "system": "Both", "time": "1 min" },
+    { "id": "d5", "task": "Verify pump is running and timer cycling correctly", "system": "Both", "time": "1 min" },
+    { "id": "d6", "task": "Verify drip emitters are flowing to all 8 Dutch buckets", "system": "Dutch Bucket", "time": "1 min" },
+    { "id": "d7", "task": "Verify nutrient film is flowing through all 12 NFT pipes", "system": "NFT", "time": "1 min" },
+    { "id": "d8", "task": "Visual inspect all plants: yellowing, wilting, pest damage, leaf spots", "system": "Both", "time": "3 min" },
+    { "id": "d9", "task": "Check air stone/air pump is running and producing visible bubbles", "system": "Both", "time": "1 min" }
+  ],
+  "every2to3Days": [
+    { "id": "e1", "task": "Prune tomato and pepper suckers (pinch off side shoots)", "system": "Dutch Bucket", "time": "5 min" },
+    { "id": "e2", "task": "Clip growing stems to trellis twine using vine clips", "system": "Dutch Bucket", "time": "3 min" },
+    { "id": "e3", "task": "Check for algae growth on surfaces, pipes, or reservoir lid", "system": "Both", "time": "2 min" },
+    { "id": "e4", "task": "Pinch flower buds on basil plants to promote leaf growth", "system": "NFT", "time": "2 min" }
+  ],
+  "weekly": [
+    { "id": "w1", "task": "Harvest mature crops from both systems", "system": "Both", "time": "10-20 min" },
+    { "id": "w2", "task": "Transplant new seedlings into freshly harvested NFT sites", "system": "NFT", "time": "10 min" },
+    { "id": "w3", "task": "Deep inspect root health - pull 1-2 net baskets (roots should be white/cream)", "system": "NFT", "time": "3 min" },
+    { "id": "w4", "task": "Calibrate pH and EC meters using calibration solutions", "system": "Both", "time": "5 min" },
+    { "id": "w5", "task": "Weigh and record all harvested produce for yield tracking", "system": "Both", "time": "5 min" },
+    { "id": "w6", "task": "Check seedling tray: thin, feed, and prepare next batch", "system": "Both", "time": "10 min" }
+  ],
+  "biweekly": [
+    { "id": "b1", "task": "Full reservoir change for both systems", "system": "Both", "time": "30 min" },
+    { "id": "b2", "task": "Clean reservoir interior, pump intake filter, and air stones", "system": "Both", "time": "15 min" },
+    { "id": "b3", "task": "Inspect all hose connections, drip emitters, pipe joints for wear/leaks", "system": "Both", "time": "10 min" }
+  ],
+  "monthly": [
+    { "id": "m1", "task": "Flush all NFT pipes and Dutch Bucket drain lines with clean water", "system": "Both", "time": "20 min" },
+    { "id": "m2", "task": "Clean or replace drip emitters showing signs of clogging", "system": "Dutch Bucket", "time": "15 min" },
+    { "id": "m3", "task": "Inspect trellis structure for stability and repair as needed", "system": "Dutch Bucket", "time": "10 min" },
+    { "id": "m4", "task": "Review monthly logbook data: trends in pH/EC drift, yield, pests", "system": "Both", "time": "15 min" },
+    { "id": "m5", "task": "Restock supplies: nutrient concentrate, pH adjusters, seeds, rockwool", "system": "Both", "time": "varies" }
+  ]
+}

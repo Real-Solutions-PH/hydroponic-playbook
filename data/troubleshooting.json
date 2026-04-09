@@ -1,0 +1,90 @@
+[
+  {
+    "id": "algae",
+    "problem": "Algae growth (green slime) in pipes or reservoir",
+    "cause": "Light reaching nutrient solution",
+    "solution": "Cover all exposed water surfaces. Use opaque reservoir and dark pipes. Clean affected areas with 3% hydrogen peroxide solution.",
+    "system": "Both",
+    "severity": "medium"
+  },
+  {
+    "id": "yellow-leaves",
+    "problem": "Yellowing lower leaves",
+    "cause": "Nitrogen deficiency (EC too low)",
+    "solution": "Measure EC. If below target, add A+B nutrients incrementally until EC is in range. Check that pump is running.",
+    "system": "Both",
+    "severity": "medium"
+  },
+  {
+    "id": "burnt-tips",
+    "problem": "Burnt/brown leaf tips",
+    "cause": "EC too high (over-fertilization)",
+    "solution": "Dilute reservoir with fresh water until EC drops to target. Flush NFT pipes with clean water.",
+    "system": "Both",
+    "severity": "medium"
+  },
+  {
+    "id": "wilting",
+    "problem": "Wilting despite adequate water",
+    "cause": "Root rot from low dissolved oxygen",
+    "solution": "Check air pump/air stone. Increase pump cycling frequency. Check for blocked drainage. Inspect roots - brown/slimy roots indicate rot.",
+    "system": "Both",
+    "severity": "high"
+  },
+  {
+    "id": "bolting",
+    "problem": "Plants bolting (flowering prematurely)",
+    "cause": "Temperature above 30C for lettuce",
+    "solution": "Install 50% shade cloth. Move NFT unit to cooler location. Switch to heat-tolerant varieties.",
+    "system": "NFT",
+    "severity": "medium"
+  },
+  {
+    "id": "blossom-end-rot",
+    "problem": "Blossom end rot on tomatoes/peppers",
+    "cause": "Calcium deficiency or irregular watering",
+    "solution": "Add calcium supplement (Cal-Mag). Ensure drip schedule is consistent. Check that siphon elbows maintain 1.5\" water level.",
+    "system": "Dutch Bucket",
+    "severity": "high"
+  },
+  {
+    "id": "aphids",
+    "problem": "Aphids or whiteflies on leaves",
+    "cause": "No pest management protocol",
+    "solution": "Apply neem oil spray (5mL per liter of water). Remove heavily infested leaves. Check undersides of leaves.",
+    "system": "Both",
+    "severity": "medium"
+  },
+  {
+    "id": "clogged-emitters",
+    "problem": "Clogged drip emitters",
+    "cause": "Mineral buildup or debris in line",
+    "solution": "Remove and soak emitters in vinegar solution for 1 hour. Flush supply line. Install inline filter on pump if not present.",
+    "system": "Dutch Bucket",
+    "severity": "medium"
+  },
+  {
+    "id": "ph-drift",
+    "problem": "pH drifting above 6.5 repeatedly",
+    "cause": "High alkalinity source water",
+    "solution": "Test source water alkalinity. Use pH Down more aggressively. Consider pre-treating water. Change reservoir more frequently.",
+    "system": "Both",
+    "severity": "medium"
+  },
+  {
+    "id": "no-flow",
+    "problem": "No flow from NFT pipe",
+    "cause": "Blockage, pump failure, or kinked hose",
+    "solution": "Check pump is running. Inspect hose for kinks. Check pipe inlet for root mass blockage. Clear and restart.",
+    "system": "NFT",
+    "severity": "high"
+  },
+  {
+    "id": "high-temp",
+    "problem": "Reservoir temperature above 30C",
+    "cause": "Direct sunlight on reservoir or ambient heat",
+    "solution": "Move reservoir to shade. Wrap in reflective material. Add frozen water bottles (temporary). Ensure air stone is running.",
+    "system": "Both",
+    "severity": "high"
+  }
+]
