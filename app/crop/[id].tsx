@@ -1,4 +1,4 @@
-import { View, Text, ScrollView, StyleSheet } from 'react-native';
+import { View, Text, ScrollView, StyleSheet, Image } from 'react-native';
 import { useLocalSearchParams, Stack } from 'expo-router';
 import { Ionicons } from '@expo/vector-icons';
 import { Colors, FontSize, Spacing, BorderRadius } from '../../constants/theme';
@@ -7,6 +7,7 @@ import { Card } from '../../components/Card';
 import { InfoGrid } from '../../components/InfoRow';
 import { SystemBadge, Badge } from '../../components/Badge';
 import { useCrop } from '../../hooks/useCrops';
+import { cropImages } from '../../constants/cropImages';
 
 interface StatCardProps {
   icon: keyof typeof Ionicons.glyphMap;
@@ -63,13 +64,30 @@ export default function CropDetailScreen() {
       >
         {/* Header */}
         <View style={styles.header}>
-          <View style={[styles.headerIcon, { backgroundColor: isNFT ? Colors.nftLight : Colors.dutchBucketLight }]}>
-            <Ionicons
-              name={isNFT ? 'leaf' : 'nutrition'}
-              size={36}
-              color={accentColor}
-            />
-          </View>
+          {cropImages[id] ? (
+            <View style={styles.cropImageContainer}>
+              <Image
+                source={cropImages[id]}
+                style={styles.cropImage}
+                resizeMode="cover"
+              />
+              <View style={[styles.cropImageBadge, { backgroundColor: isNFT ? Colors.nftLight : Colors.dutchBucketLight }]}>
+                <Ionicons
+                  name={isNFT ? 'leaf' : 'nutrition'}
+                  size={14}
+                  color={accentColor}
+                />
+              </View>
+            </View>
+          ) : (
+            <View style={[styles.headerIcon, { backgroundColor: isNFT ? Colors.nftLight : Colors.dutchBucketLight }]}>
+              <Ionicons
+                name={isNFT ? 'leaf' : 'nutrition'}
+                size={36}
+                color={accentColor}
+              />
+            </View>
+          )}
           <Text style={styles.name}>{crop.name}</Text>
           <Text style={styles.altName}>{crop.altName}</Text>
           <View style={styles.badges}>
@@ -330,6 +348,29 @@ const styles = StyleSheet.create({
   header: {
     alignItems: 'center',
     marginBottom: Spacing.xl,
+  },
+  cropImageContainer: {
+    position: 'relative',
+    marginBottom: Spacing.md,
+  },
+  cropImage: {
+    width: 140,
+    height: 140,
+    borderRadius: 70,
+    borderWidth: 3,
+    borderColor: 'rgba(255, 255, 255, 0.15)',
+  },
+  cropImageBadge: {
+    position: 'absolute',
+    bottom: 4,
+    right: 4,
+    width: 28,
+    height: 28,
+    borderRadius: 14,
+    alignItems: 'center',
+    justifyContent: 'center',
+    borderWidth: 2,
+    borderColor: 'rgba(255,255,255,0.2)',
   },
   headerIcon: {
     width: 72,

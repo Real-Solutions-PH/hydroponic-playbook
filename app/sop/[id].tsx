@@ -62,7 +62,7 @@ export default function SOPDetailScreen() {
     return (
       <GradientBackground>
         <View style={styles.center}>
-          <Text style={{ color: Colors.text }}>Procedure not found</Text>
+          <Text style={{ color: Colors.text }}>Guide not found</Text>
         </View>
       </GradientBackground>
     );
@@ -91,7 +91,7 @@ export default function SOPDetailScreen() {
       >
         {/* Header */}
         <View style={styles.header}>
-          <Text style={styles.sopNumber}>{sop.sopNumber}</Text>
+          <Text style={styles.sopNumber}>GUIDE</Text>
           <Text style={styles.title}>{sop.title}</Text>
           <View style={styles.meta}>
             <Ionicons name="time-outline" size={16} color={Colors.textMuted} />

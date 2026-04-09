@@ -1,9 +1,10 @@
-import { View, Text, ScrollView, StyleSheet, Pressable } from 'react-native';
-import { useLocalSearchParams, useRouter } from 'expo-router';
+import { useCallback } from 'react';
+import { View, Text, ScrollView, StyleSheet, Pressable, Alert } from 'react-native';
+import { useLocalSearchParams, useRouter, useFocusEffect } from 'expo-router';
 import { Ionicons } from '@expo/vector-icons';
 import { Colors, FontSize, Spacing, BorderRadius } from '../../constants/theme';
 import { GradientBackground } from '../../components/GradientBackground';
-import { useSetup } from '../../hooks/useSetups';
+import { useSetup, useSetupMutations } from '../../hooks/useSetups';
 import { usePlantBatchesBySetup } from '../../hooks/usePlantBatches';
 import type { SetupType, GrowthStage } from '../../types/data';
 
@@ -20,8 +21,37 @@ const STAGE_COLORS: Record<GrowthStage, string> = {
 export default function SetupDetailScreen() {
   const { id } = useLocalSearchParams<{ id: string }>();
   const router = useRouter();
-  const { setup, loading } = useSetup(id);
+  const { setup, loading, refetch } = useSetup(id);
   const { batches } = usePlantBatchesBySetup(id);
+  const { archiveSetup } = useSetupMutations();
+
+  useFocusEffect(
+    useCallback(() => {
+      refetch();
+    }, [refetch])
+  );
+
+  const handleArchive = () => {
+    Alert.alert(
+      'Archive Setup',
+      'Are you sure you want to archive this setup? It will be moved to the archived lists.',
+      [
+        { text: 'Cancel', style: 'cancel' },
+        { 
+          text: 'Archive', 
+          style: 'destructive',
+          onPress: async () => {
+             try {
+               await archiveSetup(id);
+               router.back();
+             } catch (e) {
+               Alert.alert('Error', 'Failed to archive setup.');
+             }
+          }
+        }
+      ]
+    );
+  };
 
   if (loading || !setup) {
     return (
@@ -45,15 +75,27 @@ export default function SetupDetailScreen() {
           <Pressable onPress={() => router.back()} style={styles.backBtn}>
             <Ionicons name="arrow-back" size={24} color={Colors.text} />
           </Pressable>
-          <View style={styles.headerInfo}>
-            <View style={[styles.typeBadge, { backgroundColor: typeColor + '26' }]}>
-              <Text style={[styles.typeBadgeText, { color: typeColor }]}>{setup.type}</Text>
-            </View>
-            {setup.status === 'archived' && (
-              <View style={[styles.typeBadge, { backgroundColor: Colors.errorLight }]}>
-                <Text style={[styles.typeBadgeText, { color: Colors.error }]}>Archived</Text>
+          <View style={styles.headerActions}>
+            <View style={styles.headerInfo}>
+              <View style={[styles.typeBadge, { backgroundColor: typeColor + '26' }]}>
+                <Text style={[styles.typeBadgeText, { color: typeColor }]}>{setup.type}</Text>
               </View>
-            )}
+              {setup.status === 'archived' && (
+                <View style={[styles.typeBadge, { backgroundColor: Colors.errorLight }]}>
+                  <Text style={[styles.typeBadgeText, { color: Colors.error }]}>Archived</Text>
+                </View>
+              )}
+            </View>
+            <View style={styles.actionButtonsRow}>
+              <Pressable onPress={() => router.push({ pathname: '/setup/edit', params: { id } })} style={styles.actionBtn}>
+                <Ionicons name="pencil" size={20} color={Colors.text} />
+              </Pressable>
+              {setup.status === 'active' && (
+                <Pressable onPress={handleArchive} style={styles.actionBtn}>
+                  <Ionicons name="archive" size={20} color={Colors.error} />
+                </Pressable>
+              )}
+            </View>
           </View>
         </View>
 
@@ -148,9 +190,12 @@ const styles = StyleSheet.create({
 
   header: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', paddingHorizontal: Spacing.md, paddingTop: Spacing.md },
   backBtn: { padding: Spacing.xxs },
+  headerActions: { flexDirection: 'row', alignItems: 'center', gap: Spacing.md },
   headerInfo: { flexDirection: 'row', gap: Spacing.xs },
   typeBadge: { paddingHorizontal: Spacing.sm, paddingVertical: Spacing.xxs, borderRadius: BorderRadius.full },
   typeBadgeText: { fontSize: FontSize.sm, fontWeight: '600' },
+  actionButtonsRow: { flexDirection: 'row', alignItems: 'center', gap: Spacing.xs },
+  actionBtn: { padding: Spacing.xs, backgroundColor: 'rgba(255, 255, 255, 0.1)', borderRadius: BorderRadius.full },
 
   titleSection: { paddingHorizontal: Spacing.md, paddingTop: Spacing.sm },
   title: { fontSize: FontSize.xxl, fontWeight: '700', color: Colors.text },

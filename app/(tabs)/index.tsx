@@ -158,7 +158,7 @@ export default function DashboardScreen() {
               { icon: 'leaf-outline', label: 'Add Batch', route: '/plant-batch/new' },
               { icon: 'book-outline', label: 'Crop Guide', route: '/(tabs)/crops' },
               { icon: 'build-outline', label: 'Troubleshoot', route: '/troubleshoot' },
-              { icon: 'list-outline', label: 'SOPs', route: '/procedures' },
+              { icon: 'list-outline', label: 'Guides', route: '/procedures' },
               { icon: 'bar-chart-outline', label: 'Reference', route: '/reference' },
             ].map((action) => (
               <Pressable key={action.label} style={styles.quickActionBtn} onPress={() => router.push(action.route as any)}>

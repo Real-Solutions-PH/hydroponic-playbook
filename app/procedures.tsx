@@ -27,7 +27,7 @@ function SOPCard({ sop, onPress }: { sop: SOP; onPress: () => void }) {
           <Ionicons name={ICONS[sop.id] || 'document'} size={24} color={Colors.primaryLight} />
         </View>
         <View style={styles.cardContent}>
-          <Text style={styles.sopNumber}>{sop.sopNumber}</Text>
+          <Text style={styles.sopNumber}>GUIDE</Text>
           <Text style={styles.cardTitle}>{sop.title}</Text>
           <View style={styles.cardMeta}>
             <Ionicons name="time-outline" size={14} color={Colors.textMuted} />
@@ -50,7 +50,7 @@ export default function ProceduresScreen() {
     return (
       <GradientBackground>
         <View style={styles.loadingContainer}>
-          <Text style={styles.loadingText}>Loading SOPs...</Text>
+          <Text style={styles.loadingText}>Loading Guides...</Text>
         </View>
       </GradientBackground>
     );
@@ -63,8 +63,8 @@ export default function ProceduresScreen() {
           <Ionicons name="arrow-back" size={24} color={Colors.text} />
         </Pressable>
         <View>
-          <Text style={styles.headerTitle}>Standard Operating Procedures</Text>
-          <Text style={styles.headerSub}>Step-by-step guides for setup, operation, and maintenance</Text>
+          <Text style={styles.headerTitle}>Guides & Library</Text>
+          <Text style={styles.headerSub}>A collection of how-to guides, tutorials, and operational references</Text>
         </View>
       </View>
       <FlatList

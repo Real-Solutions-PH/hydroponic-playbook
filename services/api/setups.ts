@@ -30,6 +30,7 @@ export const setupsApi = {
   create: async (data: Omit<Setup, 'id'>): Promise<Setup> => {
     if (DEV_MODE) {
       const newSetup: Setup = { ...data, id: `setup-${Date.now()}` };
+      typedSetups.push(newSetup);
       return newSetup;
     }
     return apiClient.post<Setup>('/setups', data);
@@ -37,18 +38,21 @@ export const setupsApi = {
 
   update: async (id: string, data: Partial<Setup>): Promise<Setup> => {
     if (DEV_MODE) {
-      const existing = typedSetups.find((s) => s.id === id);
-      if (!existing) throw new Error(`Setup ${id} not found`);
-      return { ...existing, ...data };
+      const index = typedSetups.findIndex((s) => s.id === id);
+      if (index === -1) throw new Error(`Setup ${id} not found`);
+      const updated = { ...typedSetups[index], ...data };
+      typedSetups[index] = updated;
+      return updated;
     }
     return apiClient.put<Setup>(`/setups/${id}`, data);
   },
 
   archive: async (id: string): Promise<Setup> => {
     if (DEV_MODE) {
-      const existing = typedSetups.find((s) => s.id === id);
-      if (!existing) throw new Error(`Setup ${id} not found`);
-      return { ...existing, status: 'archived' };
+      const index = typedSetups.findIndex((s) => s.id === id);
+      if (index === -1) throw new Error(`Setup ${id} not found`);
+      typedSetups[index].status = 'archived';
+      return typedSetups[index];
     }
     return apiClient.put<Setup>(`/setups/${id}`, { status: 'archived' });
   },

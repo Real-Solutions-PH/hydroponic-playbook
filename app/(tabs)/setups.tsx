@@ -1,6 +1,6 @@
-import { useState, useMemo } from 'react';
+import { useState, useMemo, useCallback } from 'react';
 import { View, Text, FlatList, StyleSheet, Pressable } from 'react-native';
-import { useRouter } from 'expo-router';
+import { useRouter, useFocusEffect } from 'expo-router';
 import { Ionicons } from '@expo/vector-icons';
 import { Colors, FontSize, Spacing, BorderRadius } from '../../constants/theme';
 import { GradientBackground } from '../../components/GradientBackground';
@@ -86,8 +86,14 @@ function SetupCard({ setup, onPress }: { setup: Setup; onPress: () => void }) {
 
 export default function SetupsScreen() {
   const router = useRouter();
-  const { setups, loading } = useSetups();
+  const { setups, loading, refetch } = useSetups();
   const [filter, setFilter] = useState<string>('All');
+
+  useFocusEffect(
+    useCallback(() => {
+      refetch();
+    }, [refetch])
+  );
 
   const filtered = useMemo(() => {
     if (filter === 'Active') return setups.filter((s) => s.status === 'active');
@@ -95,7 +101,7 @@ export default function SetupsScreen() {
     return setups;
   }, [setups, filter]);
 
-  if (loading) {
+  if (loading && setups.length === 0) {
     return (
       <GradientBackground>
         <View style={styles.loadingContainer}>
@@ -108,8 +114,13 @@ export default function SetupsScreen() {
   return (
     <GradientBackground>
       <View style={styles.screenHeader}>
-        <Text style={styles.screenTitle}>My Setups</Text>
-        <Text style={styles.screenSubtitle}>{setups.filter(s => s.status === 'active').length} active</Text>
+        <View>
+          <Text style={styles.screenTitle}>My Setups</Text>
+          <Text style={styles.screenSubtitle}>{setups.filter(s => s.status === 'active').length} active</Text>
+        </View>
+        <Pressable onPress={() => router.push('/setup/new')} style={styles.addButton}>
+          <Ionicons name="add" size={24} color={Colors.text} />
+        </Pressable>
       </View>
 
       <View style={styles.filters}>
@@ -138,9 +149,10 @@ const styles = StyleSheet.create({
   loadingContainer: { flex: 1, justifyContent: 'center', alignItems: 'center' },
   loadingText: { color: Colors.textMuted, fontSize: FontSize.md },
 
-  screenHeader: { paddingHorizontal: Spacing.md, paddingTop: Spacing.md },
+  screenHeader: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', paddingHorizontal: Spacing.md, paddingTop: Spacing.md },
   screenTitle: { fontSize: FontSize.xxl, fontWeight: '700', color: Colors.text },
   screenSubtitle: { fontSize: FontSize.sm, color: Colors.textMuted },
+  addButton: { padding: Spacing.xs, backgroundColor: 'rgba(255, 255, 255, 0.1)', borderRadius: BorderRadius.full },
 
   filters: {
     flexDirection: 'row',

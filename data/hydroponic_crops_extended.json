@@ -1,0 +1,4609 @@
+{
+  "nft": [
+    {
+      "id": "kangkong",
+      "name": "Kangkong",
+      "altName": "Water Spinach",
+      "system": "NFT",
+      "icon": "leaf",
+      "image": "/assets/crops/kangkong_crop.png",
+      "recommendedSystems": [
+        "NFT",
+        "DWC",
+        "Kratky"
+      ],
+      "harvestCycle": "21-30 days",
+      "yieldPerPlant": "80-120g",
+      "localPrice": "30-60/bundle",
+      "ph": {
+        "min": 5.5,
+        "max": 6.5
+      },
+      "ec": {
+        "min": 1.5,
+        "max": 2.5,
+        "unit": "mS/cm"
+      },
+      "ecSeedling": {
+        "min": 1,
+        "max": 1
+      },
+      "sunlight": "6-8 hours direct",
+      "temperature": {
+        "min": 20,
+        "max": 30,
+        "unit": "C"
+      },
+      "humidity": "60-80%",
+      "germination": {
+        "method": "Soak seeds 24hrs, plant 1cm deep in rockwool",
+        "needsLight": false,
+        "daysToSprout": "7-14 days",
+        "tempRange": "20-30C"
+      },
+      "growthNotes": "Heavy nitrogen feeder. Harvest by cutting tops at 21-28 days; regrows for multiple harvests. Extremely forgiving - best starter crop.",
+      "pests": [
+        "Aphids in humid conditions"
+      ],
+      "suitability": "Thrives in heat and humidity. Fastest crop. Staple in Batangas wet markets. Best starter crop.",
+      "propagation": "seed",
+      "avoidNotes": null,
+      "lifecycle": [
+        {
+          "stage": "Seed Preparation",
+          "duration": "Day 0",
+          "steps": [
+            "Soak kangkong seeds in room-temperature water for 24 hours to soften hard seed coat.",
+            "Prepare rockwool cubes: soak in pH 5.5-6.0 water for 30 minutes, shake off excess.",
+            "Plant 1-2 seeds per cube, 1cm deep. Push gently into the hole.",
+            "Cover tray with humidity dome or plastic wrap. Poke 3-4 holes for airflow."
+          ]
+        },
+        {
+          "stage": "Germination",
+          "duration": "Days 1-14",
+          "steps": [
+            "Keep in warm location (20-30C). Does NOT need light during germination.",
+            "Mist cubes daily with plain pH-adjusted water. Do not let cubes dry out.",
+            "Seeds may take 7-14 days to sprout - kangkong is slower than other leafy greens.",
+            "Remove humidity dome once sprouts emerge.",
+            "Thin to 1 seedling per cube if multiple sprouted."
+          ]
+        },
+        {
+          "stage": "Seedling",
+          "duration": "Days 14-21",
+          "steps": [
+            "Move to area with 4-6 hours indirect sunlight. Avoid harsh afternoon sun.",
+            "Begin feeding dilute nutrient solution (EC 1.0 mS/cm).",
+            "Seedlings should have 2-3 true leaves before transplant.",
+            "Harden off by gradually increasing sun exposure over 3-4 days."
+          ]
+        },
+        {
+          "stage": "Vegetative Growth",
+          "duration": "Days 21-28",
+          "steps": [
+            "Transplant to NFT system when 3-4 true leaves appear.",
+            "Increase EC to 1.5-2.5 mS/cm. Kangkong is a heavy nitrogen feeder.",
+            "Ensure 6-8 hours direct sunlight. Growth accelerates rapidly.",
+            "Monitor daily - kangkong grows very fast in warm conditions."
+          ]
+        },
+        {
+          "stage": "Harvest",
+          "duration": "Day 28+ (continuous)",
+          "steps": [
+            "First harvest at 21-28 days when stems are 20-30cm tall.",
+            "Cut top 6-8 inches, leaving 3-4 inches of stem for regrowth.",
+            "Regrows for 3-5 additional harvests from the same plant.",
+            "Stagger plantings every 7-10 days for continuous weekly supply."
+          ]
+        }
+      ],
+      "harvestAndStorage": {
+        "harvestMethod": "Cut top 6-8 inches with clean scissors. Leave 3-4 inches of stem for regrowth. Harvest before 8AM for best crispness.",
+        "postHarvest": "Wash gently in cool water. Shake off excess moisture. Bundle in 200-250g portions.",
+        "storage": "Wrap in damp paper towel, place in perforated bag. Refrigerate at 2-5C.",
+        "shelfLife": "5-7 days refrigerated. Best sold within 3 days for premium freshness.",
+        "tips": "Kangkong wilts quickly in heat - get to cold storage within 30 minutes of harvest. Sells best as fresh bundles in wet market."
+      },
+      "risks": [
+        {
+          "risk": "Aphid Infestation",
+          "severity": "medium",
+          "symptoms": "Clusters of small green/black insects on new growth and leaf undersides. Sticky residue (honeydew) on leaves.",
+          "treatment": "Spray with neem oil solution (5mL per liter) every 3 days for 2 weeks. For heavy infestation, use insecticidal soap spray.",
+          "prevention": "Regular neem oil application every 2 weeks. Inspect new seedlings before transplanting. Remove heavily infested plants.",
+          "adjustment": "Reduce humidity if consistently above 85%. Improve air circulation around plants."
+        },
+        {
+          "risk": "Root Rot",
+          "severity": "high",
+          "symptoms": "Wilting despite adequate water. Brown, slimy, foul-smelling roots instead of white/cream.",
+          "treatment": "Remove affected plants immediately. Add hydrogen peroxide (3mL/L) to reservoir. Increase aeration.",
+          "prevention": "Maintain water temperature below 26C. Ensure proper oxygenation with air stones. Keep reservoir clean.",
+          "adjustment": "Reduce water temperature using frozen bottles. Increase air pump runtime. Check for proper NFT film flow."
+        },
+        {
+          "risk": "Nutrient Burn",
+          "severity": "low",
+          "symptoms": "Brown, crispy leaf tips and edges. Leaves may curl downward.",
+          "treatment": "Flush system with plain pH-adjusted water. Reduce EC by 0.3-0.5 mS/cm when reintroducing nutrients.",
+          "prevention": "Monitor EC daily. Start seedlings at lower EC (1.0) and gradually increase.",
+          "adjustment": "Lower EC target by 0.2-0.3 mS/cm during hot weather when plants uptake more water than nutrients."
+        }
+      ]
+    },
+    {
+      "id": "pechay",
+      "name": "Pechay",
+      "altName": "Bok Choy",
+      "system": "NFT",
+      "icon": "leaf",
+      "image": "/assets/crops/pechay_crop.png",
+      "recommendedSystems": [
+        "NFT",
+        "DWC",
+        "Kratky"
+      ],
+      "harvestCycle": "28-35 days",
+      "yieldPerPlant": "50-100g",
+      "localPrice": "50-80/bundle",
+      "ph": {
+        "min": 5.5,
+        "max": 6.5
+      },
+      "ec": {
+        "min": 1.5,
+        "max": 2.5,
+        "unit": "mS/cm"
+      },
+      "ecSeedling": {
+        "min": 1,
+        "max": 1
+      },
+      "sunlight": "4-6 hours direct",
+      "temperature": {
+        "min": 18,
+        "max": 25,
+        "unit": "C"
+      },
+      "humidity": "60-80%",
+      "germination": {
+        "method": "Surface sow on rockwool (do not bury deep)",
+        "needsLight": true,
+        "daysToSprout": "3-7 days",
+        "tempRange": "10-22C"
+      },
+      "growthNotes": "High nitrogen tolerance. Harvest at 30-45 days. Cut at base or harvest outer leaves. Use 50% shade cloth March-May.",
+      "pests": [
+        "Bolting in extreme heat"
+      ],
+      "suitability": "Heat-tolerant leafy green. Very high local demand in San Luis. Fast cycle, easy to sell.",
+      "propagation": "seed",
+      "avoidNotes": null,
+      "lifecycle": [
+        {
+          "stage": "Seed Preparation",
+          "duration": "Day 0",
+          "steps": [
+            "Prepare rockwool cubes: soak in pH 5.5-6.0 water for 30 minutes.",
+            "Surface sow 2-3 seeds per cube. Do NOT bury deep - pechay needs light to germinate.",
+            "Press seeds gently onto surface of rockwool. Mist lightly.",
+            "Cover tray with humidity dome. Place in area with indirect light."
+          ]
+        },
+        {
+          "stage": "Germination",
+          "duration": "Days 1-7",
+          "steps": [
+            "Keep at 10-22C for best germination. Pechay prefers cooler temperatures.",
+            "Seeds sprout in 3-7 days - relatively fast germinator.",
+            "Mist daily. Maintain moisture but not waterlogged.",
+            "Remove humidity dome once sprouts appear.",
+            "Thin to 1 seedling per cube after first true leaves appear."
+          ]
+        },
+        {
+          "stage": "Seedling",
+          "duration": "Days 7-14",
+          "steps": [
+            "Provide 4-6 hours indirect sunlight. Protect from harsh afternoon sun.",
+            "Begin feeding dilute nutrients (EC 1.0 mS/cm).",
+            "Seedlings should develop 3-4 true leaves before transplant.",
+            "Harden off gradually over 3 days before transplanting."
+          ]
+        },
+        {
+          "stage": "Vegetative Growth",
+          "duration": "Days 14-28",
+          "steps": [
+            "Transplant to NFT system when 3-4 true leaves are present.",
+            "Increase EC to 1.5-2.5 mS/cm. High nitrogen tolerance.",
+            "Use 50% shade cloth during March-May hot season to prevent bolting.",
+            "Monitor leaf color - dark green indicates good nitrogen levels."
+          ]
+        },
+        {
+          "stage": "Harvest",
+          "duration": "Days 28-35",
+          "steps": [
+            "Harvest when leaves are full-sized but before any flower stalk appears.",
+            "Cut entire plant at base, above rockwool cube.",
+            "Can also harvest outer leaves only for extended production (cut-and-come-again).",
+            "Immediately transplant new seedling into empty site."
+          ]
+        }
+      ],
+      "harvestAndStorage": {
+        "harvestMethod": "Cut at base above rockwool with clean scissors. Harvest before 8AM. Can also harvest outer leaves for extended production.",
+        "postHarvest": "Wash gently, remove damaged outer leaves. Bundle in 200-250g portions.",
+        "storage": "Wrap in damp paper towel, place in sealed bag. Refrigerate at 2-5C.",
+        "shelfLife": "5-7 days refrigerated. Wilts faster than kangkong if not kept moist.",
+        "tips": "Mist storage bags lightly to maintain humidity. Sells best fresh in morning wet market."
+      },
+      "risks": [
+        {
+          "risk": "Bolting (Premature Flowering)",
+          "severity": "high",
+          "symptoms": "Central stem elongates rapidly. Small yellow flower buds appear. Leaves become bitter and tough.",
+          "treatment": "Once bolted, harvest immediately - leaves are still edible but bitter. Plant cannot be reversed.",
+          "prevention": "Use 50% shade cloth March-May. Choose heat-tolerant varieties. Harvest before 35 days in hot weather.",
+          "adjustment": "Shorten harvest cycle to 25-28 days during summer. Increase shade. Plant during cooler months (Nov-Feb) for best quality."
+        },
+        {
+          "risk": "Aphid Infestation",
+          "severity": "medium",
+          "symptoms": "Clusters on leaf undersides and new growth. Sticky honeydew residue. Curling leaves.",
+          "treatment": "Neem oil spray (5mL/L) every 3 days. Insecticidal soap for heavy infestations.",
+          "prevention": "Biweekly neem oil preventive spray. Inspect before transplanting. Remove infested plants.",
+          "adjustment": "Improve air circulation. Avoid overcrowding in NFT pipes."
+        },
+        {
+          "risk": "Downy Mildew",
+          "severity": "medium",
+          "symptoms": "Yellow patches on upper leaf surface. Gray-purple fuzzy growth on leaf undersides.",
+          "treatment": "Remove affected leaves immediately. Improve air circulation. Apply copper-based fungicide if severe.",
+          "prevention": "Maintain good air circulation. Avoid overhead watering. Space plants adequately.",
+          "adjustment": "Reduce humidity below 80% if possible. Increase spacing between plants."
+        }
+      ]
+    },
+    {
+      "id": "mustard-greens",
+      "name": "Mustard Greens",
+      "altName": "Mustasa",
+      "system": "NFT",
+      "icon": "leaf",
+      "image": "/assets/crops/mustard_greens_crop.png",
+      "recommendedSystems": [
+        "NFT",
+        "DWC",
+        "Kratky"
+      ],
+      "harvestCycle": "30-40 days",
+      "yieldPerPlant": "50-80g",
+      "localPrice": "60-80/bundle",
+      "ph": {
+        "min": 6,
+        "max": 6.5
+      },
+      "ec": {
+        "min": 1.2,
+        "max": 2.4,
+        "unit": "mS/cm"
+      },
+      "ecSeedling": {
+        "min": 1,
+        "max": 1
+      },
+      "sunlight": "4-6 hours direct",
+      "temperature": {
+        "min": 16,
+        "max": 24,
+        "unit": "C"
+      },
+      "humidity": "60-70%",
+      "germination": {
+        "method": "Surface sow on rockwool - needs light (brassica family)",
+        "needsLight": true,
+        "daysToSprout": "3-7 days",
+        "tempRange": "18-24C"
+      },
+      "growthNotes": "Nitrogen-loving. Needs calcium and magnesium. Can taste bitter in extreme heat - harvest younger for milder flavor.",
+      "pests": [],
+      "suitability": "Handles tropical heat well. High demand in Batangas cuisine. Grows aggressively in warm, humid conditions.",
+      "propagation": "seed",
+      "avoidNotes": null,
+      "lifecycle": [
+        {
+          "stage": "Seed Preparation",
+          "duration": "Day 0",
+          "steps": [
+            "Prepare rockwool cubes: soak in pH 5.5-6.0 water for 30 minutes.",
+            "Surface sow 2-3 seeds per cube. Needs light - do NOT bury.",
+            "Press seeds gently onto rockwool surface. Mist lightly.",
+            "Cover with humidity dome. Place in area with indirect light at 18-24C."
+          ]
+        },
+        {
+          "stage": "Germination",
+          "duration": "Days 1-7",
+          "steps": [
+            "Keep at 18-24C. Germinates best in cooler conditions.",
+            "Seeds sprout in 3-7 days. Brassica family germinates quickly.",
+            "Maintain moisture with daily misting. Remove dome once sprouts appear.",
+            "Thin to 1 seedling per cube after first true leaves."
+          ]
+        },
+        {
+          "stage": "Seedling",
+          "duration": "Days 7-14",
+          "steps": [
+            "Provide 4-6 hours indirect light. Shade from direct afternoon sun.",
+            "Begin dilute nutrients at EC 1.0 mS/cm.",
+            "Mustard greens grow aggressively - seedlings develop fast.",
+            "Ready for transplant when 3-4 true leaves are present."
+          ]
+        },
+        {
+          "stage": "Vegetative Growth",
+          "duration": "Days 14-30",
+          "steps": [
+            "Transplant to NFT when 3-4 true leaves appear.",
+            "Increase EC to 1.2-2.4 mS/cm. Nitrogen-loving crop.",
+            "Ensure adequate calcium and magnesium in nutrient solution.",
+            "Grows aggressively in warm, humid conditions. Monitor spacing."
+          ]
+        },
+        {
+          "stage": "Harvest",
+          "duration": "Days 30-40",
+          "steps": [
+            "Harvest younger (25-30 days) for milder flavor, especially in hot weather.",
+            "Cut entire plant at base or harvest outer leaves for extended production.",
+            "Flavor becomes more pungent/bitter with age and heat.",
+            "Replant immediately for continuous production."
+          ]
+        }
+      ],
+      "harvestAndStorage": {
+        "harvestMethod": "Cut at base above rockwool. Harvest younger (25-30 days) for milder flavor. Before 8AM for best quality.",
+        "postHarvest": "Wash gently in cool water. Remove damaged leaves. Bundle in portions.",
+        "storage": "Wrap in damp paper towel, sealed bag. Refrigerate at 2-5C.",
+        "shelfLife": "5-7 days refrigerated. Flavor intensifies with age - sell fresh for milder taste.",
+        "tips": "Harvest younger during hot months for better market acceptance. Pungent flavor is a feature for some buyers."
+      },
+      "risks": [
+        {
+          "risk": "Bitter/Pungent Flavor",
+          "severity": "medium",
+          "symptoms": "Leaves taste excessively bitter or spicy. More common in extreme heat above 30C.",
+          "treatment": "Harvest immediately at younger stage. Younger leaves are milder.",
+          "prevention": "Harvest at 25-30 days during hot season instead of full 40 days. Use shade cloth.",
+          "adjustment": "Shorten harvest cycle by 5-10 days during March-May. Target buyers who prefer strong flavor."
+        },
+        {
+          "risk": "Calcium Deficiency",
+          "severity": "medium",
+          "symptoms": "Young leaves curl, distort, or show brown/necrotic spots. Leaf tips may die back.",
+          "treatment": "Add calcium supplement (cal-mag) to nutrient solution. Check pH is 6.0-6.5 for calcium uptake.",
+          "prevention": "Include cal-mag in regular nutrient regimen. Monitor pH to ensure calcium availability.",
+          "adjustment": "Increase cal-mag dosing during rapid growth periods and hot weather."
+        },
+        {
+          "risk": "Bolting",
+          "severity": "medium",
+          "symptoms": "Central stalk elongates. Flower buds form. Leaves become tougher and more bitter.",
+          "treatment": "Harvest immediately when bolting begins. Leaves still edible but quality declines.",
+          "prevention": "Maintain shade during hot months. Harvest before 35 days in warm weather.",
+          "adjustment": "Grow primarily during cooler months. Use shade cloth in summer."
+        }
+      ]
+    },
+    {
+      "id": "lettuce",
+      "name": "Lettuce",
+      "altName": "Salanova / Red Looseleaf / Batavia",
+      "system": "NFT",
+      "icon": "leaf",
+      "image": "/assets/crops/lettuce_crop.png",
+      "recommendedSystems": [
+        "NFT",
+        "DWC",
+        "Kratky",
+        "Aeroponic"
+      ],
+      "harvestCycle": "30-45 days",
+      "yieldPerPlant": "40-80g",
+      "localPrice": "180-220/kg",
+      "ph": {
+        "min": 5.5,
+        "max": 6.5
+      },
+      "ec": {
+        "min": 1.2,
+        "max": 1.8,
+        "unit": "mS/cm"
+      },
+      "ecSeedling": {
+        "min": 0.8,
+        "max": 1.2
+      },
+      "sunlight": "4-6 hours + 50% shade cloth Mar-May",
+      "temperature": {
+        "min": 18,
+        "max": 24,
+        "unit": "C"
+      },
+      "humidity": "50-70%",
+      "germination": {
+        "method": "Surface sow on rockwool - DO NOT bury. REQUIRES light to germinate.",
+        "needsLight": true,
+        "daysToSprout": "2-5 days",
+        "tempRange": "18-22C"
+      },
+      "growthNotes": "Most heat-sensitive crop. Key nutrients: calcium (prevents tip burn), magnesium, potassium. Keep nutrient solution temp below 24C. Best grown December-February.",
+      "pests": [
+        "Tip burn from calcium deficiency",
+        "Bolting above 30C"
+      ],
+      "suitability": "Use ONLY heat-tolerant varieties: Salanova, Carlo Rossa, red looseleaf, Batavia. Standard Iceberg and Romaine will bolt and fail.",
+      "propagation": "seed",
+      "avoidNotes": "Iceberg (rots from center in heat), standard Romaine (bolts rapidly above 28C)",
+      "lifecycle": [
+        {
+          "stage": "Seed Preparation",
+          "duration": "Day 0",
+          "steps": [
+            "Prepare rockwool cubes: soak in pH 5.5-6.0 water for 30 minutes.",
+            "Surface sow 2-3 seeds per cube. DO NOT bury - lettuce REQUIRES light to germinate.",
+            "Press seeds gently onto rockwool surface. Mist very lightly.",
+            "Cover with humidity dome. Place in area with indirect light at 18-22C.",
+            "CRITICAL: Use ONLY heat-tolerant varieties (Salanova, Carlo Rossa, red looseleaf, Batavia)."
+          ]
+        },
+        {
+          "stage": "Germination",
+          "duration": "Days 1-5",
+          "steps": [
+            "Keep at 18-22C. Lettuce germinates poorly above 25C.",
+            "Seeds sprout in 2-5 days - fast germinator.",
+            "Maintain light moisture. Do not overwater.",
+            "Remove dome once sprouts appear. Thin to 1 per cube."
+          ]
+        },
+        {
+          "stage": "Seedling",
+          "duration": "Days 5-14",
+          "steps": [
+            "Provide 4-6 hours indirect light. Protect from direct afternoon sun.",
+            "Feed dilute nutrients at EC 0.8-1.2 mS/cm.",
+            "Keep seedlings cool - above 30C causes stress and eventual bolting.",
+            "Ready for transplant at 3-4 true leaves."
+          ]
+        },
+        {
+          "stage": "Vegetative Growth",
+          "duration": "Days 14-35",
+          "steps": [
+            "Transplant to NFT when 3-4 true leaves present.",
+            "EC target 1.2-1.8 mS/cm. Do not exceed 1.8 for lettuce.",
+            "Ensure adequate calcium, magnesium, and potassium in solution.",
+            "Use 50% shade cloth March-May. Keep nutrient solution below 24C.",
+            "Monitor closely for tip burn (calcium deficiency sign)."
+          ]
+        },
+        {
+          "stage": "Harvest",
+          "duration": "Days 30-45",
+          "steps": [
+            "Harvest when head is full but before any bolting signs.",
+            "Cut entire head at base above rockwool cube.",
+            "Harvest early morning when leaves are crisp and turgid.",
+            "Best grown December-February in San Luis for optimal quality."
+          ]
+        }
+      ],
+      "harvestAndStorage": {
+        "harvestMethod": "Cut entire head at base. Harvest before 8AM. Handle gently - lettuce bruises easily.",
+        "postHarvest": "Wash gently in cold water. Spin or pat completely dry. Remove damaged outer leaves.",
+        "storage": "Wrap in dry paper towel, place in sealed bag with air. Refrigerate at 2-5C.",
+        "shelfLife": "7-10 days refrigerated. Keep away from ethylene-producing fruits (tomatoes, bananas).",
+        "tips": "Lettuce is premium product for restaurants and CSA. Present clean, dry, and unblemished for top price."
+      },
+      "risks": [
+        {
+          "risk": "Bolting (Heat-Induced)",
+          "severity": "high",
+          "symptoms": "Central stem elongates rapidly. Leaves become bitter. Flower stalk emerges. Occurs above 30C.",
+          "treatment": "Harvest immediately - once bolted, quality declines rapidly. Cannot be reversed.",
+          "prevention": "Use ONLY heat-tolerant varieties. 50% shade cloth in hot months. Grow primarily in cool season (Nov-Feb).",
+          "adjustment": "Reduce planting or stop entirely during March-May peak heat. Use shade cloth and cooled nutrient solution."
+        },
+        {
+          "risk": "Tip Burn (Calcium Deficiency)",
+          "severity": "high",
+          "symptoms": "Brown, necrotic edges on inner/young leaves. Leaf margins dry and curl. Reduces marketability to zero.",
+          "treatment": "Add cal-mag supplement immediately. Ensure pH 5.5-6.5 for calcium uptake. Increase air circulation.",
+          "prevention": "Maintain consistent calcium levels. Keep nutrient temperature below 24C. Ensure good airflow.",
+          "adjustment": "Add cal-mag as regular supplement. Use fans for air circulation. Monitor inner leaves weekly."
+        },
+        {
+          "risk": "Root Rot (Pythium)",
+          "severity": "high",
+          "symptoms": "Wilting despite wet roots. Brown, slimy roots. Foul smell from root zone.",
+          "treatment": "Remove affected plants. Treat reservoir with hydrogen peroxide (3mL/L). Increase oxygenation.",
+          "prevention": "Keep nutrient solution below 24C. Maintain strong aeration. Clean reservoir biweekly.",
+          "adjustment": "Add frozen water bottles to reservoir in hot weather. Run air pump 24/7. Consider beneficial bacteria (Hydroguard)."
+        },
+        {
+          "risk": "Nutrient Solution Too Warm",
+          "severity": "medium",
+          "symptoms": "Stunted growth, wilting, and increased disease susceptibility when solution exceeds 26C.",
+          "treatment": "Add frozen water bottles. Insulate reservoir. Move reservoir to shade.",
+          "prevention": "Use opaque, light-colored reservoir. Keep in shade. Monitor water temperature daily.",
+          "adjustment": "During hot months, check water temperature twice daily. Consider pausing lettuce production in extreme heat."
+        }
+      ]
+    },
+    {
+      "id": "sweet-potato-tops",
+      "name": "Sweet Potato Tops",
+      "altName": "Talbos ng Kamote",
+      "system": "NFT",
+      "icon": "leaf",
+      "image": "/assets/crops/sweet_potato_tops_crop.png",
+      "recommendedSystems": [
+        "NFT",
+        "DWC"
+      ],
+      "harvestCycle": "21-30 days (continuous)",
+      "yieldPerPlant": "80-150g",
+      "localPrice": "30-50/bundle",
+      "ph": {
+        "min": 5.8,
+        "max": 6.2
+      },
+      "ec": {
+        "min": 1.4,
+        "max": 2.6,
+        "unit": "mS/cm"
+      },
+      "ecSeedling": null,
+      "sunlight": "6-8 hours full sun",
+      "temperature": {
+        "min": 25,
+        "max": 35,
+        "unit": "C"
+      },
+      "humidity": "High - tolerates well",
+      "germination": {
+        "method": "NOT from seed - stem cuttings. Take 6-8 inch cuttings with 3-4 leaves. Root in water 5-7 days.",
+        "needsLight": false,
+        "daysToSprout": "5-7 days (rooting)",
+        "tempRange": "25-35C"
+      },
+      "growthNotes": "Plant once, harvest repeatedly for months. Extremely vigorous. Almost zero pest issues. Very low maintenance.",
+      "pests": [],
+      "suitability": "Thrives in tropical heat year-round. Very popular in wet markets. High yield, extremely low maintenance.",
+      "propagation": "cutting",
+      "avoidNotes": null,
+      "lifecycle": [
+        {
+          "stage": "Cutting Preparation",
+          "duration": "Day 0",
+          "steps": [
+            "Select healthy mother plant with vigorous growth.",
+            "Take 6-8 inch stem cuttings with 3-4 leaves attached.",
+            "Cut at 45-degree angle just below a leaf node.",
+            "Remove lower leaves, keeping top 2-3 leaves."
+          ]
+        },
+        {
+          "stage": "Rooting",
+          "duration": "Days 1-7",
+          "steps": [
+            "Place cuttings in clean water or directly in net cup with water contact.",
+            "Keep in warm area (25-35C). Roots appear in 5-7 days.",
+            "Change water every 2 days if rooting in jar.",
+            "Roots should be 2-3 inches long before transplanting."
+          ]
+        },
+        {
+          "stage": "Establishment",
+          "duration": "Days 7-14",
+          "steps": [
+            "Transplant rooted cuttings into NFT net cups.",
+            "Start with EC 1.4-2.0 mS/cm. No seedling stage needed.",
+            "Provide 6-8 hours full sun immediately - sweet potato tops love heat.",
+            "Plants establish quickly in warm conditions."
+          ]
+        },
+        {
+          "stage": "Vegetative Growth",
+          "duration": "Days 14-21",
+          "steps": [
+            "Growth is extremely vigorous in tropical conditions.",
+            "Increase EC to 1.4-2.6 mS/cm as plant grows.",
+            "Vines will trail and grow rapidly. Guide growth direction.",
+            "Almost zero maintenance required once established."
+          ]
+        },
+        {
+          "stage": "Harvest",
+          "duration": "Day 21+ (continuous)",
+          "steps": [
+            "First harvest at 21-30 days when stems are 20-30cm.",
+            "Cut top 6-8 inches, leaving 3-4 inches of stem.",
+            "Regrows indefinitely - single plant produces for months.",
+            "Harvest weekly for continuous supply."
+          ]
+        }
+      ],
+      "harvestAndStorage": {
+        "harvestMethod": "Cut top 6-8 inches with clean scissors. Leave 3-4 inches of stem for regrowth. Harvest early morning.",
+        "postHarvest": "Wash gently. Bundle in 200-250g portions. Remove yellowed leaves.",
+        "storage": "Wrap in damp paper towel, perforated bag. Refrigerate at 2-5C.",
+        "shelfLife": "3-5 days refrigerated. Best sold same day or next day for optimal freshness.",
+        "tips": "Very popular in wet markets. Wilts quickly - harvest and sell same morning for best results. Extremely high volume crop."
+      },
+      "risks": [
+        {
+          "risk": "Overgrowth / Clogging",
+          "severity": "low",
+          "symptoms": "Vines grow into adjacent plant sites. Roots may clog NFT channels. Shading other crops.",
+          "treatment": "Aggressive pruning. Trim roots if blocking pipe flow. Redirect vines.",
+          "prevention": "Plant at end of NFT pipe rows. Regular harvesting controls growth.",
+          "adjustment": "Harvest more frequently (every 5-7 days) to control vine length."
+        },
+        {
+          "risk": "Root Blockage in NFT",
+          "severity": "medium",
+          "symptoms": "Water pools upstream of plant. Reduced flow downstream. Adjacent plants may wilt.",
+          "treatment": "Lift net cup and trim excess roots. Clear pipe channel. Check flow restoration.",
+          "prevention": "Trim roots monthly. Position plants with adequate spacing.",
+          "adjustment": "Consider dedicating specific pipe rows to sweet potato tops to prevent interference."
+        }
+      ]
+    },
+    {
+      "id": "basil",
+      "name": "Basil",
+      "altName": "Thai Basil / Sweet Basil",
+      "system": "NFT",
+      "icon": "leaf",
+      "image": "/assets/crops/basil_crop.png",
+      "recommendedSystems": [
+        "NFT",
+        "DWC",
+        "Kratky",
+        "Aeroponic"
+      ],
+      "harvestCycle": "30-60 days",
+      "yieldPerPlant": "20-40g",
+      "localPrice": "400-600/kg",
+      "ph": {
+        "min": 5.5,
+        "max": 6.5
+      },
+      "ec": {
+        "min": 1,
+        "max": 1.6,
+        "unit": "mS/cm"
+      },
+      "ecSeedling": {
+        "min": 0.4,
+        "max": 0.6
+      },
+      "sunlight": "6-8 hours strong direct (or 12-16hrs grow light)",
+      "temperature": {
+        "min": 20,
+        "max": 28,
+        "unit": "C"
+      },
+      "humidity": "60-70%",
+      "germination": {
+        "method": "Surface sow on rockwool - do not bury. Benefits from light.",
+        "needsLight": true,
+        "daysToSprout": "5-10 days",
+        "tempRange": "20-25C"
+      },
+      "growthNotes": "Pinch flower buds to promote continued leaf growth. Harvest from top down to encourage bushing. Highest value per kg crop - target restaurants.",
+      "pests": [
+        "Downy mildew in very humid conditions"
+      ],
+      "suitability": "Loves heat and humidity. Thai basil is more heat-tolerant than Italian. Target restaurants in Tagaytay/Lipa.",
+      "propagation": "seed",
+      "avoidNotes": null,
+      "lifecycle": [
+        {
+          "stage": "Seed Preparation",
+          "duration": "Day 0",
+          "steps": [
+            "Prepare rockwool cubes: soak in pH 5.5-6.0 water for 30 minutes.",
+            "Surface sow 2-3 seeds per cube. Do NOT bury - basil benefits from light.",
+            "Press seeds gently onto rockwool surface. Mist lightly.",
+            "Cover with humidity dome. Place in area with indirect light at 20-25C."
+          ]
+        },
+        {
+          "stage": "Germination",
+          "duration": "Days 1-10",
+          "steps": [
+            "Keep at 20-25C. Basil germinates best in warm conditions.",
+            "Seeds sprout in 5-10 days. Slower than other leafy greens.",
+            "Basil seeds develop a gel coating when wet - this is normal.",
+            "Remove dome once sprouts appear. Thin to 1 per cube."
+          ]
+        },
+        {
+          "stage": "Seedling",
+          "duration": "Days 10-21",
+          "steps": [
+            "Provide 6-8 hours light. Basil loves strong light.",
+            "Feed dilute nutrients at EC 0.4-0.6 mS/cm. Basil is sensitive when young.",
+            "Keep warm - basil is damaged below 10C.",
+            "Ready for transplant when 3-4 true leaf pairs present."
+          ]
+        },
+        {
+          "stage": "Vegetative Growth",
+          "duration": "Days 21-45",
+          "steps": [
+            "Transplant to NFT. EC 1.0-1.6 mS/cm.",
+            "Provide 6-8 hours strong direct sunlight.",
+            "Pinch growing tip after 3rd leaf pair to encourage bushing.",
+            "Continue pinching flower buds as they appear to promote leaf growth."
+          ]
+        },
+        {
+          "stage": "Harvest",
+          "duration": "Day 30-60+ (continuous)",
+          "steps": [
+            "First harvest at 30-45 days. Harvest from top down.",
+            "Cut above a leaf node to encourage branching.",
+            "Regular harvesting promotes bushy, productive plants.",
+            "Single plant can produce for 3-6 months with proper pinching."
+          ]
+        }
+      ],
+      "harvestAndStorage": {
+        "harvestMethod": "Cut stems above a leaf node. Harvest from top down. Pinch all flower buds. Harvest early morning.",
+        "postHarvest": "Handle gently - basil bruises easily. Do NOT wash until ready to use.",
+        "storage": "Do NOT refrigerate below 4C (turns black). Store at 10-12C or in water on counter like a bouquet.",
+        "shelfLife": "5-7 days at room temperature in water. 3-5 days refrigerated at 10-12C.",
+        "tips": "Highest value per kg crop. Target restaurants in Tagaytay/Lipa. Package in small bundles (50-100g). Present as premium product."
+      },
+      "risks": [
+        {
+          "risk": "Downy Mildew",
+          "severity": "high",
+          "symptoms": "Yellow patches on upper leaf surface. Dark gray-purple fuzzy growth on leaf undersides. Rapid spread in humid conditions.",
+          "treatment": "Remove affected leaves immediately. Improve air circulation. In severe cases, remove entire plant to prevent spread.",
+          "prevention": "Ensure good air circulation. Space plants adequately. Avoid getting water on leaves. Choose resistant Thai basil varieties.",
+          "adjustment": "Reduce humidity around plants with fans. Plant Thai basil (more resistant) instead of sweet basil in humid months."
+        },
+        {
+          "risk": "Premature Flowering",
+          "severity": "medium",
+          "symptoms": "Flower buds form on stem tips. Leaf production slows. Leaves become smaller and lose aroma.",
+          "treatment": "Pinch flower buds immediately. Cut stem back to last leaf pair. Resume regular harvesting.",
+          "prevention": "Pinch buds every 2-3 days. Regular harvest from tops promotes vegetative growth.",
+          "adjustment": "Increase harvesting frequency. Keep plants in active vegetative growth through constant tip pruning."
+        },
+        {
+          "risk": "Cold Damage",
+          "severity": "medium",
+          "symptoms": "Leaves turn black or dark brown. Wilting and collapse of stems. Occurs below 10C.",
+          "treatment": "Remove damaged tissue. Move to warmer location. Plant may recover from roots if crown is alive.",
+          "prevention": "Never expose to temperatures below 10C. Do not refrigerate below 4C. Protect during cold fronts.",
+          "adjustment": "In cooler months, position in warmest microclimate. Cover overnight if temperature drops below 12C."
+        }
+      ]
+    },
+    {
+      "id": "pandan",
+      "name": "Pandan",
+      "altName": "Screwpine",
+      "system": "NFT",
+      "icon": "leaf",
+      "image": "/assets/crops/pandan_crop.png",
+      "recommendedSystems": [
+        "NFT",
+        "DWC",
+        "Kratky"
+      ],
+      "harvestCycle": "60-90 days initial, then continuous",
+      "yieldPerPlant": "Continuous",
+      "localPrice": "20-40/bundle",
+      "ph": {
+        "min": 5.5,
+        "max": 6.5
+      },
+      "ec": {
+        "min": 1.5,
+        "max": 2,
+        "unit": "mS/cm"
+      },
+      "ecSeedling": null,
+      "sunlight": "4-6 hours direct (partial shade OK)",
+      "temperature": {
+        "min": 25,
+        "max": 35,
+        "unit": "C"
+      },
+      "humidity": "Loves high humidity",
+      "germination": {
+        "method": "NOT from seed - offshoots/suckers. Root in water 7-14 days, then place in net cup.",
+        "needsLight": false,
+        "daysToSprout": "7-14 days (rooting)",
+        "tempRange": "25-35C"
+      },
+      "growthNotes": "Heavy feeder - balanced NPK (20-20-20). Slow initial growth but very productive once established. Plant once, harvest for years.",
+      "pests": [],
+      "suitability": "Tropical native, thrives year-round. Cut-and-come-again indefinitely. Steady demand for cooking and drinks.",
+      "propagation": "offshoot",
+      "avoidNotes": null,
+      "lifecycle": [
+        {
+          "stage": "Offshoot Preparation",
+          "duration": "Day 0",
+          "steps": [
+            "Select healthy offshoot/sucker from established pandan plant with at least 3-4 leaves.",
+            "Cut cleanly from mother plant with sharp, sterile knife.",
+            "Trim bottom leaves, keeping top 3-4 leaves.",
+            "Place offshoot base in clean water for rooting."
+          ]
+        },
+        {
+          "stage": "Rooting",
+          "duration": "Days 1-14",
+          "steps": [
+            "Root in water at 25-35C. Change water every 2-3 days.",
+            "Roots appear in 7-14 days. Pandan roots slowly.",
+            "Wait until roots are 3-4 inches long before transplanting.",
+            "Keep in indirect light during rooting. No direct sun."
+          ]
+        },
+        {
+          "stage": "Establishment",
+          "duration": "Days 14-30",
+          "steps": [
+            "Place rooted offshoot in net cup with rockwool support.",
+            "Transplant to NFT system. EC 1.5-2.0 mS/cm.",
+            "Pandan is a slow starter - expect minimal growth initially.",
+            "Provide 4-6 hours direct light. Tolerates partial shade."
+          ]
+        },
+        {
+          "stage": "Vegetative Growth",
+          "duration": "Days 30-90",
+          "steps": [
+            "Slow initial growth but accelerates once established.",
+            "Heavy feeder - use balanced NPK (20-20-20).",
+            "Leaves grow long and strap-like. Aromatic scent intensifies.",
+            "Will produce its own offshoots once mature - these can propagate new plants."
+          ]
+        },
+        {
+          "stage": "Harvest",
+          "duration": "Day 60-90+ (continuous)",
+          "steps": [
+            "First harvest at 60-90 days when leaves are 30cm+ long.",
+            "Cut outer/lower leaves at base. Leave inner young leaves to grow.",
+            "Plant once, harvest for years. Extremely long-lived.",
+            "Harvest 2-3 leaves per plant per week for sustainable production."
+          ]
+        }
+      ],
+      "harvestAndStorage": {
+        "harvestMethod": "Cut outer leaves at base with clean scissors. Leave inner leaves to grow. Harvest as needed.",
+        "postHarvest": "Wipe clean with damp cloth. Bundle 5-10 leaves per pack.",
+        "storage": "Wrap in damp paper towel, sealed bag. Refrigerate at 2-5C. Can also freeze.",
+        "shelfLife": "7-14 days refrigerated. Can be frozen for up to 3 months without significant quality loss.",
+        "tips": "Steady demand for cooking and drinks. Very low maintenance once established. Can also sell as live plants."
+      },
+      "risks": [
+        {
+          "risk": "Slow Growth / Failure to Establish",
+          "severity": "medium",
+          "symptoms": "Plant shows no new growth for weeks. Leaves remain small. May yellow at tips.",
+          "treatment": "Check nutrient levels - pandan is a heavy feeder. Ensure balanced NPK. Add trace minerals.",
+          "prevention": "Use strong, healthy offshoots with good root systems. Start with slightly higher EC.",
+          "adjustment": "Be patient - pandan takes 2-3 months to establish. Do not overwater or overfeed during this period."
+        },
+        {
+          "risk": "Root Rot",
+          "severity": "medium",
+          "symptoms": "Yellowing lower leaves. Soft, mushy base. Brown roots with foul smell.",
+          "treatment": "Remove plant, trim dead roots. Treat with hydrogen peroxide. Replant in fresh system.",
+          "prevention": "Ensure good oxygenation. Do not let roots sit in stagnant water. Maintain NFT flow.",
+          "adjustment": "Ensure NFT film is flowing properly past pandan roots. Add air stone near pandan positions."
+        }
+      ]
+    },
+    {
+      "id": "spinach",
+      "name": "Spinach",
+      "altName": "Palak",
+      "system": "NFT",
+      "icon": "leaf",
+      "image": "/assets/crops/spinach_crop.png",
+      "recommendedSystems": [
+        "NFT",
+        "DWC",
+        "Kratky"
+      ],
+      "harvestCycle": "30-45 days",
+      "yieldPerPlant": "50-100g",
+      "localPrice": "150-200/kg",
+      "ph": {
+        "min": 5.5,
+        "max": 6.5
+      },
+      "ec": {
+        "min": 1.8,
+        "max": 2.3,
+        "unit": "mS/cm"
+      },
+      "ecSeedling": {
+        "min": 0.9,
+        "max": 1.1
+      },
+      "sunlight": "4-6 hours direct",
+      "temperature": {
+        "min": 15,
+        "max": 24,
+        "unit": "C"
+      },
+      "humidity": "50-70%",
+      "germination": {
+        "method": "Plant in rockwool or starter plug.",
+        "needsLight": true,
+        "daysToSprout": "5-10 days",
+        "tempRange": "15-24C"
+      },
+      "growthNotes": "Prefers cooler temperatures. Can bolt in heat.",
+      "pests": [
+        "Aphids",
+        "Spider Mites"
+      ],
+      "suitability": "Well-suited for NFT setups.",
+      "propagation": "seed",
+      "avoidNotes": null,
+      "lifecycle": [
+        {
+          "stage": "Seed Preparation",
+          "duration": "Day 0",
+          "steps": [
+            "Soak seeds if necessary.",
+            "Place in rockwool cubes.",
+            "Maintain moisture and appropriate temperature."
+          ]
+        },
+        {
+          "stage": "Germination",
+          "duration": "Days 1-10",
+          "steps": [
+            "Keep warm.",
+            "Maintain high humidity.",
+            "Provide light once sprouted."
+          ]
+        },
+        {
+          "stage": "Seedling",
+          "duration": "Days 10-21",
+          "steps": [
+            "Introduce dilute nutrients.",
+            "Provide adequate lighting.",
+            "Prepare for transplant."
+          ]
+        },
+        {
+          "stage": "Vegetative Growth",
+          "duration": "Days 21-40",
+          "steps": [
+            "Transplant to main system.",
+            "Increase nutrient strength to target EC.",
+            "Monitor pH and EC daily."
+          ]
+        },
+        {
+          "stage": "Harvest",
+          "duration": "Variable",
+          "steps": [
+            "Harvest when mature.",
+            "Handle gently to avoid bruising.",
+            "Store properly."
+          ]
+        }
+      ],
+      "harvestAndStorage": {
+        "harvestMethod": "Cut with clean shears or harvest whole plant.",
+        "postHarvest": "Wash gently and cool.",
+        "storage": "Store in cool, humid environment.",
+        "shelfLife": "5-14 days depending on crop.",
+        "tips": "Harvest early morning for best crispness."
+      },
+      "risks": [
+        {
+          "risk": "Root Rot",
+          "severity": "high",
+          "symptoms": "Wilting, brown slimy roots.",
+          "treatment": "Add hydrogen peroxide, improve aeration.",
+          "prevention": "Maintain nutrient temps below 24C, ensure oxygenation.",
+          "adjustment": "Increase air stone capacity."
+        }
+      ]
+    },
+    {
+      "id": "arugula",
+      "name": "Arugula",
+      "altName": "Rocket",
+      "system": "NFT",
+      "icon": "leaf",
+      "image": "/assets/crops/arugula_crop.png",
+      "recommendedSystems": [
+        "NFT",
+        "DWC"
+      ],
+      "harvestCycle": "30-40 days",
+      "yieldPerPlant": "40-80g",
+      "localPrice": "300-400/kg",
+      "ph": {
+        "min": 6.0,
+        "max": 6.5
+      },
+      "ec": {
+        "min": 1.2,
+        "max": 1.8,
+        "unit": "mS/cm"
+      },
+      "ecSeedling": {
+        "min": 0.6,
+        "max": 0.8
+      },
+      "sunlight": "4-6 hours direct",
+      "temperature": {
+        "min": 15,
+        "max": 24,
+        "unit": "C"
+      },
+      "humidity": "50-70%",
+      "germination": {
+        "method": "Plant in rockwool or starter plug.",
+        "needsLight": true,
+        "daysToSprout": "5-10 days",
+        "tempRange": "15-24C"
+      },
+      "growthNotes": "Fast growing. Spicy flavor gets stronger with heat/age.",
+      "pests": [
+        "Aphids",
+        "Spider Mites"
+      ],
+      "suitability": "Well-suited for NFT setups.",
+      "propagation": "seed",
+      "avoidNotes": null,
+      "lifecycle": [
+        {
+          "stage": "Seed Preparation",
+          "duration": "Day 0",
+          "steps": [
+            "Soak seeds if necessary.",
+            "Place in rockwool cubes.",
+            "Maintain moisture and appropriate temperature."
+          ]
+        },
+        {
+          "stage": "Germination",
+          "duration": "Days 1-10",
+          "steps": [
+            "Keep warm.",
+            "Maintain high humidity.",
+            "Provide light once sprouted."
+          ]
+        },
+        {
+          "stage": "Seedling",
+          "duration": "Days 10-21",
+          "steps": [
+            "Introduce dilute nutrients.",
+            "Provide adequate lighting.",
+            "Prepare for transplant."
+          ]
+        },
+        {
+          "stage": "Vegetative Growth",
+          "duration": "Days 21-40",
+          "steps": [
+            "Transplant to main system.",
+            "Increase nutrient strength to target EC.",
+            "Monitor pH and EC daily."
+          ]
+        },
+        {
+          "stage": "Harvest",
+          "duration": "Variable",
+          "steps": [
+            "Harvest when mature.",
+            "Handle gently to avoid bruising.",
+            "Store properly."
+          ]
+        }
+      ],
+      "harvestAndStorage": {
+        "harvestMethod": "Cut with clean shears or harvest whole plant.",
+        "postHarvest": "Wash gently and cool.",
+        "storage": "Store in cool, humid environment.",
+        "shelfLife": "5-14 days depending on crop.",
+        "tips": "Harvest early morning for best crispness."
+      },
+      "risks": [
+        {
+          "risk": "Root Rot",
+          "severity": "high",
+          "symptoms": "Wilting, brown slimy roots.",
+          "treatment": "Add hydrogen peroxide, improve aeration.",
+          "prevention": "Maintain nutrient temps below 24C, ensure oxygenation.",
+          "adjustment": "Increase air stone capacity."
+        }
+      ]
+    },
+    {
+      "id": "celery",
+      "name": "Celery",
+      "altName": "Kintsay",
+      "system": "NFT",
+      "icon": "leaf",
+      "image": "/assets/crops/celery_crop.png",
+      "recommendedSystems": [
+        "NFT",
+        "DWC",
+        "Ebb and Flow"
+      ],
+      "harvestCycle": "90-120 days",
+      "yieldPerPlant": "300-500g",
+      "localPrice": "100-150/kg",
+      "ph": {
+        "min": 6.0,
+        "max": 6.5
+      },
+      "ec": {
+        "min": 1.8,
+        "max": 2.4,
+        "unit": "mS/cm"
+      },
+      "ecSeedling": {
+        "min": 0.9,
+        "max": 1.1
+      },
+      "sunlight": "6 hours direct",
+      "temperature": {
+        "min": 15,
+        "max": 24,
+        "unit": "C"
+      },
+      "humidity": "60-80%",
+      "germination": {
+        "method": "Plant in rockwool or starter plug.",
+        "needsLight": true,
+        "daysToSprout": "5-10 days",
+        "tempRange": "15-24C"
+      },
+      "growthNotes": "Heavy water and nutrient feeder. Long growing cycle.",
+      "pests": [
+        "Aphids",
+        "Spider Mites"
+      ],
+      "suitability": "Well-suited for NFT setups.",
+      "propagation": "seed",
+      "avoidNotes": null,
+      "lifecycle": [
+        {
+          "stage": "Seed Preparation",
+          "duration": "Day 0",
+          "steps": [
+            "Soak seeds if necessary.",
+            "Place in rockwool cubes.",
+            "Maintain moisture and appropriate temperature."
+          ]
+        },
+        {
+          "stage": "Germination",
+          "duration": "Days 1-10",
+          "steps": [
+            "Keep warm.",
+            "Maintain high humidity.",
+            "Provide light once sprouted."
+          ]
+        },
+        {
+          "stage": "Seedling",
+          "duration": "Days 10-21",
+          "steps": [
+            "Introduce dilute nutrients.",
+            "Provide adequate lighting.",
+            "Prepare for transplant."
+          ]
+        },
+        {
+          "stage": "Vegetative Growth",
+          "duration": "Days 21-40",
+          "steps": [
+            "Transplant to main system.",
+            "Increase nutrient strength to target EC.",
+            "Monitor pH and EC daily."
+          ]
+        },
+        {
+          "stage": "Harvest",
+          "duration": "Variable",
+          "steps": [
+            "Harvest when mature.",
+            "Handle gently to avoid bruising.",
+            "Store properly."
+          ]
+        }
+      ],
+      "harvestAndStorage": {
+        "harvestMethod": "Cut with clean shears or harvest whole plant.",
+        "postHarvest": "Wash gently and cool.",
+        "storage": "Store in cool, humid environment.",
+        "shelfLife": "5-14 days depending on crop.",
+        "tips": "Harvest early morning for best crispness."
+      },
+      "risks": [
+        {
+          "risk": "Root Rot",
+          "severity": "high",
+          "symptoms": "Wilting, brown slimy roots.",
+          "treatment": "Add hydrogen peroxide, improve aeration.",
+          "prevention": "Maintain nutrient temps below 24C, ensure oxygenation.",
+          "adjustment": "Increase air stone capacity."
+        }
+      ]
+    },
+    {
+      "id": "kale",
+      "name": "Kale",
+      "altName": "Borecole",
+      "system": "NFT",
+      "icon": "leaf",
+      "image": "/assets/crops/kale_crop.png",
+      "recommendedSystems": [
+        "NFT",
+        "DWC",
+        "Dutch Bucket"
+      ],
+      "harvestCycle": "50-70 days",
+      "yieldPerPlant": "100-200g",
+      "localPrice": "200-300/kg",
+      "ph": {
+        "min": 5.5,
+        "max": 6.5
+      },
+      "ec": {
+        "min": 1.6,
+        "max": 2.5,
+        "unit": "mS/cm"
+      },
+      "ecSeedling": {
+        "min": 0.8,
+        "max": 1.0
+      },
+      "sunlight": "6 hours direct",
+      "temperature": {
+        "min": 15,
+        "max": 25,
+        "unit": "C"
+      },
+      "humidity": "60-70%",
+      "germination": {
+        "method": "Plant in rockwool or starter plug.",
+        "needsLight": true,
+        "daysToSprout": "5-10 days",
+        "tempRange": "15-25C"
+      },
+      "growthNotes": "Cold tolerant, flavor improves with cooler temps.",
+      "pests": [
+        "Aphids",
+        "Spider Mites"
+      ],
+      "suitability": "Well-suited for NFT setups.",
+      "propagation": "seed",
+      "avoidNotes": null,
+      "lifecycle": [
+        {
+          "stage": "Seed Preparation",
+          "duration": "Day 0",
+          "steps": [
+            "Soak seeds if necessary.",
+            "Place in rockwool cubes.",
+            "Maintain moisture and appropriate temperature."
+          ]
+        },
+        {
+          "stage": "Germination",
+          "duration": "Days 1-10",
+          "steps": [
+            "Keep warm.",
+            "Maintain high humidity.",
+            "Provide light once sprouted."
+          ]
+        },
+        {
+          "stage": "Seedling",
+          "duration": "Days 10-21",
+          "steps": [
+            "Introduce dilute nutrients.",
+            "Provide adequate lighting.",
+            "Prepare for transplant."
+          ]
+        },
+        {
+          "stage": "Vegetative Growth",
+          "duration": "Days 21-40",
+          "steps": [
+            "Transplant to main system.",
+            "Increase nutrient strength to target EC.",
+            "Monitor pH and EC daily."
+          ]
+        },
+        {
+          "stage": "Harvest",
+          "duration": "Variable",
+          "steps": [
+            "Harvest when mature.",
+            "Handle gently to avoid bruising.",
+            "Store properly."
+          ]
+        }
+      ],
+      "harvestAndStorage": {
+        "harvestMethod": "Cut with clean shears or harvest whole plant.",
+        "postHarvest": "Wash gently and cool.",
+        "storage": "Store in cool, humid environment.",
+        "shelfLife": "5-14 days depending on crop.",
+        "tips": "Harvest early morning for best crispness."
+      },
+      "risks": [
+        {
+          "risk": "Root Rot",
+          "severity": "high",
+          "symptoms": "Wilting, brown slimy roots.",
+          "treatment": "Add hydrogen peroxide, improve aeration.",
+          "prevention": "Maintain nutrient temps below 24C, ensure oxygenation.",
+          "adjustment": "Increase air stone capacity."
+        }
+      ]
+    },
+    {
+      "id": "mint",
+      "name": "Mint",
+      "altName": "Spearmint/Peppermint",
+      "system": "NFT",
+      "icon": "leaf",
+      "image": "/assets/crops/mint_crop.png",
+      "recommendedSystems": [
+        "NFT",
+        "DWC",
+        "Ebb and Flow"
+      ],
+      "harvestCycle": "40-60 days",
+      "yieldPerPlant": "Continuous",
+      "localPrice": "300-500/kg",
+      "ph": {
+        "min": 5.5,
+        "max": 6.5
+      },
+      "ec": {
+        "min": 2.0,
+        "max": 2.4,
+        "unit": "mS/cm"
+      },
+      "ecSeedling": {
+        "min": 1.0,
+        "max": 1.2
+      },
+      "sunlight": "4-6 hours direct",
+      "temperature": {
+        "min": 18,
+        "max": 28,
+        "unit": "C"
+      },
+      "humidity": "60-80%",
+      "germination": {
+        "method": "Plant in rockwool or starter plug.",
+        "needsLight": true,
+        "daysToSprout": "5-10 days",
+        "tempRange": "18-28C"
+      },
+      "growthNotes": "Very invasive root system, best grown in isolated channels.",
+      "pests": [
+        "Aphids",
+        "Spider Mites"
+      ],
+      "suitability": "Well-suited for NFT setups.",
+      "propagation": "seed",
+      "avoidNotes": null,
+      "lifecycle": [
+        {
+          "stage": "Seed Preparation",
+          "duration": "Day 0",
+          "steps": [
+            "Soak seeds if necessary.",
+            "Place in rockwool cubes.",
+            "Maintain moisture and appropriate temperature."
+          ]
+        },
+        {
+          "stage": "Germination",
+          "duration": "Days 1-10",
+          "steps": [
+            "Keep warm.",
+            "Maintain high humidity.",
+            "Provide light once sprouted."
+          ]
+        },
+        {
+          "stage": "Seedling",
+          "duration": "Days 10-21",
+          "steps": [
+            "Introduce dilute nutrients.",
+            "Provide adequate lighting.",
+            "Prepare for transplant."
+          ]
+        },
+        {
+          "stage": "Vegetative Growth",
+          "duration": "Days 21-40",
+          "steps": [
+            "Transplant to main system.",
+            "Increase nutrient strength to target EC.",
+            "Monitor pH and EC daily."
+          ]
+        },
+        {
+          "stage": "Harvest",
+          "duration": "Variable",
+          "steps": [
+            "Harvest when mature.",
+            "Handle gently to avoid bruising.",
+            "Store properly."
+          ]
+        }
+      ],
+      "harvestAndStorage": {
+        "harvestMethod": "Cut with clean shears or harvest whole plant.",
+        "postHarvest": "Wash gently and cool.",
+        "storage": "Store in cool, humid environment.",
+        "shelfLife": "5-14 days depending on crop.",
+        "tips": "Harvest early morning for best crispness."
+      },
+      "risks": [
+        {
+          "risk": "Root Rot",
+          "severity": "high",
+          "symptoms": "Wilting, brown slimy roots.",
+          "treatment": "Add hydrogen peroxide, improve aeration.",
+          "prevention": "Maintain nutrient temps below 24C, ensure oxygenation.",
+          "adjustment": "Increase air stone capacity."
+        }
+      ]
+    },
+    {
+      "id": "cilantro",
+      "name": "Cilantro",
+      "altName": "Coriander",
+      "system": "NFT",
+      "icon": "leaf",
+      "image": "/assets/crops/cilantro_crop.png",
+      "recommendedSystems": [
+        "NFT",
+        "DWC"
+      ],
+      "harvestCycle": "30-45 days",
+      "yieldPerPlant": "30-60g",
+      "localPrice": "200-300/kg",
+      "ph": {
+        "min": 6.5,
+        "max": 6.7
+      },
+      "ec": {
+        "min": 1.3,
+        "max": 1.8,
+        "unit": "mS/cm"
+      },
+      "ecSeedling": {
+        "min": 0.65,
+        "max": 0.8500000000000001
+      },
+      "sunlight": "4-6 hours direct",
+      "temperature": {
+        "min": 15,
+        "max": 25,
+        "unit": "C"
+      },
+      "humidity": "50-70%",
+      "germination": {
+        "method": "Plant in rockwool or starter plug.",
+        "needsLight": true,
+        "daysToSprout": "5-10 days",
+        "tempRange": "15-25C"
+      },
+      "growthNotes": "Prone to bolting in heat. Succession planting recommended.",
+      "pests": [
+        "Aphids",
+        "Spider Mites"
+      ],
+      "suitability": "Well-suited for NFT setups.",
+      "propagation": "seed",
+      "avoidNotes": null,
+      "lifecycle": [
+        {
+          "stage": "Seed Preparation",
+          "duration": "Day 0",
+          "steps": [
+            "Soak seeds if necessary.",
+            "Place in rockwool cubes.",
+            "Maintain moisture and appropriate temperature."
+          ]
+        },
+        {
+          "stage": "Germination",
+          "duration": "Days 1-10",
+          "steps": [
+            "Keep warm.",
+            "Maintain high humidity.",
+            "Provide light once sprouted."
+          ]
+        },
+        {
+          "stage": "Seedling",
+          "duration": "Days 10-21",
+          "steps": [
+            "Introduce dilute nutrients.",
+            "Provide adequate lighting.",
+            "Prepare for transplant."
+          ]
+        },
+        {
+          "stage": "Vegetative Growth",
+          "duration": "Days 21-40",
+          "steps": [
+            "Transplant to main system.",
+            "Increase nutrient strength to target EC.",
+            "Monitor pH and EC daily."
+          ]
+        },
+        {
+          "stage": "Harvest",
+          "duration": "Variable",
+          "steps": [
+            "Harvest when mature.",
+            "Handle gently to avoid bruising.",
+            "Store properly."
+          ]
+        }
+      ],
+      "harvestAndStorage": {
+        "harvestMethod": "Cut with clean shears or harvest whole plant.",
+        "postHarvest": "Wash gently and cool.",
+        "storage": "Store in cool, humid environment.",
+        "shelfLife": "5-14 days depending on crop.",
+        "tips": "Harvest early morning for best crispness."
+      },
+      "risks": [
+        {
+          "risk": "Root Rot",
+          "severity": "high",
+          "symptoms": "Wilting, brown slimy roots.",
+          "treatment": "Add hydrogen peroxide, improve aeration.",
+          "prevention": "Maintain nutrient temps below 24C, ensure oxygenation.",
+          "adjustment": "Increase air stone capacity."
+        }
+      ]
+    },
+    {
+      "id": "parsley",
+      "name": "Parsley",
+      "altName": "Kulantro",
+      "system": "NFT",
+      "icon": "leaf",
+      "image": "/assets/crops/parsley_crop.png",
+      "recommendedSystems": [
+        "NFT",
+        "DWC",
+        "Ebb and Flow"
+      ],
+      "harvestCycle": "60-80 days",
+      "yieldPerPlant": "Continuous",
+      "localPrice": "250-350/kg",
+      "ph": {
+        "min": 5.5,
+        "max": 6.5
+      },
+      "ec": {
+        "min": 0.8,
+        "max": 1.8,
+        "unit": "mS/cm"
+      },
+      "ecSeedling": {
+        "min": 0.5,
+        "max": 0.6000000000000001
+      },
+      "sunlight": "4-6 hours direct",
+      "temperature": {
+        "min": 15,
+        "max": 25,
+        "unit": "C"
+      },
+      "humidity": "50-70%",
+      "germination": {
+        "method": "Plant in rockwool or starter plug.",
+        "needsLight": true,
+        "daysToSprout": "5-10 days",
+        "tempRange": "15-25C"
+      },
+      "growthNotes": "Slow to germinate. Harvest outer leaves first.",
+      "pests": [
+        "Aphids",
+        "Spider Mites"
+      ],
+      "suitability": "Well-suited for NFT setups.",
+      "propagation": "seed",
+      "avoidNotes": null,
+      "lifecycle": [
+        {
+          "stage": "Seed Preparation",
+          "duration": "Day 0",
+          "steps": [
+            "Soak seeds if necessary.",
+            "Place in rockwool cubes.",
+            "Maintain moisture and appropriate temperature."
+          ]
+        },
+        {
+          "stage": "Germination",
+          "duration": "Days 1-10",
+          "steps": [
+            "Keep warm.",
+            "Maintain high humidity.",
+            "Provide light once sprouted."
+          ]
+        },
+        {
+          "stage": "Seedling",
+          "duration": "Days 10-21",
+          "steps": [
+            "Introduce dilute nutrients.",
+            "Provide adequate lighting.",
+            "Prepare for transplant."
+          ]
+        },
+        {
+          "stage": "Vegetative Growth",
+          "duration": "Days 21-40",
+          "steps": [
+            "Transplant to main system.",
+            "Increase nutrient strength to target EC.",
+            "Monitor pH and EC daily."
+          ]
+        },
+        {
+          "stage": "Harvest",
+          "duration": "Variable",
+          "steps": [
+            "Harvest when mature.",
+            "Handle gently to avoid bruising.",
+            "Store properly."
+          ]
+        }
+      ],
+      "harvestAndStorage": {
+        "harvestMethod": "Cut with clean shears or harvest whole plant.",
+        "postHarvest": "Wash gently and cool.",
+        "storage": "Store in cool, humid environment.",
+        "shelfLife": "5-14 days depending on crop.",
+        "tips": "Harvest early morning for best crispness."
+      },
+      "risks": [
+        {
+          "risk": "Root Rot",
+          "severity": "high",
+          "symptoms": "Wilting, brown slimy roots.",
+          "treatment": "Add hydrogen peroxide, improve aeration.",
+          "prevention": "Maintain nutrient temps below 24C, ensure oxygenation.",
+          "adjustment": "Increase air stone capacity."
+        }
+      ]
+    },
+    {
+      "id": "chives",
+      "name": "Chives",
+      "altName": "Sibuyas Dahon",
+      "system": "NFT",
+      "icon": "leaf",
+      "image": "/assets/crops/chives_crop.png",
+      "recommendedSystems": [
+        "NFT",
+        "DWC",
+        "Ebb and Flow"
+      ],
+      "harvestCycle": "60-90 days",
+      "yieldPerPlant": "Continuous",
+      "localPrice": "150-250/kg",
+      "ph": {
+        "min": 6.0,
+        "max": 6.5
+      },
+      "ec": {
+        "min": 1.8,
+        "max": 2.2,
+        "unit": "mS/cm"
+      },
+      "ecSeedling": {
+        "min": 0.9,
+        "max": 1.1
+      },
+      "sunlight": "6 hours direct",
+      "temperature": {
+        "min": 18,
+        "max": 28,
+        "unit": "C"
+      },
+      "humidity": "50-70%",
+      "germination": {
+        "method": "Plant in rockwool or starter plug.",
+        "needsLight": true,
+        "daysToSprout": "5-10 days",
+        "tempRange": "18-28C"
+      },
+      "growthNotes": "Cut and come again. Will multiply over time.",
+      "pests": [
+        "Aphids",
+        "Spider Mites"
+      ],
+      "suitability": "Well-suited for NFT setups.",
+      "propagation": "seed",
+      "avoidNotes": null,
+      "lifecycle": [
+        {
+          "stage": "Seed Preparation",
+          "duration": "Day 0",
+          "steps": [
+            "Soak seeds if necessary.",
+            "Place in rockwool cubes.",
+            "Maintain moisture and appropriate temperature."
+          ]
+        },
+        {
+          "stage": "Germination",
+          "duration": "Days 1-10",
+          "steps": [
+            "Keep warm.",
+            "Maintain high humidity.",
+            "Provide light once sprouted."
+          ]
+        },
+        {
+          "stage": "Seedling",
+          "duration": "Days 10-21",
+          "steps": [
+            "Introduce dilute nutrients.",
+            "Provide adequate lighting.",
+            "Prepare for transplant."
+          ]
+        },
+        {
+          "stage": "Vegetative Growth",
+          "duration": "Days 21-40",
+          "steps": [
+            "Transplant to main system.",
+            "Increase nutrient strength to target EC.",
+            "Monitor pH and EC daily."
+          ]
+        },
+        {
+          "stage": "Harvest",
+          "duration": "Variable",
+          "steps": [
+            "Harvest when mature.",
+            "Handle gently to avoid bruising.",
+            "Store properly."
+          ]
+        }
+      ],
+      "harvestAndStorage": {
+        "harvestMethod": "Cut with clean shears or harvest whole plant.",
+        "postHarvest": "Wash gently and cool.",
+        "storage": "Store in cool, humid environment.",
+        "shelfLife": "5-14 days depending on crop.",
+        "tips": "Harvest early morning for best crispness."
+      },
+      "risks": [
+        {
+          "risk": "Root Rot",
+          "severity": "high",
+          "symptoms": "Wilting, brown slimy roots.",
+          "treatment": "Add hydrogen peroxide, improve aeration.",
+          "prevention": "Maintain nutrient temps below 24C, ensure oxygenation.",
+          "adjustment": "Increase air stone capacity."
+        }
+      ]
+    }
+  ],
+  "dutchBucket": [
+    {
+      "id": "tomatoes",
+      "name": "Tomatoes",
+      "altName": "Heat-Set Varieties",
+      "system": "Dutch Bucket",
+      "icon": "nutrition",
+      "image": "/assets/crops/tomatoes_crop.png",
+      "recommendedSystems": [
+        "Dutch Bucket",
+        "DWC",
+        "Ebb and Flow"
+      ],
+      "harvestCycle": "60-80 days to first fruit, then continuous",
+      "yieldPerPlant": "13-23 kg/year",
+      "localPrice": "120-200/kg",
+      "ph": {
+        "min": 5.8,
+        "max": 6.3
+      },
+      "ec": {
+        "min": 2,
+        "max": 3.5,
+        "unit": "mS/cm"
+      },
+      "ecSeedling": {
+        "min": 1,
+        "max": 1.5
+      },
+      "sunlight": "6-8 hours full sun",
+      "temperature": {
+        "min": 22,
+        "max": 30,
+        "unit": "C"
+      },
+      "humidity": "60-80%",
+      "germination": {
+        "method": "Plant 0.5-1cm deep in rockwool. Dark, warm conditions.",
+        "needsLight": false,
+        "daysToSprout": "7-14 days",
+        "tempRange": "25-27C"
+      },
+      "growthNotes": "Train vertically with twine and clips. Prune suckers to 1-2 main stems. High potassium and phosphorus during fruiting. Add Cal-Mag to prevent blossom end rot.",
+      "pests": [
+        "Whitefly",
+        "Leaf curl virus",
+        "Early blight"
+      ],
+      "suitability": "Use heat-tolerant varieties: cherry tomatoes, Diamante, Athena, tropical F1 hybrids. Avoid standard beefsteak.",
+      "propagation": "seed",
+      "avoidNotes": "Large beefsteak varieties - flowers drop in March-May heat",
+      "lifecycle": [
+        {
+          "stage": "Seed Preparation",
+          "duration": "Day 0",
+          "steps": [
+            "Prepare rockwool cubes: soak in pH 5.5-6.0 water for 30 minutes.",
+            "Plant 1-2 seeds per cube, 0.5-1cm deep. Push gently into hole.",
+            "Cover with humidity dome. Place in dark, warm location (25-27C).",
+            "CRITICAL: Use heat-tolerant varieties only (cherry, Diamante, Athena, tropical F1 hybrids)."
+          ]
+        },
+        {
+          "stage": "Germination",
+          "duration": "Days 1-14",
+          "steps": [
+            "Keep at 25-27C. Tomato seeds need warmth, not light, to germinate.",
+            "Seeds sprout in 7-14 days. Be patient with slower varieties.",
+            "Mist daily. Maintain consistent moisture.",
+            "Remove dome once sprouts appear. Move to light. Thin to 1 per cube."
+          ]
+        },
+        {
+          "stage": "Seedling",
+          "duration": "Days 14-28",
+          "steps": [
+            "Provide 6-8 hours sunlight. Tomato seedlings need strong light to avoid legginess.",
+            "Feed dilute nutrients at EC 1.0-1.5 mS/cm.",
+            "Rotate tray daily for straight stem growth.",
+            "Ready for transplant when 4-6 true leaves and stem is pencil-thick."
+          ]
+        },
+        {
+          "stage": "Vegetative Growth",
+          "duration": "Days 28-60",
+          "steps": [
+            "Transplant to Dutch Bucket (1 plant per bucket).",
+            "Increase EC to 2.0-2.5 mS/cm during vegetative phase.",
+            "Train vertically with twine and clips. Secure to trellis.",
+            "Prune suckers to 1-2 main stems for indeterminate varieties.",
+            "Add cal-mag supplement weekly to prevent blossom end rot."
+          ]
+        },
+        {
+          "stage": "Flowering & Fruiting",
+          "duration": "Days 60-80+",
+          "steps": [
+            "Increase EC to 2.5-3.5 mS/cm during fruiting. High potassium and phosphorus.",
+            "Gently shake or tap flowers daily to aid pollination (or use fan).",
+            "First fruits appear 60-80 days from seed.",
+            "Continue pruning suckers and training upward. Support heavy fruit clusters."
+          ]
+        },
+        {
+          "stage": "Harvest",
+          "duration": "Day 80+ (continuous)",
+          "steps": [
+            "Harvest when fruits reach full color and slight give when squeezed.",
+            "Use pruning shears - cut stem 1-2cm above fruit. Never pull.",
+            "Harvest every 2-3 days for continuous production.",
+            "Plant produces continuously for 6-12 months."
+          ]
+        }
+      ],
+      "harvestAndStorage": {
+        "harvestMethod": "Cut fruit stem 1-2cm above fruit with clean pruning shears. Never pull by hand. Harvest every 2-3 days.",
+        "postHarvest": "Wipe clean with damp cloth. Do NOT wash until ready to use. Sort by grade: A (restaurant), B (wet market), C (meal prep).",
+        "storage": "Store at 12-15C. Do NOT refrigerate - cold kills flavor and texture. Keep stem-side up.",
+        "shelfLife": "7-14 days at room temperature. Harvest slightly underripe (breaker stage) for longer storage.",
+        "tips": "Cherry tomatoes command premium price. Harvest underripe for longer delivery window. Green-to-red ripening on counter takes 3-5 days."
+      },
+      "risks": [
+        {
+          "risk": "Blossom End Rot",
+          "severity": "high",
+          "symptoms": "Dark, sunken, leathery patch on bottom of fruit. Starts small and expands. Fruit is ruined.",
+          "treatment": "Add cal-mag immediately. Check pH is 5.8-6.3 for calcium uptake. Remove affected fruits.",
+          "prevention": "Weekly cal-mag supplementation. Consistent watering - avoid wet/dry cycles. Maintain stable pH.",
+          "adjustment": "Increase cal-mag dose during heavy fruiting. Ensure drip irrigation runs consistently. Avoid EC spikes."
+        },
+        {
+          "risk": "Whitefly Infestation",
+          "severity": "high",
+          "symptoms": "Tiny white flying insects on leaf undersides. Sticky honeydew. Sooty mold may develop. Leaves yellow.",
+          "treatment": "Yellow sticky traps to reduce population. Neem oil spray (5mL/L) every 3 days. Insecticidal soap for heavy infestations.",
+          "prevention": "Install yellow sticky traps as monitoring. Biweekly neem oil prevention. Inspect all new plants.",
+          "adjustment": "Screen grow area if possible. Remove and destroy heavily infested plants. Introduce biological controls if available."
+        },
+        {
+          "risk": "Leaf Curl Virus",
+          "severity": "high",
+          "symptoms": "Leaves curl upward and inward. Stunted growth. Yellowing and thickening of leaves. Spread by whiteflies.",
+          "treatment": "No cure. Remove and destroy infected plants immediately to prevent spread. Do NOT compost.",
+          "prevention": "Control whitefly populations (they transmit the virus). Use resistant varieties. Sanitize tools between plants.",
+          "adjustment": "If virus appears, remove plant and skip that bucket for 2 weeks. Treat entire system for whiteflies."
+        },
+        {
+          "risk": "Flower Drop",
+          "severity": "medium",
+          "symptoms": "Flowers fall off without setting fruit. Common above 35C or during high humidity with no air movement.",
+          "treatment": "Improve pollination - shake plants or use fan. Reduce temperature if possible.",
+          "prevention": "Use heat-set varieties. Provide fan for air movement and pollination. Shade cloth in peak heat.",
+          "adjustment": "Expect reduced fruit set in March-May. Plan for higher production in cooler months."
+        },
+        {
+          "risk": "Early Blight",
+          "severity": "medium",
+          "symptoms": "Brown spots with concentric rings on lower leaves. Spreads upward. Leaves yellow and drop.",
+          "treatment": "Remove affected leaves. Apply copper-based fungicide. Improve air circulation.",
+          "prevention": "Prune lower leaves to improve airflow. Avoid water on leaves. Remove plant debris promptly.",
+          "adjustment": "Increase plant spacing. Prune aggressively for airflow. Monitor closely during wet/humid periods."
+        }
+      ]
+    },
+    {
+      "id": "eggplant",
+      "name": "Eggplant",
+      "altName": "Talong",
+      "system": "Dutch Bucket",
+      "icon": "nutrition",
+      "image": "/assets/crops/eggplant_crop.png",
+      "recommendedSystems": [
+        "Dutch Bucket",
+        "DWC",
+        "Ebb and Flow"
+      ],
+      "harvestCycle": "70-90 days to first fruit, then continuous",
+      "yieldPerPlant": "8-15 kg/year",
+      "localPrice": "80-120/kg",
+      "ph": {
+        "min": 5.5,
+        "max": 6.5
+      },
+      "ec": {
+        "min": 2.5,
+        "max": 3.5,
+        "unit": "mS/cm"
+      },
+      "ecSeedling": {
+        "min": 0.5,
+        "max": 0.5
+      },
+      "sunlight": "6-8 hours full sun",
+      "temperature": {
+        "min": 25,
+        "max": 35,
+        "unit": "C"
+      },
+      "humidity": "60-70%",
+      "germination": {
+        "method": "Plant 0.5-1cm deep in rockwool. Warm, dark conditions.",
+        "needsLight": false,
+        "daysToSprout": "7-14 days",
+        "tempRange": "24-29C"
+      },
+      "growthNotes": "Heavy feeder - high nitrogen early, balanced NPK during fruiting. Requires calcium, magnesium, and iron. Full maturity at 100-120 days.",
+      "pests": [
+        "Fruit borers",
+        "Flea beetles"
+      ],
+      "suitability": "Native tropical crop. Loves heat and humidity. Very high local demand. Hydroponic talong commands premium pricing.",
+      "propagation": "seed",
+      "avoidNotes": null,
+      "lifecycle": [
+        {
+          "stage": "Seed Preparation",
+          "duration": "Day 0",
+          "steps": [
+            "Prepare rockwool cubes: soak in pH 5.5-6.0 water for 30 minutes.",
+            "Plant 1-2 seeds per cube, 0.5-1cm deep.",
+            "Cover with humidity dome. Place in dark, warm location (24-29C).",
+            "Eggplant seeds prefer warm, dark conditions for germination."
+          ]
+        },
+        {
+          "stage": "Germination",
+          "duration": "Days 1-14",
+          "steps": [
+            "Keep at 24-29C for optimal germination.",
+            "Seeds sprout in 7-14 days. Eggplant germinates slowly.",
+            "Mist daily. Maintain consistent warmth and moisture.",
+            "Remove dome once sprouts appear. Move to light. Thin to 1 per cube."
+          ]
+        },
+        {
+          "stage": "Seedling",
+          "duration": "Days 14-35",
+          "steps": [
+            "Provide 6-8 hours sunlight. Eggplant seedlings grow slowly.",
+            "Feed dilute nutrients at EC 0.5 mS/cm. Very sensitive when young.",
+            "Seedlings need longer to develop than tomatoes - be patient.",
+            "Ready for transplant at 4-6 true leaves (may take 21-35 days)."
+          ]
+        },
+        {
+          "stage": "Vegetative Growth",
+          "duration": "Days 35-70",
+          "steps": [
+            "Transplant to Dutch Bucket (1 plant per bucket).",
+            "Start EC at 2.0, increase to 2.5-3.5 mS/cm as plant matures.",
+            "Heavy feeder - high nitrogen early for foliage development.",
+            "Provide calcium, magnesium, and iron supplementation.",
+            "Support stems with stakes. Eggplant gets heavy and top-heavy."
+          ]
+        },
+        {
+          "stage": "Flowering & Fruiting",
+          "duration": "Days 70-90+",
+          "steps": [
+            "Switch to balanced NPK during fruiting phase.",
+            "Flowers are self-pollinating but benefit from vibration/fan.",
+            "First fruits appear 70-90 days from seed.",
+            "Remove lower leaves below first fruit cluster for airflow.",
+            "Full maturity at 100-120 days."
+          ]
+        },
+        {
+          "stage": "Harvest",
+          "duration": "Day 90+ (continuous)",
+          "steps": [
+            "Harvest when skin is glossy and fruit gives slightly when pressed.",
+            "Cut stem with pruning shears 2-3cm above fruit. Include small stem cap.",
+            "Dull, matte skin means overripe - still edible but seeds are harder.",
+            "Harvest every 3-5 days. Continuous production for 6-12 months."
+          ]
+        }
+      ],
+      "harvestAndStorage": {
+        "harvestMethod": "Cut stem 2-3cm above fruit with pruning shears. Harvest when skin is glossy. Handle gently to avoid bruising.",
+        "postHarvest": "Wipe clean with damp cloth. Do not wash until ready to use. Sort by size and quality.",
+        "storage": "Store at 10-12C. Wrap individually in paper to prevent bruising. Do not stack heavy items on top.",
+        "shelfLife": "5-7 days at 10-12C. Longer for smaller fruits. Deteriorates quickly if bruised.",
+        "tips": "Hydroponic talong commands premium pricing. Glossy, unblemished fruits get Grade A pricing. Popular for grilling and cooking."
+      },
+      "risks": [
+        {
+          "risk": "Fruit Borers",
+          "severity": "high",
+          "symptoms": "Small holes in fruit with frass (insect droppings). Larvae inside fruit. Fruit rots from inside.",
+          "treatment": "Remove and destroy all affected fruits. Apply Bacillus thuringiensis (BT) spray. Use pheromone traps.",
+          "prevention": "Regular inspection of all fruits. BT spray as preventive every 2 weeks. Remove damaged fruits immediately.",
+          "adjustment": "Install fine mesh screening if fruit borers are persistent. Harvest promptly when ripe - don't leave on plant."
+        },
+        {
+          "risk": "Flea Beetle Damage",
+          "severity": "medium",
+          "symptoms": "Small round holes in leaves (shot-hole appearance). Heavy damage can defoliate young plants.",
+          "treatment": "Neem oil spray (5mL/L). Diatomaceous earth around base. Sticky traps.",
+          "prevention": "Neem oil preventive spray biweekly. Keep area clean of plant debris.",
+          "adjustment": "Protect young transplants with mesh cover until established. Mature plants tolerate moderate damage."
+        },
+        {
+          "risk": "Nutrient Deficiency (Iron Chlorosis)",
+          "severity": "medium",
+          "symptoms": "Yellowing between leaf veins while veins stay green (interveinal chlorosis). New leaves affected first.",
+          "treatment": "Add chelated iron supplement to nutrient solution. Check pH is 5.5-6.5 for iron availability.",
+          "prevention": "Include iron in regular nutrient regimen. Monitor pH - iron locks out above pH 6.5.",
+          "adjustment": "Use chelated iron (Fe-EDDHA) which remains available across wider pH range."
+        },
+        {
+          "risk": "Verticillium Wilt",
+          "severity": "high",
+          "symptoms": "Lower leaves yellow and wilt, often on one side of plant. Wilting progresses upward. Brown streaking in stem.",
+          "treatment": "No cure once infected. Remove and destroy plant. Sterilize bucket and media before replanting.",
+          "prevention": "Use clean growing media. Sterilize equipment between crops. Maintain healthy root system.",
+          "adjustment": "Replace growing media if wilt occurs. Let bucket sit empty and sterile for 2 weeks before replanting."
+        }
+      ]
+    },
+    {
+      "id": "hot-peppers",
+      "name": "Hot Peppers",
+      "altName": "Sili Labuyo / Sili Mahaba",
+      "system": "Dutch Bucket",
+      "icon": "nutrition",
+      "image": "/assets/crops/hot_peppers_crop.png",
+      "recommendedSystems": [
+        "Dutch Bucket",
+        "DWC",
+        "Kratky"
+      ],
+      "harvestCycle": "70-90 days to first fruit, then continuous",
+      "yieldPerPlant": "3-8 kg/year",
+      "localPrice": "150-300/kg",
+      "ph": {
+        "min": 5.5,
+        "max": 6.8
+      },
+      "ec": {
+        "min": 2,
+        "max": 3.5,
+        "unit": "mS/cm"
+      },
+      "ecSeedling": {
+        "min": 0.5,
+        "max": 1
+      },
+      "sunlight": "6-8 hours full sun",
+      "temperature": {
+        "min": 25,
+        "max": 35,
+        "unit": "C"
+      },
+      "humidity": "50-70%",
+      "germination": {
+        "method": "Plant 0.5-1cm deep in rockwool. Dark, warm conditions.",
+        "needsLight": false,
+        "daysToSprout": "7-14 days",
+        "tempRange": "25-30C"
+      },
+      "growthNotes": "High potassium during fruiting. Needs calcium for blossom end rot prevention. Can produce continuously for 6-12 months per plant.",
+      "pests": [
+        "Very resilient to pests"
+      ],
+      "suitability": "Thrives in Philippine heat year-round. Sili labuyo is native and extremely resilient. Consistent demand.",
+      "propagation": "seed",
+      "avoidNotes": null,
+      "lifecycle": [
+        {
+          "stage": "Seed Preparation",
+          "duration": "Day 0",
+          "steps": [
+            "Prepare rockwool cubes: soak in pH 5.5-6.0 water for 30 minutes.",
+            "Plant 2-3 seeds per cube, 0.5-1cm deep.",
+            "Cover with humidity dome. Place in dark, warm location (25-30C).",
+            "Hot pepper seeds need consistent warmth for germination."
+          ]
+        },
+        {
+          "stage": "Germination",
+          "duration": "Days 1-14",
+          "steps": [
+            "Keep at 25-30C. Peppers germinate best with bottom heat.",
+            "Seeds sprout in 7-14 days. Some varieties (labuyo) may be slower.",
+            "Mist daily. Do not overwater - peppers prefer slightly drier conditions.",
+            "Remove dome once sprouts appear. Thin to 1 per cube."
+          ]
+        },
+        {
+          "stage": "Seedling",
+          "duration": "Days 14-35",
+          "steps": [
+            "Provide 6-8 hours sunlight. Peppers love strong light.",
+            "Feed dilute nutrients at EC 0.5-1.0 mS/cm.",
+            "Pepper seedlings grow slowly at first - be patient.",
+            "Ready for transplant at 4-6 true leaves (21-35 days)."
+          ]
+        },
+        {
+          "stage": "Vegetative Growth",
+          "duration": "Days 35-70",
+          "steps": [
+            "Transplant to Dutch Bucket (1 plant per bucket).",
+            "EC 2.0-2.5 mS/cm during vegetative phase.",
+            "Plants develop sturdy stem and branching structure.",
+            "Provide support stakes for sili mahaba (longer, heavier fruit)."
+          ]
+        },
+        {
+          "stage": "Flowering & Fruiting",
+          "duration": "Days 70-90+",
+          "steps": [
+            "Increase EC to 2.5-3.5 mS/cm. High potassium during fruiting.",
+            "Add cal-mag to prevent blossom end rot.",
+            "Peppers are self-pollinating. Fan helps improve fruit set.",
+            "First fruits appear 70-90 days from seed."
+          ]
+        },
+        {
+          "stage": "Harvest",
+          "duration": "Day 90+ (continuous)",
+          "steps": [
+            "Harvest when peppers reach full color (red for labuyo, green/red for mahaba).",
+            "Cut stem with scissors or shears. Do not pull.",
+            "Continuous production for 6-12 months per plant.",
+            "Harvest every 3-5 days to encourage more fruit production."
+          ]
+        }
+      ],
+      "harvestAndStorage": {
+        "harvestMethod": "Cut stem with clean scissors 1cm above fruit. Harvest at full color. Handle with gloves for hot varieties.",
+        "postHarvest": "Wipe clean. Sort by size and color. Sili labuyo can be sold fresh or dried.",
+        "storage": "Store at 7-10C. Shelf life 14-21 days fresh. Can be dried for months of storage.",
+        "shelfLife": "14-21 days refrigerated fresh. Dried sili labuyo lasts 6-12 months.",
+        "tips": "Very high value per kg. Drying extends shelf life dramatically. Sili labuyo prices spike during shortages."
+      },
+      "risks": [
+        {
+          "risk": "Blossom End Rot",
+          "severity": "medium",
+          "symptoms": "Dark, sunken patch on bottom of fruit. Same cause as tomato BER - calcium deficiency.",
+          "treatment": "Add cal-mag supplement. Check pH 5.5-6.8 for calcium uptake. Remove affected fruits.",
+          "prevention": "Weekly cal-mag supplementation. Consistent watering. Stable pH.",
+          "adjustment": "Increase cal-mag during heavy fruiting periods. Ensure drip irrigation is consistent."
+        },
+        {
+          "risk": "Sunscald",
+          "severity": "low",
+          "symptoms": "White or tan papery patches on fruit exposed to direct sun. Fruit softens in affected area.",
+          "treatment": "Remove affected fruits. Provide shade for exposed fruit clusters.",
+          "prevention": "Maintain good leaf canopy to shade fruits. Use shade cloth in extreme heat.",
+          "adjustment": "Avoid over-pruning leaves that shade fruit. Use 30% shade cloth during March-May."
+        },
+        {
+          "risk": "Aphids",
+          "severity": "low",
+          "symptoms": "Clusters on new growth. Leaf curling. Sticky residue. Hot peppers are more resistant than other crops.",
+          "treatment": "Neem oil spray (5mL/L). Hot peppers are naturally more resistant to pests.",
+          "prevention": "Regular monitoring. Biweekly neem oil. Hot peppers rarely have serious pest issues.",
+          "adjustment": "Sili labuyo is extremely pest-resistant. Sili mahaba may need occasional treatment."
+        }
+      ]
+    },
+    {
+      "id": "bell-peppers",
+      "name": "Bell Peppers",
+      "altName": "Sweet Pepper",
+      "system": "Dutch Bucket",
+      "icon": "nutrition",
+      "image": "/assets/crops/bell_peppers_crop.png",
+      "recommendedSystems": [
+        "Dutch Bucket",
+        "DWC",
+        "Ebb and Flow"
+      ],
+      "harvestCycle": "70-90 days to first fruit, then continuous",
+      "yieldPerPlant": "5-10 kg/year",
+      "localPrice": "200-350/kg",
+      "ph": {
+        "min": 5.5,
+        "max": 6.5
+      },
+      "ec": {
+        "min": 2,
+        "max": 2.5,
+        "unit": "mS/cm"
+      },
+      "ecSeedling": {
+        "min": 0.5,
+        "max": 1
+      },
+      "sunlight": "Full sun + 30-50% shade cloth Mar-May",
+      "temperature": {
+        "min": 25,
+        "max": 30,
+        "unit": "C"
+      },
+      "humidity": "50-70%",
+      "germination": {
+        "method": "Plant 0.5-1cm deep in rockwool. Warm, dark conditions.",
+        "needsLight": false,
+        "daysToSprout": "7-14 days",
+        "tempRange": "25-30C"
+      },
+      "growthNotes": "Balanced NPK with extra calcium and potassium during fruiting. Less heat-tolerant than sili. Support stems with stakes or clips. Use fan for pollination.",
+      "pests": [
+        "Aphids",
+        "Fruit borers"
+      ],
+      "suitability": "High-value restaurant crop. Choose tropical-adapted varieties. Needs shade management in peak summer.",
+      "propagation": "seed",
+      "avoidNotes": "Standard varieties without shade management",
+      "lifecycle": [
+        {
+          "stage": "Seed Preparation",
+          "duration": "Day 0",
+          "steps": [
+            "Prepare rockwool cubes: soak in pH 5.5-6.0 water for 30 minutes.",
+            "Plant 1-2 seeds per cube, 0.5-1cm deep.",
+            "Cover with humidity dome. Place in warm location (25-30C).",
+            "Choose tropical-adapted varieties for San Luis climate."
+          ]
+        },
+        {
+          "stage": "Germination",
+          "duration": "Days 1-14",
+          "steps": [
+            "Keep at 25-30C. Same germination profile as hot peppers.",
+            "Seeds sprout in 7-14 days.",
+            "Mist daily. Maintain warm, moist conditions.",
+            "Remove dome once sprouts appear. Thin to 1 per cube."
+          ]
+        },
+        {
+          "stage": "Seedling",
+          "duration": "Days 14-35",
+          "steps": [
+            "Provide 6-8 hours sunlight with shade from peak afternoon heat.",
+            "Feed dilute nutrients at EC 0.5-1.0 mS/cm.",
+            "Bell pepper seedlings grow slowly - slower than hot peppers.",
+            "Ready for transplant at 4-6 true leaves."
+          ]
+        },
+        {
+          "stage": "Vegetative Growth",
+          "duration": "Days 35-70",
+          "steps": [
+            "Transplant to Dutch Bucket (1 plant per bucket).",
+            "EC 2.0-2.5 mS/cm. Balanced NPK with extra calcium and potassium.",
+            "Support stems with stakes or clips - bell peppers break easily when loaded.",
+            "Use 30-50% shade cloth during March-May.",
+            "Use fan for air circulation and pollination."
+          ]
+        },
+        {
+          "stage": "Flowering & Fruiting",
+          "duration": "Days 70-90+",
+          "steps": [
+            "Maintain EC 2.0-2.5 mS/cm. Extra calcium and potassium during fruiting.",
+            "Gently tap or vibrate plants to aid pollination.",
+            "First fruits at 70-90 days. Green peppers first, color change takes 2-3 more weeks.",
+            "Support heavy fruit clusters with clips or slings."
+          ]
+        },
+        {
+          "stage": "Harvest",
+          "duration": "Day 90+ (continuous)",
+          "steps": [
+            "Harvest green or wait for full color change (red, yellow, orange).",
+            "Colored peppers command higher price but take 2-3 weeks longer.",
+            "Cut stem with shears 1-2cm above fruit.",
+            "Continuous production for 6-12 months."
+          ]
+        }
+      ],
+      "harvestAndStorage": {
+        "harvestMethod": "Cut stem 1-2cm above fruit with pruning shears. Harvest at desired color. Handle gently - bell peppers bruise easily.",
+        "postHarvest": "Wipe clean. Sort by color and size. Package carefully to prevent bruising.",
+        "storage": "Store at 7-10C. Green peppers last longer than colored ones.",
+        "shelfLife": "7-14 days at 7-10C. Green lasts longest, red/yellow shorter. Do not stack.",
+        "tips": "High-value restaurant crop. Colored peppers command 1.5-2x price of green. Present unblemished for premium pricing."
+      },
+      "risks": [
+        {
+          "risk": "Sunscald",
+          "severity": "high",
+          "symptoms": "White/tan papery patches on sun-exposed fruit. Soft, sunken tissue. Can lead to secondary rot.",
+          "treatment": "Remove affected fruits. Install or adjust shade cloth. Maintain leaf canopy over fruits.",
+          "prevention": "30-50% shade cloth during March-May. Avoid over-pruning leaves that shade fruit.",
+          "adjustment": "Essential to manage shade for bell peppers. Less heat-tolerant than hot peppers."
+        },
+        {
+          "risk": "Blossom End Rot",
+          "severity": "high",
+          "symptoms": "Dark, sunken patch on bottom of fruit. Caused by calcium deficiency or inconsistent watering.",
+          "treatment": "Add cal-mag supplement. Ensure consistent drip irrigation. Remove affected fruits.",
+          "prevention": "Weekly cal-mag. Stable pH 5.5-6.5. Consistent irrigation schedule.",
+          "adjustment": "Bell peppers are more susceptible to BER than hot peppers. Increase cal-mag frequency."
+        },
+        {
+          "risk": "Aphid Infestation",
+          "severity": "medium",
+          "symptoms": "Clusters on new growth and leaf undersides. Curling leaves. Sticky honeydew.",
+          "treatment": "Neem oil spray (5mL/L) every 3 days. Insecticidal soap for heavy infestations.",
+          "prevention": "Biweekly neem oil spray. Yellow sticky traps. Inspect regularly.",
+          "adjustment": "Bell peppers attract more aphids than hot peppers. Monitor more closely."
+        },
+        {
+          "risk": "Flower Drop (Heat Stress)",
+          "severity": "medium",
+          "symptoms": "Flowers fall without setting fruit. Reduced yield. Occurs above 32C.",
+          "treatment": "Increase shade. Improve air circulation. Mist plants in extreme heat.",
+          "prevention": "Shade cloth management. Plant during cooler season for best production.",
+          "adjustment": "Expect lower yields March-May. Plan main production for Nov-Feb."
+        }
+      ]
+    },
+    {
+      "id": "cucumbers",
+      "name": "Cucumbers",
+      "altName": "Pipino",
+      "system": "Dutch Bucket",
+      "icon": "nutrition",
+      "image": "/assets/crops/cucumbers_crop.png",
+      "recommendedSystems": [
+        "Dutch Bucket",
+        "DWC",
+        "NFT"
+      ],
+      "harvestCycle": "50-70 days to first fruit, then continuous",
+      "yieldPerPlant": "10-18 kg/year",
+      "localPrice": "80-120/kg",
+      "ph": {
+        "min": 5.5,
+        "max": 6
+      },
+      "ec": {
+        "min": 1.8,
+        "max": 2.2,
+        "unit": "mS/cm"
+      },
+      "ecSeedling": {
+        "min": 0.5,
+        "max": 1
+      },
+      "sunlight": "6-8 hours full sun",
+      "temperature": {
+        "min": 22,
+        "max": 28,
+        "unit": "C"
+      },
+      "humidity": "60-80%",
+      "germination": {
+        "method": "Plant 1cm deep in rockwool. Does NOT need light.",
+        "needsLight": false,
+        "daysToSprout": "3-7 days",
+        "tempRange": "25-30C"
+      },
+      "growthNotes": "High potassium and calcium during fruiting. Very heavy water consumer - check reservoir daily. Harvest frequently for continued production.",
+      "pests": [
+        "Powdery mildew in humid conditions"
+      ],
+      "suitability": "Fast-growing in warm, humid conditions. Use parthenocarpic (seedless) varieties - no pollination needed.",
+      "propagation": "seed",
+      "avoidNotes": null,
+      "lifecycle": [
+        {
+          "stage": "Seed Preparation",
+          "duration": "Day 0",
+          "steps": [
+            "Prepare rockwool cubes: soak in pH 5.5-6.0 water for 30 minutes.",
+            "Plant 1 seed per cube, 1cm deep. Cucumber seeds are large and easy to handle.",
+            "Cover with humidity dome. Place in warm location (25-30C).",
+            "Use parthenocarpic (seedless) varieties - no pollination needed."
+          ]
+        },
+        {
+          "stage": "Germination",
+          "duration": "Days 1-7",
+          "steps": [
+            "Keep at 25-30C. Cucumbers germinate quickly.",
+            "Seeds sprout in 3-7 days - fastest of the fruiting crops.",
+            "Mist daily. Cucumbers need consistent moisture.",
+            "Remove dome once sprouts appear. Thin to 1 per cube."
+          ]
+        },
+        {
+          "stage": "Seedling",
+          "duration": "Days 7-21",
+          "steps": [
+            "Provide 6-8 hours sunlight. Cucumbers grow vigorously.",
+            "Feed dilute nutrients at EC 0.5-1.0 mS/cm.",
+            "Seedlings develop quickly. Watch for rapid stem elongation.",
+            "Ready for transplant at 3-4 true leaves (14-21 days)."
+          ]
+        },
+        {
+          "stage": "Vegetative Growth",
+          "duration": "Days 21-50",
+          "steps": [
+            "Transplant to Dutch Bucket (1 plant per bucket).",
+            "EC 1.8-2.2 mS/cm. Cucumbers prefer slightly lower EC than tomatoes.",
+            "Train vertically on trellis immediately. Cucumbers vine aggressively.",
+            "Very heavy water consumer - check reservoir daily, twice in hot weather."
+          ]
+        },
+        {
+          "stage": "Flowering & Fruiting",
+          "duration": "Days 50-70+",
+          "steps": [
+            "Increase potassium and calcium during fruiting.",
+            "Parthenocarpic varieties set fruit without pollination.",
+            "First fruits appear 50-70 days from seed.",
+            "Remove any deformed or yellowing fruits promptly."
+          ]
+        },
+        {
+          "stage": "Harvest",
+          "duration": "Day 55-70+ (continuous)",
+          "steps": [
+            "Harvest when fruits are firm, green, and 15-20cm long (or variety-specific size).",
+            "Cut stem with shears. Do NOT let fruit over-mature (turns yellow and seedy).",
+            "Harvest frequently (every 1-2 days) to encourage continuous production.",
+            "Plants produce for 2-4 months before decline."
+          ]
+        }
+      ],
+      "harvestAndStorage": {
+        "harvestMethod": "Cut stem with pruning shears at 15-20cm fruit length. Harvest every 1-2 days. Do not let over-mature.",
+        "postHarvest": "Wipe clean with damp cloth. Do NOT wash until ready to use - washing removes protective waxy coating.",
+        "storage": "Store at 10-12C. Do NOT store near tomatoes or bananas (ethylene sensitivity causes rapid yellowing).",
+        "shelfLife": "7-10 days at 10-12C. Wrap in plastic to prevent dehydration.",
+        "tips": "Fast producer with high yield. Keep harvesting for maximum production. Over-mature cucumbers signal plant to stop producing."
+      },
+      "risks": [
+        {
+          "risk": "Powdery Mildew",
+          "severity": "high",
+          "symptoms": "White powdery coating on leaf surfaces. Starts as small spots, spreads rapidly. Leaves yellow and die.",
+          "treatment": "Remove affected leaves. Apply potassium bicarbonate spray (3g/L) or neem oil. Improve air circulation.",
+          "prevention": "Good air circulation. Avoid water on leaves. Space plants adequately. Choose resistant varieties.",
+          "adjustment": "Most common in humid conditions. Increase airflow with fans. Prune for open canopy."
+        },
+        {
+          "risk": "Dehydration / Water Stress",
+          "severity": "high",
+          "symptoms": "Wilting leaves despite wet media. Bitter-tasting fruit. Misshapen or curved cucumbers.",
+          "treatment": "Increase irrigation frequency immediately. Top up reservoir. Check drip emitters for clogs.",
+          "prevention": "Check reservoir twice daily in hot weather. Cucumbers consume 2-4L/plant/day in heat.",
+          "adjustment": "Increase reservoir size if running low frequently. Add second daily drip cycle in hot months."
+        },
+        {
+          "risk": "Fruit Bitterness",
+          "severity": "medium",
+          "symptoms": "Fruits taste bitter, especially near stem end. Caused by heat stress or inconsistent watering.",
+          "treatment": "Discard bitter fruits. Stabilize watering schedule. Reduce heat stress.",
+          "prevention": "Consistent irrigation. Shade cloth in extreme heat. Harvest promptly.",
+          "adjustment": "Use bitter-free/parthenocarpic varieties which are less prone to bitterness."
+        },
+        {
+          "risk": "Over-Mature Fruit",
+          "severity": "low",
+          "symptoms": "Fruits turn yellow, become puffy and seedy. Plant reduces new fruit production.",
+          "treatment": "Remove all over-mature fruits immediately. Resume frequent harvesting.",
+          "prevention": "Harvest every 1-2 days. Do not let fruits grow beyond target size.",
+          "adjustment": "Set daily harvest reminder. Even one missed over-ripe fruit slows production."
+        }
+      ]
+    },
+    {
+      "id": "ampalaya",
+      "name": "Ampalaya",
+      "altName": "Bitter Gourd",
+      "system": "Dutch Bucket",
+      "icon": "nutrition",
+      "image": "/assets/crops/ampalaya_crop.png",
+      "recommendedSystems": [
+        "Dutch Bucket",
+        "Ebb and Flow"
+      ],
+      "harvestCycle": "60-80 days to first fruit, then continuous",
+      "yieldPerPlant": "5-12 kg/year",
+      "localPrice": "100-150/kg",
+      "ph": {
+        "min": 5.5,
+        "max": 6.5
+      },
+      "ec": {
+        "min": 2,
+        "max": 3,
+        "unit": "mS/cm"
+      },
+      "ecSeedling": {
+        "min": 0.5,
+        "max": 1
+      },
+      "sunlight": "6-8 hours full sun",
+      "temperature": {
+        "min": 25,
+        "max": 35,
+        "unit": "C"
+      },
+      "humidity": "60-80%",
+      "germination": {
+        "method": "Soak 24hrs in warm water. Nick/scarify seed coat. Plant 1-2cm deep in rockwool.",
+        "needsLight": false,
+        "daysToSprout": "7-14 days",
+        "tempRange": "25-35C"
+      },
+      "growthNotes": "Balanced NPK with emphasis on potassium during fruiting. Heavy feeder - monitor and adjust daily. Needs strong trellis support.",
+      "pests": [
+        "Fruit fly"
+      ],
+      "suitability": "Native tropical vine. Extremely heat-tolerant. High local demand in San Luis and Batangas markets.",
+      "propagation": "seed",
+      "avoidNotes": null,
+      "lifecycle": [
+        {
+          "stage": "Seed Preparation",
+          "duration": "Day 0",
+          "steps": [
+            "Soak ampalaya seeds in warm water for 24 hours to soften hard seed coat.",
+            "Nick or scarify seed coat with nail clipper or sandpaper for faster germination.",
+            "Prepare rockwool cubes: soak in pH 5.5-6.0 water for 30 minutes.",
+            "Plant 1 seed per cube, 1-2cm deep."
+          ]
+        },
+        {
+          "stage": "Germination",
+          "duration": "Days 1-14",
+          "steps": [
+            "Keep at 25-35C. Ampalaya loves heat for germination.",
+            "Seeds sprout in 7-14 days. Scarified seeds germinate faster.",
+            "Cover with humidity dome. Mist daily.",
+            "Remove dome once sprouts appear. Thin to 1 per cube."
+          ]
+        },
+        {
+          "stage": "Seedling",
+          "duration": "Days 14-28",
+          "steps": [
+            "Provide 6-8 hours full sun. Ampalaya is a tropical vine that loves sun.",
+            "Feed dilute nutrients at EC 0.5-1.0 mS/cm.",
+            "Seedlings develop vine tendrils early. Provide small support stick.",
+            "Ready for transplant at 4-6 true leaves."
+          ]
+        },
+        {
+          "stage": "Vegetative Growth",
+          "duration": "Days 28-60",
+          "steps": [
+            "Transplant to Dutch Bucket (1 plant per bucket).",
+            "EC 2.0-3.0 mS/cm. Balanced NPK - heavy feeder.",
+            "Train vines onto trellis immediately. Ampalaya vines grow very fast.",
+            "Provide strong trellis support - loaded vines are heavy.",
+            "Monitor and adjust nutrients daily - ampalaya consumes heavily."
+          ]
+        },
+        {
+          "stage": "Flowering & Fruiting",
+          "duration": "Days 60-80+",
+          "steps": [
+            "Increase potassium during fruiting phase.",
+            "Ampalaya produces separate male and female flowers.",
+            "Hand pollination or fan-assisted pollination improves fruit set.",
+            "First fruits appear 60-80 days from seed."
+          ]
+        },
+        {
+          "stage": "Harvest",
+          "duration": "Day 70-80+ (continuous)",
+          "steps": [
+            "Harvest when fruits are green, firm, and bumpy (before turning yellow/orange).",
+            "Cut stem with pruning shears. Handle gently.",
+            "Harvest every 2-3 days. Over-mature fruits turn orange and split.",
+            "Plants produce for 3-6 months."
+          ]
+        }
+      ],
+      "harvestAndStorage": {
+        "harvestMethod": "Cut stem with pruning shears when fruit is green and firm. Harvest before yellow/orange color appears.",
+        "postHarvest": "Wipe clean. Sort by size. Handle gently to prevent bruising of bumpy skin.",
+        "storage": "Store at 10-12C. Shelf life 5-7 days. Do not stack - fragile skin surface.",
+        "shelfLife": "5-7 days at 10-12C. Harvest when still green and firm for maximum shelf life.",
+        "tips": "High local demand. Sells well in San Luis and Batangas markets. Over-ripe orange fruits are unsaleable fresh but seeds can be saved."
+      },
+      "risks": [
+        {
+          "risk": "Fruit Fly Damage",
+          "severity": "high",
+          "symptoms": "Small puncture marks on fruit surface. Larvae inside fruit. Premature fruit rot and drop.",
+          "treatment": "Remove and destroy all infested fruits. Use fruit fly traps (methyl eugenol lures). Cover individual fruits with mesh bags.",
+          "prevention": "Install fruit fly traps preventively. Harvest promptly when ripe. Remove fallen fruits immediately.",
+          "adjustment": "Bag individual fruits with mesh/paper bags when small for physical exclusion of fruit flies."
+        },
+        {
+          "risk": "Poor Pollination",
+          "severity": "medium",
+          "symptoms": "Flowers drop without setting fruit. Small, deformed fruits that don't develop fully.",
+          "treatment": "Hand pollinate: transfer pollen from male flower to female flower using small brush, early morning.",
+          "prevention": "Use fan for air movement. Attract pollinators if outdoor system. Hand pollinate regularly.",
+          "adjustment": "Hand pollinate every morning during flowering for best fruit set. Male flowers have thin stems, females have small fruit behind flower."
+        },
+        {
+          "risk": "Nutrient Depletion",
+          "severity": "medium",
+          "symptoms": "Yellowing leaves. Slowed growth. Reduced fruit production. EC drops rapidly.",
+          "treatment": "Top up nutrients immediately. Ampalaya is a very heavy feeder.",
+          "prevention": "Monitor EC daily. Ampalaya can deplete nutrients faster than other crops.",
+          "adjustment": "Check and adjust EC more frequently than other crops. May need daily nutrient additions during peak production."
+        }
+      ]
+    },
+    {
+      "id": "sitaw",
+      "name": "Sitaw",
+      "altName": "String Beans / Yard-Long Beans",
+      "system": "Dutch Bucket",
+      "icon": "nutrition",
+      "image": "/assets/crops/sitaw_crop.png",
+      "recommendedSystems": [
+        "Dutch Bucket",
+        "Ebb and Flow",
+        "DWC"
+      ],
+      "harvestCycle": "50-70 days to first fruit, then continuous",
+      "yieldPerPlant": "5-10 kg/year",
+      "localPrice": "60-100/kg",
+      "ph": {
+        "min": 6,
+        "max": 6.5
+      },
+      "ec": {
+        "min": 1.8,
+        "max": 2.4,
+        "unit": "mS/cm"
+      },
+      "ecSeedling": {
+        "min": 0.5,
+        "max": 1
+      },
+      "sunlight": "6-8 hours full sun",
+      "temperature": {
+        "min": 25,
+        "max": 35,
+        "unit": "C"
+      },
+      "humidity": "60-80%",
+      "germination": {
+        "method": "Plant 2-3cm deep in rockwool or directly in media. Do NOT pre-soak - seeds can crack.",
+        "needsLight": false,
+        "daysToSprout": "5-10 days",
+        "tempRange": "25-30C"
+      },
+      "growthNotes": "Needs nitrogen for foliage, increase phosphorus when fruiting. As a legume, can fix some nitrogen. Needs potassium, calcium, and trace elements.",
+      "pests": [
+        "Bean fly",
+        "Pod borers"
+      ],
+      "suitability": "Tropical legume, thrives in heat. Very fast producer. Popular in San Luis wet market.",
+      "propagation": "seed",
+      "avoidNotes": null,
+      "lifecycle": [
+        {
+          "stage": "Seed Preparation",
+          "duration": "Day 0",
+          "steps": [
+            "Prepare rockwool cubes: soak in pH 5.5-6.0 water for 30 minutes.",
+            "Plant 1 seed per cube, 2-3cm deep. Sitaw seeds are large.",
+            "CRITICAL: Do NOT pre-soak sitaw seeds - they can crack and fail.",
+            "Can also plant directly into Dutch Bucket growing media."
+          ]
+        },
+        {
+          "stage": "Germination",
+          "duration": "Days 1-10",
+          "steps": [
+            "Keep at 25-30C. Sitaw germinates well in tropical conditions.",
+            "Seeds sprout in 5-10 days.",
+            "Mist daily but avoid waterlogging - beans are sensitive to overwatering.",
+            "Remove dome once sprouts appear."
+          ]
+        },
+        {
+          "stage": "Seedling",
+          "duration": "Days 10-21",
+          "steps": [
+            "Provide 6-8 hours full sun immediately. Beans love light.",
+            "Feed dilute nutrients at EC 0.5-1.0 mS/cm.",
+            "Vine tendrils appear early. Provide support or plant near trellis.",
+            "Ready for transplant at 3-4 true leaves (14-21 days)."
+          ]
+        },
+        {
+          "stage": "Vegetative Growth",
+          "duration": "Days 21-50",
+          "steps": [
+            "Transplant to Dutch Bucket (1 plant per bucket).",
+            "EC 1.8-2.4 mS/cm. High nitrogen for foliage growth.",
+            "Train vines onto trellis. Sitaw grows very vigorously.",
+            "As a legume, sitaw can fix some nitrogen - may need slightly less nitrogen than other fruiting crops."
+          ]
+        },
+        {
+          "stage": "Flowering & Fruiting",
+          "duration": "Days 50-70+",
+          "steps": [
+            "Increase phosphorus when flowering begins. Add potassium for fruiting.",
+            "Flowers are self-pollinating but fan helps improve fruit set.",
+            "First pods appear 50-70 days from seed.",
+            "Pods grow rapidly - can reach 30-60cm in length."
+          ]
+        },
+        {
+          "stage": "Harvest",
+          "duration": "Day 55-70+ (continuous)",
+          "steps": [
+            "Harvest when pods are tender and snap cleanly. Before seeds bulge visibly.",
+            "Cut or snap pods from vine. Harvest every 2-3 days.",
+            "Regular harvesting is critical - over-mature pods signal plant to stop producing.",
+            "Continuous production for 3-6 months."
+          ]
+        }
+      ],
+      "harvestAndStorage": {
+        "harvestMethod": "Snap or cut pods when tender (before seeds bulge). Harvest every 2-3 days. Handle gently.",
+        "postHarvest": "Bundle in 250g portions. Tie with rubber band or string. Remove damaged or over-mature pods.",
+        "storage": "Store at 7-10C in perforated bag. Do not seal airtight.",
+        "shelfLife": "5-7 days refrigerated. Best sold within 3 days for optimal snap and texture.",
+        "tips": "Very popular in San Luis wet market. Bundle in standard 250g portions for easy selling. Over-mature pods are stringy and less valuable."
+      },
+      "risks": [
+        {
+          "risk": "Bean Fly",
+          "severity": "high",
+          "symptoms": "Yellowing and wilting of seedlings. Larvae bore into stems near soil line. Plant may collapse.",
+          "treatment": "Remove and destroy heavily infested plants. Apply neem oil. Treat growing media surface with diatomaceous earth.",
+          "prevention": "Inspect seedlings daily during first 3 weeks. Neem oil preventive spray. Keep grow area clean.",
+          "adjustment": "Most vulnerable as seedlings. Extra monitoring during first 21 days after transplant."
+        },
+        {
+          "risk": "Pod Borers",
+          "severity": "medium",
+          "symptoms": "Small holes in pods. Larvae inside pods eating seeds. Frass visible at entry holes.",
+          "treatment": "Remove and destroy affected pods. Apply BT (Bacillus thuringiensis) spray targeting larvae.",
+          "prevention": "Regular BT spray during fruiting. Harvest frequently - don't leave mature pods on vine.",
+          "adjustment": "Harvest promptly and frequently. Over-mature pods are more attractive to borers."
+        },
+        {
+          "risk": "Overwatering / Root Rot",
+          "severity": "medium",
+          "symptoms": "Yellowing leaves from bottom up. Wilting despite wet media. Brown, mushy roots.",
+          "treatment": "Reduce irrigation frequency. Improve drainage. Treat with hydrogen peroxide (3mL/L).",
+          "prevention": "Beans prefer slightly drier conditions than other fruiting crops. Do not overwater.",
+          "adjustment": "Reduce drip irrigation duration by 25% compared to tomatoes/peppers. Ensure excellent drainage."
+        },
+        {
+          "risk": "Nitrogen Fixation Imbalance",
+          "severity": "low",
+          "symptoms": "Excessive vegetative growth with few flowers/pods. Dark green, lush foliage but no fruiting.",
+          "treatment": "Reduce nitrogen in nutrient solution. Increase phosphorus and potassium.",
+          "prevention": "Monitor growth balance. Switch to low-nitrogen, high-P-K formula when flowering begins.",
+          "adjustment": "As a legume, sitaw fixes some nitrogen naturally. Reduce nitrogen input earlier than other crops."
+        }
+      ]
+    },
+    {
+      "id": "zucchini",
+      "name": "Zucchini",
+      "altName": "Courgette",
+      "system": "Dutch Bucket",
+      "icon": "nutrition",
+      "image": "/assets/crops/zucchini_crop.png",
+      "recommendedSystems": [
+        "Dutch Bucket",
+        "Ebb and Flow"
+      ],
+      "harvestCycle": "45-60 days",
+      "yieldPerPlant": "3-5 kg",
+      "localPrice": "80-120/kg",
+      "ph": {
+        "min": 6.0,
+        "max": 6.5
+      },
+      "ec": {
+        "min": 1.8,
+        "max": 2.4,
+        "unit": "mS/cm"
+      },
+      "ecSeedling": {
+        "min": 0.9,
+        "max": 1.1
+      },
+      "sunlight": "6-8 hours full sun",
+      "temperature": {
+        "min": 20,
+        "max": 28,
+        "unit": "C"
+      },
+      "humidity": "60-80%",
+      "germination": {
+        "method": "Plant in rockwool or starter plug.",
+        "needsLight": false,
+        "daysToSprout": "5-10 days",
+        "tempRange": "20-28C"
+      },
+      "growthNotes": "Needs significant space. Hand pollination may be required.",
+      "pests": [
+        "Aphids",
+        "Spider Mites"
+      ],
+      "suitability": "Well-suited for Dutch Bucket setups.",
+      "propagation": "seed",
+      "avoidNotes": null,
+      "lifecycle": [
+        {
+          "stage": "Seed Preparation",
+          "duration": "Day 0",
+          "steps": [
+            "Soak seeds if necessary.",
+            "Place in rockwool cubes.",
+            "Maintain moisture and appropriate temperature."
+          ]
+        },
+        {
+          "stage": "Germination",
+          "duration": "Days 1-10",
+          "steps": [
+            "Keep warm.",
+            "Maintain high humidity.",
+            "Provide light once sprouted."
+          ]
+        },
+        {
+          "stage": "Seedling",
+          "duration": "Days 10-21",
+          "steps": [
+            "Introduce dilute nutrients.",
+            "Provide adequate lighting.",
+            "Prepare for transplant."
+          ]
+        },
+        {
+          "stage": "Vegetative Growth",
+          "duration": "Days 21-40",
+          "steps": [
+            "Transplant to main system.",
+            "Increase nutrient strength to target EC.",
+            "Monitor pH and EC daily."
+          ]
+        },
+        {
+          "stage": "Harvest",
+          "duration": "Variable",
+          "steps": [
+            "Harvest when mature.",
+            "Handle gently to avoid bruising.",
+            "Store properly."
+          ]
+        }
+      ],
+      "harvestAndStorage": {
+        "harvestMethod": "Cut with clean shears or harvest whole plant.",
+        "postHarvest": "Wash gently and cool.",
+        "storage": "Store in cool, humid environment.",
+        "shelfLife": "5-14 days depending on crop.",
+        "tips": "Harvest early morning for best crispness."
+      },
+      "risks": [
+        {
+          "risk": "Root Rot",
+          "severity": "high",
+          "symptoms": "Wilting, brown slimy roots.",
+          "treatment": "Add hydrogen peroxide, improve aeration.",
+          "prevention": "Maintain nutrient temps below 24C, ensure oxygenation.",
+          "adjustment": "Increase air stone capacity."
+        }
+      ]
+    },
+    {
+      "id": "melon",
+      "name": "Melon",
+      "altName": "Cantaloupe / Honeydew",
+      "system": "Dutch Bucket",
+      "icon": "nutrition",
+      "image": "/assets/crops/melon_crop.png",
+      "recommendedSystems": [
+        "Dutch Bucket",
+        "Ebb and Flow"
+      ],
+      "harvestCycle": "70-90 days",
+      "yieldPerPlant": "2-4 fruits",
+      "localPrice": "100-150/kg",
+      "ph": {
+        "min": 6.0,
+        "max": 6.5
+      },
+      "ec": {
+        "min": 2.0,
+        "max": 2.5,
+        "unit": "mS/cm"
+      },
+      "ecSeedling": {
+        "min": 1.0,
+        "max": 1.2
+      },
+      "sunlight": "8 hours full sun",
+      "temperature": {
+        "min": 22,
+        "max": 30,
+        "unit": "C"
+      },
+      "humidity": "50-70%",
+      "germination": {
+        "method": "Plant in rockwool or starter plug.",
+        "needsLight": false,
+        "daysToSprout": "5-10 days",
+        "tempRange": "22-30C"
+      },
+      "growthNotes": "Requires sturdy trellis to support heavy fruits. Reduce watering before harvest to increase sweetness.",
+      "pests": [
+        "Aphids",
+        "Spider Mites"
+      ],
+      "suitability": "Well-suited for Dutch Bucket setups.",
+      "propagation": "seed",
+      "avoidNotes": null,
+      "lifecycle": [
+        {
+          "stage": "Seed Preparation",
+          "duration": "Day 0",
+          "steps": [
+            "Soak seeds if necessary.",
+            "Place in rockwool cubes.",
+            "Maintain moisture and appropriate temperature."
+          ]
+        },
+        {
+          "stage": "Germination",
+          "duration": "Days 1-10",
+          "steps": [
+            "Keep warm.",
+            "Maintain high humidity.",
+            "Provide light once sprouted."
+          ]
+        },
+        {
+          "stage": "Seedling",
+          "duration": "Days 10-21",
+          "steps": [
+            "Introduce dilute nutrients.",
+            "Provide adequate lighting.",
+            "Prepare for transplant."
+          ]
+        },
+        {
+          "stage": "Vegetative Growth",
+          "duration": "Days 21-40",
+          "steps": [
+            "Transplant to main system.",
+            "Increase nutrient strength to target EC.",
+            "Monitor pH and EC daily."
+          ]
+        },
+        {
+          "stage": "Harvest",
+          "duration": "Variable",
+          "steps": [
+            "Harvest when mature.",
+            "Handle gently to avoid bruising.",
+            "Store properly."
+          ]
+        }
+      ],
+      "harvestAndStorage": {
+        "harvestMethod": "Cut with clean shears or harvest whole plant.",
+        "postHarvest": "Wash gently and cool.",
+        "storage": "Store in cool, humid environment.",
+        "shelfLife": "5-14 days depending on crop.",
+        "tips": "Harvest early morning for best crispness."
+      },
+      "risks": [
+        {
+          "risk": "Root Rot",
+          "severity": "high",
+          "symptoms": "Wilting, brown slimy roots.",
+          "treatment": "Add hydrogen peroxide, improve aeration.",
+          "prevention": "Maintain nutrient temps below 24C, ensure oxygenation.",
+          "adjustment": "Increase air stone capacity."
+        }
+      ]
+    },
+    {
+      "id": "watermelon",
+      "name": "Watermelon",
+      "altName": "Pakwan",
+      "system": "Dutch Bucket",
+      "icon": "nutrition",
+      "image": "/assets/crops/watermelon_crop.png",
+      "recommendedSystems": [
+        "Dutch Bucket",
+        "Ebb and Flow"
+      ],
+      "harvestCycle": "80-100 days",
+      "yieldPerPlant": "1-3 fruits",
+      "localPrice": "40-80/kg",
+      "ph": {
+        "min": 5.8,
+        "max": 6.2
+      },
+      "ec": {
+        "min": 1.8,
+        "max": 2.4,
+        "unit": "mS/cm"
+      },
+      "ecSeedling": {
+        "min": 0.9,
+        "max": 1.1
+      },
+      "sunlight": "8 hours full sun",
+      "temperature": {
+        "min": 25,
+        "max": 32,
+        "unit": "C"
+      },
+      "humidity": "50-70%",
+      "germination": {
+        "method": "Plant in rockwool or starter plug.",
+        "needsLight": false,
+        "daysToSprout": "5-10 days",
+        "tempRange": "25-32C"
+      },
+      "growthNotes": "Needs very strong trellis. Fruit slings required to support weight.",
+      "pests": [
+        "Aphids",
+        "Spider Mites"
+      ],
+      "suitability": "Well-suited for Dutch Bucket setups.",
+      "propagation": "seed",
+      "avoidNotes": null,
+      "lifecycle": [
+        {
+          "stage": "Seed Preparation",
+          "duration": "Day 0",
+          "steps": [
+            "Soak seeds if necessary.",
+            "Place in rockwool cubes.",
+            "Maintain moisture and appropriate temperature."
+          ]
+        },
+        {
+          "stage": "Germination",
+          "duration": "Days 1-10",
+          "steps": [
+            "Keep warm.",
+            "Maintain high humidity.",
+            "Provide light once sprouted."
+          ]
+        },
+        {
+          "stage": "Seedling",
+          "duration": "Days 10-21",
+          "steps": [
+            "Introduce dilute nutrients.",
+            "Provide adequate lighting.",
+            "Prepare for transplant."
+          ]
+        },
+        {
+          "stage": "Vegetative Growth",
+          "duration": "Days 21-40",
+          "steps": [
+            "Transplant to main system.",
+            "Increase nutrient strength to target EC.",
+            "Monitor pH and EC daily."
+          ]
+        },
+        {
+          "stage": "Harvest",
+          "duration": "Variable",
+          "steps": [
+            "Harvest when mature.",
+            "Handle gently to avoid bruising.",
+            "Store properly."
+          ]
+        }
+      ],
+      "harvestAndStorage": {
+        "harvestMethod": "Cut with clean shears or harvest whole plant.",
+        "postHarvest": "Wash gently and cool.",
+        "storage": "Store in cool, humid environment.",
+        "shelfLife": "5-14 days depending on crop.",
+        "tips": "Harvest early morning for best crispness."
+      },
+      "risks": [
+        {
+          "risk": "Root Rot",
+          "severity": "high",
+          "symptoms": "Wilting, brown slimy roots.",
+          "treatment": "Add hydrogen peroxide, improve aeration.",
+          "prevention": "Maintain nutrient temps below 24C, ensure oxygenation.",
+          "adjustment": "Increase air stone capacity."
+        }
+      ]
+    },
+    {
+      "id": "okra",
+      "name": "Okra",
+      "altName": "Lady's Finger",
+      "system": "Dutch Bucket",
+      "icon": "nutrition",
+      "image": "/assets/crops/okra_crop.png",
+      "recommendedSystems": [
+        "Dutch Bucket",
+        "DWC"
+      ],
+      "harvestCycle": "50-65 days",
+      "yieldPerPlant": "1-2 kg",
+      "localPrice": "60-100/kg",
+      "ph": {
+        "min": 6.0,
+        "max": 6.5
+      },
+      "ec": {
+        "min": 2.0,
+        "max": 2.4,
+        "unit": "mS/cm"
+      },
+      "ecSeedling": {
+        "min": 1.0,
+        "max": 1.2
+      },
+      "sunlight": "8 hours full sun",
+      "temperature": {
+        "min": 25,
+        "max": 35,
+        "unit": "C"
+      },
+      "humidity": "60-80%",
+      "germination": {
+        "method": "Plant in rockwool or starter plug.",
+        "needsLight": false,
+        "daysToSprout": "5-10 days",
+        "tempRange": "25-35C"
+      },
+      "growthNotes": "Thrives in heat. Harvest pods when 3-4 inches long for best tenderness.",
+      "pests": [
+        "Aphids",
+        "Spider Mites"
+      ],
+      "suitability": "Well-suited for Dutch Bucket setups.",
+      "propagation": "seed",
+      "avoidNotes": null,
+      "lifecycle": [
+        {
+          "stage": "Seed Preparation",
+          "duration": "Day 0",
+          "steps": [
+            "Soak seeds if necessary.",
+            "Place in rockwool cubes.",
+            "Maintain moisture and appropriate temperature."
+          ]
+        },
+        {
+          "stage": "Germination",
+          "duration": "Days 1-10",
+          "steps": [
+            "Keep warm.",
+            "Maintain high humidity.",
+            "Provide light once sprouted."
+          ]
+        },
+        {
+          "stage": "Seedling",
+          "duration": "Days 10-21",
+          "steps": [
+            "Introduce dilute nutrients.",
+            "Provide adequate lighting.",
+            "Prepare for transplant."
+          ]
+        },
+        {
+          "stage": "Vegetative Growth",
+          "duration": "Days 21-40",
+          "steps": [
+            "Transplant to main system.",
+            "Increase nutrient strength to target EC.",
+            "Monitor pH and EC daily."
+          ]
+        },
+        {
+          "stage": "Harvest",
+          "duration": "Variable",
+          "steps": [
+            "Harvest when mature.",
+            "Handle gently to avoid bruising.",
+            "Store properly."
+          ]
+        }
+      ],
+      "harvestAndStorage": {
+        "harvestMethod": "Cut with clean shears or harvest whole plant.",
+        "postHarvest": "Wash gently and cool.",
+        "storage": "Store in cool, humid environment.",
+        "shelfLife": "5-14 days depending on crop.",
+        "tips": "Harvest early morning for best crispness."
+      },
+      "risks": [
+        {
+          "risk": "Root Rot",
+          "severity": "high",
+          "symptoms": "Wilting, brown slimy roots.",
+          "treatment": "Add hydrogen peroxide, improve aeration.",
+          "prevention": "Maintain nutrient temps below 24C, ensure oxygenation.",
+          "adjustment": "Increase air stone capacity."
+        }
+      ]
+    },
+    {
+      "id": "squash",
+      "name": "Squash",
+      "altName": "Kalabasa",
+      "system": "Dutch Bucket",
+      "icon": "nutrition",
+      "image": "/assets/crops/squash_crop.png",
+      "recommendedSystems": [
+        "Dutch Bucket"
+      ],
+      "harvestCycle": "70-100 days",
+      "yieldPerPlant": "3-6 kg",
+      "localPrice": "40-80/kg",
+      "ph": {
+        "min": 5.5,
+        "max": 6.5
+      },
+      "ec": {
+        "min": 1.8,
+        "max": 2.4,
+        "unit": "mS/cm"
+      },
+      "ecSeedling": {
+        "min": 0.9,
+        "max": 1.1
+      },
+      "sunlight": "8 hours full sun",
+      "temperature": {
+        "min": 22,
+        "max": 30,
+        "unit": "C"
+      },
+      "humidity": "60-80%",
+      "germination": {
+        "method": "Plant in rockwool or starter plug.",
+        "needsLight": false,
+        "daysToSprout": "5-10 days",
+        "tempRange": "22-30C"
+      },
+      "growthNotes": "Large plant requiring extensive trellis. Hand pollination often needed.",
+      "pests": [
+        "Aphids",
+        "Spider Mites"
+      ],
+      "suitability": "Well-suited for Dutch Bucket setups.",
+      "propagation": "seed",
+      "avoidNotes": null,
+      "lifecycle": [
+        {
+          "stage": "Seed Preparation",
+          "duration": "Day 0",
+          "steps": [
+            "Soak seeds if necessary.",
+            "Place in rockwool cubes.",
+            "Maintain moisture and appropriate temperature."
+          ]
+        },
+        {
+          "stage": "Germination",
+          "duration": "Days 1-10",
+          "steps": [
+            "Keep warm.",
+            "Maintain high humidity.",
+            "Provide light once sprouted."
+          ]
+        },
+        {
+          "stage": "Seedling",
+          "duration": "Days 10-21",
+          "steps": [
+            "Introduce dilute nutrients.",
+            "Provide adequate lighting.",
+            "Prepare for transplant."
+          ]
+        },
+        {
+          "stage": "Vegetative Growth",
+          "duration": "Days 21-40",
+          "steps": [
+            "Transplant to main system.",
+            "Increase nutrient strength to target EC.",
+            "Monitor pH and EC daily."
+          ]
+        },
+        {
+          "stage": "Harvest",
+          "duration": "Variable",
+          "steps": [
+            "Harvest when mature.",
+            "Handle gently to avoid bruising.",
+            "Store properly."
+          ]
+        }
+      ],
+      "harvestAndStorage": {
+        "harvestMethod": "Cut with clean shears or harvest whole plant.",
+        "postHarvest": "Wash gently and cool.",
+        "storage": "Store in cool, humid environment.",
+        "shelfLife": "5-14 days depending on crop.",
+        "tips": "Harvest early morning for best crispness."
+      },
+      "risks": [
+        {
+          "risk": "Root Rot",
+          "severity": "high",
+          "symptoms": "Wilting, brown slimy roots.",
+          "treatment": "Add hydrogen peroxide, improve aeration.",
+          "prevention": "Maintain nutrient temps below 24C, ensure oxygenation.",
+          "adjustment": "Increase air stone capacity."
+        }
+      ]
+    }
+  ],
+  "ebbAndFlow": [
+    {
+      "id": "carrots",
+      "name": "Carrots",
+      "altName": "Karot",
+      "system": "Ebb and Flow",
+      "icon": "nutrition",
+      "image": "/assets/crops/carrots_crop.png",
+      "recommendedSystems": [
+        "Ebb and Flow",
+        "Drip",
+        "Aeroponic"
+      ],
+      "harvestCycle": "60-80 days",
+      "yieldPerPlant": "1 root",
+      "localPrice": "80-120/kg",
+      "ph": {
+        "min": 6.0,
+        "max": 6.5
+      },
+      "ec": {
+        "min": 1.5,
+        "max": 2.0,
+        "unit": "mS/cm"
+      },
+      "ecSeedling": {
+        "min": 0.75,
+        "max": 0.95
+      },
+      "sunlight": "6 hours full sun",
+      "temperature": {
+        "min": 15,
+        "max": 22,
+        "unit": "C"
+      },
+      "humidity": "50-70%",
+      "germination": {
+        "method": "Plant in rockwool or starter plug.",
+        "needsLight": false,
+        "daysToSprout": "5-10 days",
+        "tempRange": "15-22C"
+      },
+      "growthNotes": "Requires deep media (perlite/sand mix) or aeroponics to form straight roots.",
+      "pests": [
+        "Aphids",
+        "Spider Mites"
+      ],
+      "suitability": "Well-suited for Ebb and Flow setups.",
+      "propagation": "seed",
+      "avoidNotes": null,
+      "lifecycle": [
+        {
+          "stage": "Seed Preparation",
+          "duration": "Day 0",
+          "steps": [
+            "Soak seeds if necessary.",
+            "Place in rockwool cubes.",
+            "Maintain moisture and appropriate temperature."
+          ]
+        },
+        {
+          "stage": "Germination",
+          "duration": "Days 1-10",
+          "steps": [
+            "Keep warm.",
+            "Maintain high humidity.",
+            "Provide light once sprouted."
+          ]
+        },
+        {
+          "stage": "Seedling",
+          "duration": "Days 10-21",
+          "steps": [
+            "Introduce dilute nutrients.",
+            "Provide adequate lighting.",
+            "Prepare for transplant."
+          ]
+        },
+        {
+          "stage": "Vegetative Growth",
+          "duration": "Days 21-40",
+          "steps": [
+            "Transplant to main system.",
+            "Increase nutrient strength to target EC.",
+            "Monitor pH and EC daily."
+          ]
+        },
+        {
+          "stage": "Harvest",
+          "duration": "Variable",
+          "steps": [
+            "Harvest when mature.",
+            "Handle gently to avoid bruising.",
+            "Store properly."
+          ]
+        }
+      ],
+      "harvestAndStorage": {
+        "harvestMethod": "Cut with clean shears or harvest whole plant.",
+        "postHarvest": "Wash gently and cool.",
+        "storage": "Store in cool, humid environment.",
+        "shelfLife": "5-14 days depending on crop.",
+        "tips": "Harvest early morning for best crispness."
+      },
+      "risks": [
+        {
+          "risk": "Root Rot",
+          "severity": "high",
+          "symptoms": "Wilting, brown slimy roots.",
+          "treatment": "Add hydrogen peroxide, improve aeration.",
+          "prevention": "Maintain nutrient temps below 24C, ensure oxygenation.",
+          "adjustment": "Increase air stone capacity."
+        }
+      ]
+    },
+    {
+      "id": "radish",
+      "name": "Radish",
+      "altName": "Labanos",
+      "system": "Ebb and Flow",
+      "icon": "nutrition",
+      "image": "/assets/crops/radish_crop.png",
+      "recommendedSystems": [
+        "Ebb and Flow",
+        "Drip",
+        "Aeroponic"
+      ],
+      "harvestCycle": "25-35 days",
+      "yieldPerPlant": "1 root",
+      "localPrice": "60-100/kg",
+      "ph": {
+        "min": 6.0,
+        "max": 7.0
+      },
+      "ec": {
+        "min": 1.6,
+        "max": 2.2,
+        "unit": "mS/cm"
+      },
+      "ecSeedling": {
+        "min": 0.8,
+        "max": 1.0
+      },
+      "sunlight": "6 hours full sun",
+      "temperature": {
+        "min": 15,
+        "max": 25,
+        "unit": "C"
+      },
+      "humidity": "50-70%",
+      "germination": {
+        "method": "Plant in rockwool or starter plug.",
+        "needsLight": false,
+        "daysToSprout": "5-10 days",
+        "tempRange": "15-25C"
+      },
+      "growthNotes": "Very fast growing. Harvest promptly to avoid pithiness.",
+      "pests": [
+        "Aphids",
+        "Spider Mites"
+      ],
+      "suitability": "Well-suited for Ebb and Flow setups.",
+      "propagation": "seed",
+      "avoidNotes": null,
+      "lifecycle": [
+        {
+          "stage": "Seed Preparation",
+          "duration": "Day 0",
+          "steps": [
+            "Soak seeds if necessary.",
+            "Place in rockwool cubes.",
+            "Maintain moisture and appropriate temperature."
+          ]
+        },
+        {
+          "stage": "Germination",
+          "duration": "Days 1-10",
+          "steps": [
+            "Keep warm.",
+            "Maintain high humidity.",
+            "Provide light once sprouted."
+          ]
+        },
+        {
+          "stage": "Seedling",
+          "duration": "Days 10-21",
+          "steps": [
+            "Introduce dilute nutrients.",
+            "Provide adequate lighting.",
+            "Prepare for transplant."
+          ]
+        },
+        {
+          "stage": "Vegetative Growth",
+          "duration": "Days 21-40",
+          "steps": [
+            "Transplant to main system.",
+            "Increase nutrient strength to target EC.",
+            "Monitor pH and EC daily."
+          ]
+        },
+        {
+          "stage": "Harvest",
+          "duration": "Variable",
+          "steps": [
+            "Harvest when mature.",
+            "Handle gently to avoid bruising.",
+            "Store properly."
+          ]
+        }
+      ],
+      "harvestAndStorage": {
+        "harvestMethod": "Cut with clean shears or harvest whole plant.",
+        "postHarvest": "Wash gently and cool.",
+        "storage": "Store in cool, humid environment.",
+        "shelfLife": "5-14 days depending on crop.",
+        "tips": "Harvest early morning for best crispness."
+      },
+      "risks": [
+        {
+          "risk": "Root Rot",
+          "severity": "high",
+          "symptoms": "Wilting, brown slimy roots.",
+          "treatment": "Add hydrogen peroxide, improve aeration.",
+          "prevention": "Maintain nutrient temps below 24C, ensure oxygenation.",
+          "adjustment": "Increase air stone capacity."
+        }
+      ]
+    },
+    {
+      "id": "onions",
+      "name": "Onions",
+      "altName": "Sibuyas",
+      "system": "Ebb and Flow",
+      "icon": "nutrition",
+      "image": "/assets/crops/onions_crop.png",
+      "recommendedSystems": [
+        "Ebb and Flow",
+        "Drip"
+      ],
+      "harvestCycle": "90-120 days",
+      "yieldPerPlant": "1 bulb",
+      "localPrice": "100-200/kg",
+      "ph": {
+        "min": 6.0,
+        "max": 6.7
+      },
+      "ec": {
+        "min": 1.4,
+        "max": 1.8,
+        "unit": "mS/cm"
+      },
+      "ecSeedling": {
+        "min": 0.7,
+        "max": 0.8999999999999999
+      },
+      "sunlight": "6-8 hours full sun",
+      "temperature": {
+        "min": 15,
+        "max": 28,
+        "unit": "C"
+      },
+      "humidity": "50-70%",
+      "germination": {
+        "method": "Plant in rockwool or starter plug.",
+        "needsLight": false,
+        "daysToSprout": "5-10 days",
+        "tempRange": "15-28C"
+      },
+      "growthNotes": "Requires loose media. Day-length sensitive, choose correct variety for latitude.",
+      "pests": [
+        "Aphids",
+        "Spider Mites"
+      ],
+      "suitability": "Well-suited for Ebb and Flow setups.",
+      "propagation": "seed",
+      "avoidNotes": null,
+      "lifecycle": [
+        {
+          "stage": "Seed Preparation",
+          "duration": "Day 0",
+          "steps": [
+            "Soak seeds if necessary.",
+            "Place in rockwool cubes.",
+            "Maintain moisture and appropriate temperature."
+          ]
+        },
+        {
+          "stage": "Germination",
+          "duration": "Days 1-10",
+          "steps": [
+            "Keep warm.",
+            "Maintain high humidity.",
+            "Provide light once sprouted."
+          ]
+        },
+        {
+          "stage": "Seedling",
+          "duration": "Days 10-21",
+          "steps": [
+            "Introduce dilute nutrients.",
+            "Provide adequate lighting.",
+            "Prepare for transplant."
+          ]
+        },
+        {
+          "stage": "Vegetative Growth",
+          "duration": "Days 21-40",
+          "steps": [
+            "Transplant to main system.",
+            "Increase nutrient strength to target EC.",
+            "Monitor pH and EC daily."
+          ]
+        },
+        {
+          "stage": "Harvest",
+          "duration": "Variable",
+          "steps": [
+            "Harvest when mature.",
+            "Handle gently to avoid bruising.",
+            "Store properly."
+          ]
+        }
+      ],
+      "harvestAndStorage": {
+        "harvestMethod": "Cut with clean shears or harvest whole plant.",
+        "postHarvest": "Wash gently and cool.",
+        "storage": "Store in cool, humid environment.",
+        "shelfLife": "5-14 days depending on crop.",
+        "tips": "Harvest early morning for best crispness."
+      },
+      "risks": [
+        {
+          "risk": "Root Rot",
+          "severity": "high",
+          "symptoms": "Wilting, brown slimy roots.",
+          "treatment": "Add hydrogen peroxide, improve aeration.",
+          "prevention": "Maintain nutrient temps below 24C, ensure oxygenation.",
+          "adjustment": "Increase air stone capacity."
+        }
+      ]
+    },
+    {
+      "id": "garlic",
+      "name": "Garlic",
+      "altName": "Bawang",
+      "system": "Ebb and Flow",
+      "icon": "nutrition",
+      "image": "/assets/crops/garlic_crop.png",
+      "recommendedSystems": [
+        "Ebb and Flow",
+        "Drip"
+      ],
+      "harvestCycle": "150-210 days",
+      "yieldPerPlant": "1 bulb",
+      "localPrice": "150-300/kg",
+      "ph": {
+        "min": 6.0,
+        "max": 6.5
+      },
+      "ec": {
+        "min": 1.4,
+        "max": 1.8,
+        "unit": "mS/cm"
+      },
+      "ecSeedling": {
+        "min": 0.7,
+        "max": 0.8999999999999999
+      },
+      "sunlight": "6-8 hours full sun",
+      "temperature": {
+        "min": 12,
+        "max": 25,
+        "unit": "C"
+      },
+      "humidity": "50-60%",
+      "germination": {
+        "method": "Plant in rockwool or starter plug.",
+        "needsLight": false,
+        "daysToSprout": "5-10 days",
+        "tempRange": "12-25C"
+      },
+      "growthNotes": "Long growing cycle. Requires vernalization (cold treatment) for proper bulb formation.",
+      "pests": [
+        "Aphids",
+        "Spider Mites"
+      ],
+      "suitability": "Well-suited for Ebb and Flow setups.",
+      "propagation": "seed",
+      "avoidNotes": null,
+      "lifecycle": [
+        {
+          "stage": "Seed Preparation",
+          "duration": "Day 0",
+          "steps": [
+            "Soak seeds if necessary.",
+            "Place in rockwool cubes.",
+            "Maintain moisture and appropriate temperature."
+          ]
+        },
+        {
+          "stage": "Germination",
+          "duration": "Days 1-10",
+          "steps": [
+            "Keep warm.",
+            "Maintain high humidity.",
+            "Provide light once sprouted."
+          ]
+        },
+        {
+          "stage": "Seedling",
+          "duration": "Days 10-21",
+          "steps": [
+            "Introduce dilute nutrients.",
+            "Provide adequate lighting.",
+            "Prepare for transplant."
+          ]
+        },
+        {
+          "stage": "Vegetative Growth",
+          "duration": "Days 21-40",
+          "steps": [
+            "Transplant to main system.",
+            "Increase nutrient strength to target EC.",
+            "Monitor pH and EC daily."
+          ]
+        },
+        {
+          "stage": "Harvest",
+          "duration": "Variable",
+          "steps": [
+            "Harvest when mature.",
+            "Handle gently to avoid bruising.",
+            "Store properly."
+          ]
+        }
+      ],
+      "harvestAndStorage": {
+        "harvestMethod": "Cut with clean shears or harvest whole plant.",
+        "postHarvest": "Wash gently and cool.",
+        "storage": "Store in cool, humid environment.",
+        "shelfLife": "5-14 days depending on crop.",
+        "tips": "Harvest early morning for best crispness."
+      },
+      "risks": [
+        {
+          "risk": "Root Rot",
+          "severity": "high",
+          "symptoms": "Wilting, brown slimy roots.",
+          "treatment": "Add hydrogen peroxide, improve aeration.",
+          "prevention": "Maintain nutrient temps below 24C, ensure oxygenation.",
+          "adjustment": "Increase air stone capacity."
+        }
+      ]
+    },
+    {
+      "id": "ginger",
+      "name": "Ginger",
+      "altName": "Luya",
+      "system": "Ebb and Flow",
+      "icon": "nutrition",
+      "image": "/assets/crops/ginger_crop.png",
+      "recommendedSystems": [
+        "Ebb and Flow",
+        "Drip",
+        "Aeroponic"
+      ],
+      "harvestCycle": "240-300 days",
+      "yieldPerPlant": "500-1000g",
+      "localPrice": "150-250/kg",
+      "ph": {
+        "min": 5.5,
+        "max": 6.5
+      },
+      "ec": {
+        "min": 2.0,
+        "max": 2.5,
+        "unit": "mS/cm"
+      },
+      "ecSeedling": {
+        "min": 1.0,
+        "max": 1.2
+      },
+      "sunlight": "Partial shade",
+      "temperature": {
+        "min": 22,
+        "max": 30,
+        "unit": "C"
+      },
+      "humidity": "70-90%",
+      "germination": {
+        "method": "Plant in rockwool or starter plug.",
+        "needsLight": false,
+        "daysToSprout": "5-10 days",
+        "tempRange": "22-30C"
+      },
+      "growthNotes": "Requires loose media like coco coir/perlite. Very long growing cycle but high value.",
+      "pests": [
+        "Aphids",
+        "Spider Mites"
+      ],
+      "suitability": "Well-suited for Ebb and Flow setups.",
+      "propagation": "seed",
+      "avoidNotes": null,
+      "lifecycle": [
+        {
+          "stage": "Seed Preparation",
+          "duration": "Day 0",
+          "steps": [
+            "Soak seeds if necessary.",
+            "Place in rockwool cubes.",
+            "Maintain moisture and appropriate temperature."
+          ]
+        },
+        {
+          "stage": "Germination",
+          "duration": "Days 1-10",
+          "steps": [
+            "Keep warm.",
+            "Maintain high humidity.",
+            "Provide light once sprouted."
+          ]
+        },
+        {
+          "stage": "Seedling",
+          "duration": "Days 10-21",
+          "steps": [
+            "Introduce dilute nutrients.",
+            "Provide adequate lighting.",
+            "Prepare for transplant."
+          ]
+        },
+        {
+          "stage": "Vegetative Growth",
+          "duration": "Days 21-40",
+          "steps": [
+            "Transplant to main system.",
+            "Increase nutrient strength to target EC.",
+            "Monitor pH and EC daily."
+          ]
+        },
+        {
+          "stage": "Harvest",
+          "duration": "Variable",
+          "steps": [
+            "Harvest when mature.",
+            "Handle gently to avoid bruising.",
+            "Store properly."
+          ]
+        }
+      ],
+      "harvestAndStorage": {
+        "harvestMethod": "Cut with clean shears or harvest whole plant.",
+        "postHarvest": "Wash gently and cool.",
+        "storage": "Store in cool, humid environment.",
+        "shelfLife": "5-14 days depending on crop.",
+        "tips": "Harvest early morning for best crispness."
+      },
+      "risks": [
+        {
+          "risk": "Root Rot",
+          "severity": "high",
+          "symptoms": "Wilting, brown slimy roots.",
+          "treatment": "Add hydrogen peroxide, improve aeration.",
+          "prevention": "Maintain nutrient temps below 24C, ensure oxygenation.",
+          "adjustment": "Increase air stone capacity."
+        }
+      ]
+    }
+  ],
+  "aeroponic": [
+    {
+      "id": "strawberries",
+      "name": "Strawberries",
+      "altName": "Fresa",
+      "system": "Aeroponic",
+      "icon": "nutrition",
+      "image": "/assets/crops/strawberries_crop.png",
+      "recommendedSystems": [
+        "Aeroponic",
+        "NFT",
+        "Drip"
+      ],
+      "harvestCycle": "60-90 days",
+      "yieldPerPlant": "0.5-1 kg/yr",
+      "localPrice": "400-800/kg",
+      "ph": {
+        "min": 5.5,
+        "max": 6.0
+      },
+      "ec": {
+        "min": 1.2,
+        "max": 1.5,
+        "unit": "mS/cm"
+      },
+      "ecSeedling": {
+        "min": 0.6,
+        "max": 0.8
+      },
+      "sunlight": "6-8 hours full sun",
+      "temperature": {
+        "min": 15,
+        "max": 25,
+        "unit": "C"
+      },
+      "humidity": "60-70%",
+      "germination": {
+        "method": "Plant in rockwool or starter plug.",
+        "needsLight": false,
+        "daysToSprout": "5-10 days",
+        "tempRange": "15-25C"
+      },
+      "growthNotes": "Excellent for aeroponics or vertical towers. Sensitive to high EC. Crown must stay dry.",
+      "pests": [
+        "Aphids",
+        "Spider Mites"
+      ],
+      "suitability": "Well-suited for Aeroponic setups.",
+      "propagation": "seed",
+      "avoidNotes": null,
+      "lifecycle": [
+        {
+          "stage": "Seed Preparation",
+          "duration": "Day 0",
+          "steps": [
+            "Soak seeds if necessary.",
+            "Place in rockwool cubes.",
+            "Maintain moisture and appropriate temperature."
+          ]
+        },
+        {
+          "stage": "Germination",
+          "duration": "Days 1-10",
+          "steps": [
+            "Keep warm.",
+            "Maintain high humidity.",
+            "Provide light once sprouted."
+          ]
+        },
+        {
+          "stage": "Seedling",
+          "duration": "Days 10-21",
+          "steps": [
+            "Introduce dilute nutrients.",
+            "Provide adequate lighting.",
+            "Prepare for transplant."
+          ]
+        },
+        {
+          "stage": "Vegetative Growth",
+          "duration": "Days 21-40",
+          "steps": [
+            "Transplant to main system.",
+            "Increase nutrient strength to target EC.",
+            "Monitor pH and EC daily."
+          ]
+        },
+        {
+          "stage": "Harvest",
+          "duration": "Variable",
+          "steps": [
+            "Harvest when mature.",
+            "Handle gently to avoid bruising.",
+            "Store properly."
+          ]
+        }
+      ],
+      "harvestAndStorage": {
+        "harvestMethod": "Cut with clean shears or harvest whole plant.",
+        "postHarvest": "Wash gently and cool.",
+        "storage": "Store in cool, humid environment.",
+        "shelfLife": "5-14 days depending on crop.",
+        "tips": "Harvest early morning for best crispness."
+      },
+      "risks": [
+        {
+          "risk": "Root Rot",
+          "severity": "high",
+          "symptoms": "Wilting, brown slimy roots.",
+          "treatment": "Add hydrogen peroxide, improve aeration.",
+          "prevention": "Maintain nutrient temps below 24C, ensure oxygenation.",
+          "adjustment": "Increase air stone capacity."
+        }
+      ]
+    },
+    {
+      "id": "potatoes",
+      "name": "Potatoes",
+      "altName": "Patatas",
+      "system": "Aeroponic",
+      "icon": "nutrition",
+      "image": "/assets/crops/potatoes_crop.png",
+      "recommendedSystems": [
+        "Aeroponic",
+        "Ebb and Flow"
+      ],
+      "harvestCycle": "90-120 days",
+      "yieldPerPlant": "1-2 kg",
+      "localPrice": "60-100/kg",
+      "ph": {
+        "min": 5.0,
+        "max": 6.0
+      },
+      "ec": {
+        "min": 2.0,
+        "max": 2.5,
+        "unit": "mS/cm"
+      },
+      "ecSeedling": {
+        "min": 1.0,
+        "max": 1.2
+      },
+      "sunlight": "8 hours full sun",
+      "temperature": {
+        "min": 15,
+        "max": 22,
+        "unit": "C"
+      },
+      "humidity": "50-70%",
+      "germination": {
+        "method": "Plant in rockwool or starter plug.",
+        "needsLight": false,
+        "daysToSprout": "5-10 days",
+        "tempRange": "15-22C"
+      },
+      "growthNotes": "Aeroponics allows for continuous harvest of 'seed' or baby potatoes without killing the plant.",
+      "pests": [
+        "Aphids",
+        "Spider Mites"
+      ],
+      "suitability": "Well-suited for Aeroponic setups.",
+      "propagation": "seed",
+      "avoidNotes": null,
+      "lifecycle": [
+        {
+          "stage": "Seed Preparation",
+          "duration": "Day 0",
+          "steps": [
+            "Soak seeds if necessary.",
+            "Place in rockwool cubes.",
+            "Maintain moisture and appropriate temperature."
+          ]
+        },
+        {
+          "stage": "Germination",
+          "duration": "Days 1-10",
+          "steps": [
+            "Keep warm.",
+            "Maintain high humidity.",
+            "Provide light once sprouted."
+          ]
+        },
+        {
+          "stage": "Seedling",
+          "duration": "Days 10-21",
+          "steps": [
+            "Introduce dilute nutrients.",
+            "Provide adequate lighting.",
+            "Prepare for transplant."
+          ]
+        },
+        {
+          "stage": "Vegetative Growth",
+          "duration": "Days 21-40",
+          "steps": [
+            "Transplant to main system.",
+            "Increase nutrient strength to target EC.",
+            "Monitor pH and EC daily."
+          ]
+        },
+        {
+          "stage": "Harvest",
+          "duration": "Variable",
+          "steps": [
+            "Harvest when mature.",
+            "Handle gently to avoid bruising.",
+            "Store properly."
+          ]
+        }
+      ],
+      "harvestAndStorage": {
+        "harvestMethod": "Cut with clean shears or harvest whole plant.",
+        "postHarvest": "Wash gently and cool.",
+        "storage": "Store in cool, humid environment.",
+        "shelfLife": "5-14 days depending on crop.",
+        "tips": "Harvest early morning for best crispness."
+      },
+      "risks": [
+        {
+          "risk": "Root Rot",
+          "severity": "high",
+          "symptoms": "Wilting, brown slimy roots.",
+          "treatment": "Add hydrogen peroxide, improve aeration.",
+          "prevention": "Maintain nutrient temps below 24C, ensure oxygenation.",
+          "adjustment": "Increase air stone capacity."
+        }
+      ]
+    }
+  ],
+  "dwc": [
+    {
+      "id": "cabbage",
+      "name": "Cabbage",
+      "altName": "Repolyo",
+      "system": "DWC",
+      "icon": "leaf",
+      "image": "/assets/crops/cabbage_crop.png",
+      "recommendedSystems": [
+        "DWC",
+        "Ebb and Flow"
+      ],
+      "harvestCycle": "70-100 days",
+      "yieldPerPlant": "1-2 kg",
+      "localPrice": "60-100/kg",
+      "ph": {
+        "min": 6.0,
+        "max": 6.5
+      },
+      "ec": {
+        "min": 2.5,
+        "max": 3.0,
+        "unit": "mS/cm"
+      },
+      "ecSeedling": {
+        "min": 1.25,
+        "max": 1.45
+      },
+      "sunlight": "6 hours full sun",
+      "temperature": {
+        "min": 15,
+        "max": 24,
+        "unit": "C"
+      },
+      "humidity": "60-80%",
+      "germination": {
+        "method": "Plant in rockwool or starter plug.",
+        "needsLight": true,
+        "daysToSprout": "5-10 days",
+        "tempRange": "15-24C"
+      },
+      "growthNotes": "Requires significant space. Heavy feeder.",
+      "pests": [
+        "Aphids",
+        "Spider Mites"
+      ],
+      "suitability": "Well-suited for DWC setups.",
+      "propagation": "seed",
+      "avoidNotes": null,
+      "lifecycle": [
+        {
+          "stage": "Seed Preparation",
+          "duration": "Day 0",
+          "steps": [
+            "Soak seeds if necessary.",
+            "Place in rockwool cubes.",
+            "Maintain moisture and appropriate temperature."
+          ]
+        },
+        {
+          "stage": "Germination",
+          "duration": "Days 1-10",
+          "steps": [
+            "Keep warm.",
+            "Maintain high humidity.",
+            "Provide light once sprouted."
+          ]
+        },
+        {
+          "stage": "Seedling",
+          "duration": "Days 10-21",
+          "steps": [
+            "Introduce dilute nutrients.",
+            "Provide adequate lighting.",
+            "Prepare for transplant."
+          ]
+        },
+        {
+          "stage": "Vegetative Growth",
+          "duration": "Days 21-40",
+          "steps": [
+            "Transplant to main system.",
+            "Increase nutrient strength to target EC.",
+            "Monitor pH and EC daily."
+          ]
+        },
+        {
+          "stage": "Harvest",
+          "duration": "Variable",
+          "steps": [
+            "Harvest when mature.",
+            "Handle gently to avoid bruising.",
+            "Store properly."
+          ]
+        }
+      ],
+      "harvestAndStorage": {
+        "harvestMethod": "Cut with clean shears or harvest whole plant.",
+        "postHarvest": "Wash gently and cool.",
+        "storage": "Store in cool, humid environment.",
+        "shelfLife": "5-14 days depending on crop.",
+        "tips": "Harvest early morning for best crispness."
+      },
+      "risks": [
+        {
+          "risk": "Root Rot",
+          "severity": "high",
+          "symptoms": "Wilting, brown slimy roots.",
+          "treatment": "Add hydrogen peroxide, improve aeration.",
+          "prevention": "Maintain nutrient temps below 24C, ensure oxygenation.",
+          "adjustment": "Increase air stone capacity."
+        }
+      ]
+    },
+    {
+      "id": "broccoli",
+      "name": "Broccoli",
+      "altName": "Brokoli",
+      "system": "DWC",
+      "icon": "nutrition",
+      "image": "/assets/crops/broccoli_crop.png",
+      "recommendedSystems": [
+        "DWC",
+        "Ebb and Flow"
+      ],
+      "harvestCycle": "70-90 days",
+      "yieldPerPlant": "300-600g",
+      "localPrice": "150-250/kg",
+      "ph": {
+        "min": 6.0,
+        "max": 6.8
+      },
+      "ec": {
+        "min": 2.8,
+        "max": 3.5,
+        "unit": "mS/cm"
+      },
+      "ecSeedling": {
+        "min": 1.4,
+        "max": 1.5999999999999999
+      },
+      "sunlight": "6 hours full sun",
+      "temperature": {
+        "min": 15,
+        "max": 22,
+        "unit": "C"
+      },
+      "humidity": "50-70%",
+      "germination": {
+        "method": "Plant in rockwool or starter plug.",
+        "needsLight": false,
+        "daysToSprout": "5-10 days",
+        "tempRange": "15-22C"
+      },
+      "growthNotes": "Cool weather crop. High nutrient requirement for tight head formation.",
+      "pests": [
+        "Aphids",
+        "Spider Mites"
+      ],
+      "suitability": "Well-suited for DWC setups.",
+      "propagation": "seed",
+      "avoidNotes": null,
+      "lifecycle": [
+        {
+          "stage": "Seed Preparation",
+          "duration": "Day 0",
+          "steps": [
+            "Soak seeds if necessary.",
+            "Place in rockwool cubes.",
+            "Maintain moisture and appropriate temperature."
+          ]
+        },
+        {
+          "stage": "Germination",
+          "duration": "Days 1-10",
+          "steps": [
+            "Keep warm.",
+            "Maintain high humidity.",
+            "Provide light once sprouted."
+          ]
+        },
+        {
+          "stage": "Seedling",
+          "duration": "Days 10-21",
+          "steps": [
+            "Introduce dilute nutrients.",
+            "Provide adequate lighting.",
+            "Prepare for transplant."
+          ]
+        },
+        {
+          "stage": "Vegetative Growth",
+          "duration": "Days 21-40",
+          "steps": [
+            "Transplant to main system.",
+            "Increase nutrient strength to target EC.",
+            "Monitor pH and EC daily."
+          ]
+        },
+        {
+          "stage": "Harvest",
+          "duration": "Variable",
+          "steps": [
+            "Harvest when mature.",
+            "Handle gently to avoid bruising.",
+            "Store properly."
+          ]
+        }
+      ],
+      "harvestAndStorage": {
+        "harvestMethod": "Cut with clean shears or harvest whole plant.",
+        "postHarvest": "Wash gently and cool.",
+        "storage": "Store in cool, humid environment.",
+        "shelfLife": "5-14 days depending on crop.",
+        "tips": "Harvest early morning for best crispness."
+      },
+      "risks": [
+        {
+          "risk": "Root Rot",
+          "severity": "high",
+          "symptoms": "Wilting, brown slimy roots.",
+          "treatment": "Add hydrogen peroxide, improve aeration.",
+          "prevention": "Maintain nutrient temps below 24C, ensure oxygenation.",
+          "adjustment": "Increase air stone capacity."
+        }
+      ]
+    },
+    {
+      "id": "cauliflower",
+      "name": "Cauliflower",
+      "altName": "Koliplor",
+      "system": "DWC",
+      "icon": "nutrition",
+      "image": "/assets/crops/cauliflower_crop.png",
+      "recommendedSystems": [
+        "DWC",
+        "Ebb and Flow"
+      ],
+      "harvestCycle": "70-90 days",
+      "yieldPerPlant": "400-800g",
+      "localPrice": "150-250/kg",
+      "ph": {
+        "min": 6.0,
+        "max": 6.8
+      },
+      "ec": {
+        "min": 2.5,
+        "max": 3.0,
+        "unit": "mS/cm"
+      },
+      "ecSeedling": {
+        "min": 1.25,
+        "max": 1.45
+      },
+      "sunlight": "6 hours full sun",
+      "temperature": {
+        "min": 15,
+        "max": 22,
+        "unit": "C"
+      },
+      "humidity": "50-70%",
+      "germination": {
+        "method": "Plant in rockwool or starter plug.",
+        "needsLight": false,
+        "daysToSprout": "5-10 days",
+        "tempRange": "15-22C"
+      },
+      "growthNotes": "Requires tying outer leaves over head (blanching) to keep it white.",
+      "pests": [
+        "Aphids",
+        "Spider Mites"
+      ],
+      "suitability": "Well-suited for DWC setups.",
+      "propagation": "seed",
+      "avoidNotes": null,
+      "lifecycle": [
+        {
+          "stage": "Seed Preparation",
+          "duration": "Day 0",
+          "steps": [
+            "Soak seeds if necessary.",
+            "Place in rockwool cubes.",
+            "Maintain moisture and appropriate temperature."
+          ]
+        },
+        {
+          "stage": "Germination",
+          "duration": "Days 1-10",
+          "steps": [
+            "Keep warm.",
+            "Maintain high humidity.",
+            "Provide light once sprouted."
+          ]
+        },
+        {
+          "stage": "Seedling",
+          "duration": "Days 10-21",
+          "steps": [
+            "Introduce dilute nutrients.",
+            "Provide adequate lighting.",
+            "Prepare for transplant."
+          ]
+        },
+        {
+          "stage": "Vegetative Growth",
+          "duration": "Days 21-40",
+          "steps": [
+            "Transplant to main system.",
+            "Increase nutrient strength to target EC.",
+            "Monitor pH and EC daily."
+          ]
+        },
+        {
+          "stage": "Harvest",
+          "duration": "Variable",
+          "steps": [
+            "Harvest when mature.",
+            "Handle gently to avoid bruising.",
+            "Store properly."
+          ]
+        }
+      ],
+      "harvestAndStorage": {
+        "harvestMethod": "Cut with clean shears or harvest whole plant.",
+        "postHarvest": "Wash gently and cool.",
+        "storage": "Store in cool, humid environment.",
+        "shelfLife": "5-14 days depending on crop.",
+        "tips": "Harvest early morning for best crispness."
+      },
+      "risks": [
+        {
+          "risk": "Root Rot",
+          "severity": "high",
+          "symptoms": "Wilting, brown slimy roots.",
+          "treatment": "Add hydrogen peroxide, improve aeration.",
+          "prevention": "Maintain nutrient temps below 24C, ensure oxygenation.",
+          "adjustment": "Increase air stone capacity."
+        }
+      ]
+    }
+  ]
+}

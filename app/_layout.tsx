@@ -15,6 +15,8 @@ export default function RootLayout() {
         <Stack.Screen name="(tabs)" options={{ headerShown: false }} />
         <Stack.Screen name="crop/[id]" options={{ title: 'Crop Details', presentation: 'card' }} />
         <Stack.Screen name="sop/[id]" options={{ title: 'Procedure', presentation: 'card' }} />
+        <Stack.Screen name="setup/new" options={{ title: 'New Setup', presentation: 'modal' }} />
+        <Stack.Screen name="setup/edit" options={{ title: 'Edit Setup', presentation: 'modal' }} />
         <Stack.Screen name="setup/[id]" options={{ title: 'Setup Details', presentation: 'card' }} />
         <Stack.Screen name="procedures" options={{ title: 'SOPs', presentation: 'card' }} />
         <Stack.Screen name="troubleshoot" options={{ title: 'Troubleshooting', presentation: 'card' }} />

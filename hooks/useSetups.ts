@@ -32,3 +32,23 @@ export function useSetup(id: string) {
     refetch,
   };
 }
+
+export function useSetupMutations() {
+  const createSetup = async (data: Omit<Setup, 'id'>) => {
+    return setupsApi.create(data);
+  };
+
+  const updateSetup = async (id: string, data: Partial<Setup>) => {
+    return setupsApi.update(id, data);
+  };
+
+  const archiveSetup = async (id: string) => {
+    return setupsApi.archive(id);
+  };
+
+  return {
+    createSetup,
+    updateSetup,
+    archiveSetup,
+  };
+}
