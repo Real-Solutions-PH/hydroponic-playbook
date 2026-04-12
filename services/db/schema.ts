@@ -84,5 +84,8 @@ export async function createSchema(db: SQLite.SQLiteDatabase): Promise<void> {
       key TEXT PRIMARY KEY,
       value TEXT NOT NULL
     );
+
+    CREATE INDEX IF NOT EXISTS idx_plant_batches_setupId ON plant_batches(setupId);
+    CREATE INDEX IF NOT EXISTS idx_daily_tasks_setupId ON daily_tasks(setupId);
   `);
 }

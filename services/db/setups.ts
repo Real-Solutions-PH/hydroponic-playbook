@@ -27,7 +27,7 @@ export const setupsDb = {
   getActive: async (): Promise<Setup[]> => {
     const db = await getDb();
     const rows = await db.getAllAsync<Record<string, unknown>>(
-      "SELECT * FROM setups WHERE status = 'active' ORDER BY startDate DESC"
+      'SELECT * FROM setups WHERE status = ? ORDER BY startDate DESC', 'active'
     );
     return rows.map(rowToSetup);
   },
@@ -40,7 +40,7 @@ export const setupsDb = {
 
   create: async (data: Omit<Setup, 'id'>): Promise<Setup> => {
     const db = await getDb();
-    const id = `setup-${Date.now()}`;
+    const id = crypto.randomUUID();
     await db.runAsync(
       `INSERT INTO setups (id, name, type, capacity, location, startDate, waterVolume, notes, status, activePlants, imageUrl)
        VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`,

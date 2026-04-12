@@ -12,7 +12,7 @@ function rowToProfile(row: Record<string, unknown>): UserProfile {
     setupCount: row.setupCount as number,
     activeCrops: row.activeCrops as number,
     memberSince: row.memberSince as string,
-    preferences: JSON.parse(row.preferences as string),
+    preferences: (() => { try { return JSON.parse(row.preferences as string); } catch { return {}; } })(),
   };
 }
 
@@ -29,10 +29,10 @@ export const userDb = {
     const existing = await userDb.getProfile();
     const updated = { ...existing, ...data };
     await db.runAsync(
-      `UPDATE user_profile SET name=?, farmName=?, location=?, email=?, avatarUrl=?, setupCount=?, activeCrops=?, preferences=? WHERE id=?`,
+      `UPDATE user_profile SET name=?, farmName=?, location=?, email=?, avatarUrl=?, setupCount=?, activeCrops=?, memberSince=?, preferences=? WHERE id=?`,
       updated.name, updated.farmName, updated.location, updated.email,
       updated.avatarUrl ?? null, updated.setupCount, updated.activeCrops,
-      JSON.stringify(updated.preferences), updated.id
+      updated.memberSince, JSON.stringify(updated.preferences), updated.id
     );
     return updated;
   },

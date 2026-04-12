@@ -11,7 +11,7 @@ function rowToNotification(row: Record<string, unknown>): AppNotification {
     read: (row.read as number) === 1,
     actionRoute: (row.actionRoute as string | null) ?? undefined,
     actionParams: row.actionParams
-      ? JSON.parse(row.actionParams as string)
+      ? (() => { try { return JSON.parse(row.actionParams as string); } catch { return undefined; } })()
       : undefined,
   };
 }

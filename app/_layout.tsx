@@ -1,16 +1,33 @@
 import '../global.css';
-import { useEffect } from 'react';
+import { useEffect, useState } from 'react';
+import { ActivityIndicator, View } from 'react-native';
 import { Stack } from 'expo-router';
 import { StatusBar } from 'expo-status-bar';
 import { STORAGE_MODE } from '../config/env';
 import { initDatabase } from '../services/db';
 
 export default function RootLayout() {
+  const [dbReady, setDbReady] = useState(STORAGE_MODE !== 'sqlite');
+
   useEffect(() => {
     if (STORAGE_MODE === 'sqlite') {
-      initDatabase().catch(console.error);
+      initDatabase()
+        .then(() => setDbReady(true))
+        .catch((e) => {
+          // TODO: integrate with error reporting layer
+          console.error('DB init failed:', e);
+          setDbReady(true);
+        });
     }
   }, []);
+
+  if (!dbReady) {
+    return (
+      <View style={{ flex: 1, justifyContent: 'center', alignItems: 'center', backgroundColor: '#000' }}>
+        <ActivityIndicator size="large" color="#fff" />
+      </View>
+    );
+  }
 
   return (
     <>

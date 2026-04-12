@@ -28,7 +28,7 @@ export const plantBatchesDb = {
   getActive: async (): Promise<PlantBatch[]> => {
     const db = await getDb();
     const rows = await db.getAllAsync<Record<string, unknown>>(
-      "SELECT * FROM plant_batches WHERE status = 'active' ORDER BY plantingDate DESC"
+      'SELECT * FROM plant_batches WHERE status = ? ORDER BY plantingDate DESC', 'active'
     );
     return rows.map(rowToBatch);
   },
@@ -50,7 +50,7 @@ export const plantBatchesDb = {
 
   create: async (data: Omit<PlantBatch, 'id'>): Promise<PlantBatch> => {
     const db = await getDb();
-    const id = `batch-${Date.now()}`;
+    const id = crypto.randomUUID();
     await db.runAsync(
       `INSERT INTO plant_batches (id, cropId, cropName, setupId, setupName, quantity, plantingDate, expectedHarvestDate, growthStage, status, notes, daysToHarvest)
        VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`,

@@ -47,7 +47,7 @@ export const inventoryDb = {
 
   create: async (data: Omit<InventoryItem, 'id'>): Promise<InventoryItem> => {
     const db = await getDb();
-    const id = `inv-${Date.now()}`;
+    const id = crypto.randomUUID();
     const isLowStock = data.currentQuantity <= data.minimumStock;
     await db.runAsync(
       `INSERT INTO inventory_items (id, name, category, currentQuantity, unit, minimumStock, lastRestocked, isLowStock, notes)
