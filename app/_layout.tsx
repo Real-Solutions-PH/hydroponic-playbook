@@ -1,8 +1,17 @@
 import '../global.css';
+import { useEffect } from 'react';
 import { Stack } from 'expo-router';
 import { StatusBar } from 'expo-status-bar';
+import { STORAGE_MODE } from '../config/env';
+import { initDatabase } from '../services/db';
 
 export default function RootLayout() {
+  useEffect(() => {
+    if (STORAGE_MODE === 'sqlite') {
+      initDatabase().catch(console.error);
+    }
+  }, []);
+
   return (
     <>
       <StatusBar style="light" />

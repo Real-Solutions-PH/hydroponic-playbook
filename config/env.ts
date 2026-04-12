@@ -1,10 +1,12 @@
 /**
- * Environment configuration.
- * Set DEV_MODE to true to use local JSON data files.
- * Set DEV_MODE to false to fetch from the API server.
+ * Storage mode configuration.
+ * - 'sqlite'     → persists data on device using expo-sqlite (recommended for mobile)
+ * - 'local-json' → reads from bundled JSON files (in-memory only, resets on reload)
+ * - 'api'        → fetches from remote API server
  */
+export type StorageMode = 'sqlite' | 'local-json' | 'api';
 
-export const DEV_MODE = true;
+export const STORAGE_MODE: StorageMode = 'sqlite';
 
 export const API_BASE_URL = 'https://api.hydromanager.app/v1';
 
