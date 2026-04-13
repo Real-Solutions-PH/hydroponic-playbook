@@ -10,3 +10,5 @@ export { checklistApi } from './checklist';
 export { troubleshootingApi } from './troubleshooting';
 export { sopsApi } from './sops';
 export { quickReferenceApi } from './quickReference';
+export { seedBatchesApi } from './seedBatches';
+export { seedTasksApi } from './seedTasks';

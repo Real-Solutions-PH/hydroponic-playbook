@@ -87,5 +87,32 @@ export async function createSchema(db: SQLite.SQLiteDatabase): Promise<void> {
 
     CREATE INDEX IF NOT EXISTS idx_plant_batches_setupId ON plant_batches(setupId);
     CREATE INDEX IF NOT EXISTS idx_daily_tasks_setupId ON daily_tasks(setupId);
+
+    CREATE TABLE IF NOT EXISTS seed_batches (
+      id TEXT PRIMARY KEY,
+      cropId TEXT NOT NULL,
+      cropName TEXT NOT NULL,
+      quantity INTEGER NOT NULL,
+      seedingDate TEXT NOT NULL,
+      expectedHarvestDate TEXT NOT NULL,
+      status TEXT NOT NULL DEFAULT 'germinating',
+      notes TEXT NOT NULL DEFAULT ''
+    );
+
+    CREATE TABLE IF NOT EXISTS seed_tasks (
+      id TEXT PRIMARY KEY,
+      seedBatchId TEXT NOT NULL,
+      seedBatchName TEXT NOT NULL,
+      cropId TEXT NOT NULL,
+      task TEXT NOT NULL,
+      taskType TEXT NOT NULL,
+      dueDate TEXT NOT NULL,
+      status TEXT NOT NULL DEFAULT 'pending',
+      estimatedMinutes INTEGER NOT NULL DEFAULT 15,
+      FOREIGN KEY (seedBatchId) REFERENCES seed_batches(id) ON DELETE CASCADE
+    );
+
+    CREATE INDEX IF NOT EXISTS idx_seed_tasks_seedBatchId ON seed_tasks(seedBatchId);
+    CREATE INDEX IF NOT EXISTS idx_seed_tasks_dueDate ON seed_tasks(dueDate);
   `);
 }

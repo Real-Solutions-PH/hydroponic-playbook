@@ -49,6 +49,8 @@ export default function RootLayout() {
         <Stack.Screen name="reference" options={{ title: 'Quick Reference', presentation: 'card' }} />
         <Stack.Screen name="notifications" options={{ title: 'Notifications', presentation: 'card' }} />
         <Stack.Screen name="profile" options={{ title: 'Profile', presentation: 'card' }} />
+        <Stack.Screen name="seed/new" options={{ title: 'New Seed Batch', presentation: 'modal' }} />
+        <Stack.Screen name="seed/[id]" options={{ title: 'Seed Batch', presentation: 'card' }} />
       </Stack>
     </>
   );

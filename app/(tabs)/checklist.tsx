@@ -6,7 +6,8 @@ import { GradientBackground } from '../../components/GradientBackground';
 import { SystemBadge } from '../../components/Badge';
 import { useDailyTasks } from '../../hooks/useDailyTasks';
 import { useChecklist } from '../../hooks/useChecklist';
-import type { ChecklistItem, ChecklistData, DailyTask } from '../../types/data';
+import { useSeedTasks } from '../../hooks/useSeedTasks';
+import type { ChecklistItem, ChecklistData, DailyTask, SeedTask } from '../../types/data';
 
 const CHECKLIST_SECTIONS: { key: keyof ChecklistData; title: string; icon: keyof typeof Ionicons.glyphMap; color: string }[] = [
   { key: 'daily', title: 'Daily (Every Morning)', icon: 'sunny', color: Colors.warning },
@@ -16,7 +17,44 @@ const CHECKLIST_SECTIONS: { key: keyof ChecklistData; title: string; icon: keyof
   { key: 'monthly', title: 'Monthly', icon: 'analytics', color: Colors.dutchBucket },
 ];
 
-type TabMode = 'setup-tasks' | 'maintenance';
+type TabMode = 'setup-tasks' | 'maintenance' | 'seed-milestones';
+
+const TASK_TYPE_COLORS: Record<string, string> = {
+  'transplant': Colors.warning,
+  'move-to-sunlight': '#FFF176',
+  'harvest-ready': Colors.success,
+};
+const TASK_TYPE_LABELS: Record<string, string> = {
+  'transplant': 'Transplant',
+  'move-to-sunlight': 'Move to Sunlight',
+  'harvest-ready': 'Harvest Ready',
+};
+
+function SeedTaskItem({ task, onToggle }: { task: SeedTask; onToggle: () => void }) {
+  const isDone = task.status === 'done';
+  const today = new Date().toISOString().split('T')[0];
+  const overdue = task.dueDate < today && !isDone;
+  const taskColor = TASK_TYPE_COLORS[task.taskType] ?? Colors.textMuted;
+  const dueFormatted = new Date(task.dueDate).toLocaleDateString('en-PH', { month: 'short', day: 'numeric' });
+
+  return (
+    <Pressable onPress={onToggle} style={[styles.checkRow, overdue && styles.overdueRow]}>
+      <Ionicons name={isDone ? 'checkbox' : 'square-outline'} size={22} color={isDone ? Colors.primaryLight : Colors.textMuted} style={styles.checkbox} />
+      <View style={styles.checkContent}>
+        <Text style={[styles.checkText, isDone && styles.checkedText]}>{task.task}</Text>
+        <View style={styles.checkMeta}>
+          <View style={[styles.categoryChip, { backgroundColor: taskColor + '26' }]}>
+            <Text style={[styles.categoryChipText, { color: taskColor }]}>{TASK_TYPE_LABELS[task.taskType] ?? task.taskType}</Text>
+          </View>
+          <Text style={[styles.timeText, overdue && { color: Colors.error }]}>
+            {overdue ? 'Overdue · ' : 'Due: '}{dueFormatted}
+          </Text>
+          <Text style={styles.timeText}>{task.estimatedMinutes}m</Text>
+        </View>
+      </View>
+    </Pressable>
+  );
+}
 
 function CheckItem({ item, checked, onToggle }: { item: ChecklistItem; checked: boolean; onToggle: () => void }) {
   return (
@@ -56,6 +94,7 @@ export default function ChecklistScreen() {
   const [expandedSections, setExpandedSections] = useState<Record<string, boolean>>({ daily: true });
   const { checklist, checked, toggle: toggleChecklist, resetAll: resetChecklist, totalItems, totalChecked } = useChecklist();
   const { tasks, bySetup, completedCount, totalCount, completionRate, toggleTask, resetAll: resetTasks } = useDailyTasks();
+  const { tasks: seedTasks, byBatch, completedCount: seedDone, totalCount: seedTotal, completionRate: seedRate, toggleTask: toggleSeedTask } = useSeedTasks();
 
   const toggleSection = useCallback((key: string) => {
     setExpandedSections((prev) => ({ ...prev, [key]: !prev[key] }));
@@ -64,14 +103,17 @@ export default function ChecklistScreen() {
   return (
     <GradientBackground>
       {/* Mode Toggle */}
-      <View style={styles.modeToggle}>
+      <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={styles.modeToggle}>
         <Pressable onPress={() => setMode('setup-tasks')} style={[styles.modeBtn, mode === 'setup-tasks' && styles.modeBtnActive]}>
           <Text style={[styles.modeBtnText, mode === 'setup-tasks' && styles.modeBtnTextActive]}>Setup Tasks</Text>
         </Pressable>
         <Pressable onPress={() => setMode('maintenance')} style={[styles.modeBtn, mode === 'maintenance' && styles.modeBtnActive]}>
           <Text style={[styles.modeBtnText, mode === 'maintenance' && styles.modeBtnTextActive]}>Maintenance</Text>
         </Pressable>
-      </View>
+        <Pressable onPress={() => setMode('seed-milestones')} style={[styles.modeBtn, mode === 'seed-milestones' && styles.modeBtnActive]}>
+          <Text style={[styles.modeBtnText, mode === 'seed-milestones' && styles.modeBtnTextActive]}>Seed Milestones</Text>
+        </Pressable>
+      </ScrollView>
 
       <ScrollView style={styles.scrollView} showsVerticalScrollIndicator={false}>
         {mode === 'setup-tasks' ? (
@@ -115,7 +157,7 @@ export default function ChecklistScreen() {
               );
             })}
           </>
-        ) : (
+        ) : mode === 'maintenance' ? (
           <>
             {/* Maintenance Checklist Progress */}
             <View style={styles.progressBar}>
@@ -155,7 +197,50 @@ export default function ChecklistScreen() {
               );
             })}
           </>
-        )}
+        ) : mode === 'seed-milestones' ? (
+          <>
+            <View style={styles.progressBar}>
+              <View style={styles.progressHeader}>
+                <Text style={styles.progressText}>{seedDone} / {seedTotal} milestones done today</Text>
+              </View>
+              <View style={styles.progressTrack}>
+                <View style={[styles.progressFill, { width: `${seedRate}%` }]} />
+              </View>
+            </View>
+
+            {seedTotal === 0 ? (
+              <View style={styles.emptyContainer}>
+                <Ionicons name="nutrition-outline" size={44} color={Colors.textMuted} />
+                <Text style={styles.emptyTitle}>No milestones due today</Text>
+                <Text style={styles.emptyText}>Future seed milestones will appear here on their due date.</Text>
+              </View>
+            ) : (
+              Object.entries(byBatch).map(([batchId, batchTasks]) => {
+                const batchName = batchTasks[0]?.seedBatchName ?? batchId;
+                const doneCnt = batchTasks.filter((t) => t.status === 'done').length;
+                const isExpanded = expandedSections[batchId] !== false;
+
+                return (
+                  <View key={batchId} style={styles.section}>
+                    <Pressable onPress={() => toggleSection(batchId)} style={styles.sectionHeader}>
+                      <View style={[styles.sectionIcon, { backgroundColor: Colors.success + '26' }]}>
+                        <Ionicons name="nutrition" size={18} color={Colors.success} />
+                      </View>
+                      <View style={styles.sectionTitleArea}>
+                        <Text style={styles.sectionTitle}>{batchName}</Text>
+                        <Text style={styles.sectionCount}>{doneCnt}/{batchTasks.length} done</Text>
+                      </View>
+                      <Ionicons name={isExpanded ? 'chevron-up' : 'chevron-down'} size={20} color={Colors.textMuted} />
+                    </Pressable>
+                    {isExpanded && batchTasks.map((task) => (
+                      <SeedTaskItem key={task.id} task={task} onToggle={() => toggleSeedTask(task.id)} />
+                    ))}
+                  </View>
+                );
+              })
+            )}
+          </>
+        ) : null}
 
         <View style={{ height: Spacing.xxxl }} />
       </ScrollView>
@@ -168,19 +253,25 @@ const styles = StyleSheet.create({
 
   modeToggle: {
     flexDirection: 'row',
-    marginHorizontal: Spacing.md,
-    marginTop: Spacing.md,
-    marginBottom: Spacing.xs,
-    backgroundColor: 'rgba(255, 255, 255, 0.06)',
-    borderRadius: BorderRadius.full,
-    padding: 3,
-    borderWidth: 1,
-    borderColor: 'rgba(255, 255, 255, 0.12)',
+    paddingHorizontal: Spacing.md,
+    paddingTop: Spacing.md,
+    paddingBottom: Spacing.xs,
+    gap: Spacing.xs,
   },
-  modeBtn: { flex: 1, paddingVertical: Spacing.xs, alignItems: 'center', borderRadius: BorderRadius.full },
-  modeBtnActive: { backgroundColor: Colors.primary },
+  modeBtn: {
+    paddingVertical: Spacing.xs, paddingHorizontal: Spacing.md, alignItems: 'center',
+    borderRadius: BorderRadius.full, backgroundColor: 'rgba(255,255,255,0.06)',
+    borderWidth: 1, borderColor: 'rgba(255,255,255,0.12)',
+  },
+  modeBtnActive: { backgroundColor: Colors.primary, borderColor: Colors.primary },
   modeBtnText: { fontSize: FontSize.sm, fontWeight: '600', color: Colors.textMuted },
   modeBtnTextActive: { color: '#fff' },
+
+  overdueRow: { borderLeftWidth: 3, borderLeftColor: Colors.error, paddingLeft: Spacing.xs },
+
+  emptyContainer: { alignItems: 'center', paddingTop: Spacing.xxxl, gap: Spacing.sm, paddingHorizontal: Spacing.xl },
+  emptyTitle: { fontSize: FontSize.lg, fontWeight: '600', color: Colors.textSecondary },
+  emptyText: { fontSize: FontSize.sm, color: Colors.textMuted, textAlign: 'center' },
 
   progressBar: {
     backgroundColor: 'rgba(255, 255, 255, 0.06)', margin: Spacing.md, padding: Spacing.md,

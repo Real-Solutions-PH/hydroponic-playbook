@@ -8,7 +8,7 @@ import tasksJson from '../../data/dailyTasks.json';
 import notificationsJson from '../../data/notifications.json';
 import userJson from '../../data/user.json';
 
-const SEED_VERSION = '1';
+const SEED_VERSION = '2';
 
 export async function seedDatabase(db: SQLite.SQLiteDatabase): Promise<void> {
   const row = await db.getFirstAsync<{ value: string }>(

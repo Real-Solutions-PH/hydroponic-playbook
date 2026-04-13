@@ -281,6 +281,35 @@ export interface UserProfile {
   };
 }
 
+// ─── Seed Tracking Types ───
+
+export type SeedBatchStatus = 'germinating' | 'transplanted' | 'failed';
+
+export interface SeedBatch {
+  id: string;
+  cropId: string;
+  cropName: string;
+  quantity: number;
+  seedingDate: string;
+  expectedHarvestDate: string;
+  status: SeedBatchStatus;
+  notes: string;
+}
+
+export type SeedTaskType = 'transplant' | 'move-to-sunlight' | 'harvest-ready';
+
+export interface SeedTask {
+  id: string;
+  seedBatchId: string;
+  seedBatchName: string;
+  cropId: string;
+  task: string;
+  taskType: SeedTaskType;
+  dueDate: string;
+  status: TaskStatus;
+  estimatedMinutes: number;
+}
+
 // ─── Dashboard Types ───
 
 export interface DashboardStats {
