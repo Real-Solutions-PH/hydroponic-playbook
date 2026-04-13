@@ -4,14 +4,14 @@ import { ActivityIndicator, View } from 'react-native';
 import { Stack } from 'expo-router';
 import { StatusBar } from 'expo-status-bar';
 import { STORAGE_MODE } from '../config/env';
-import { initDatabase } from '../services/db';
 
 export default function RootLayout() {
   const [dbReady, setDbReady] = useState(STORAGE_MODE !== 'sqlite');
 
   useEffect(() => {
     if (STORAGE_MODE === 'sqlite') {
-      initDatabase()
+      import('../services/db')
+        .then(({ initDatabase }) => initDatabase())
         .then(() => setDbReady(true))
         .catch((e) => {
           // TODO: integrate with error reporting layer

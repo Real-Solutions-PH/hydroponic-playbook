@@ -1,3 +1,5 @@
+import { Platform } from 'react-native';
+
 /**
  * Storage mode configuration.
  * - 'sqlite'     → persists data on device using expo-sqlite (recommended for mobile)
@@ -6,7 +8,7 @@
  */
 export type StorageMode = 'sqlite' | 'local-json' | 'api';
 
-export const STORAGE_MODE: StorageMode = 'sqlite';
+export const STORAGE_MODE: StorageMode = Platform.OS === 'web' ? 'local-json' : 'sqlite';
 
 export const API_BASE_URL = 'https://api.hydromanager.app/v1';
 
