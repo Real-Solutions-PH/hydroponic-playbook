@@ -2,6 +2,11 @@
   "expo": {
     "name": "HydroGuide",
     "slug": "hydroponic-playbook",
+    "extra": {
+      "eas": {
+        "projectId": "06e9f6fb-e635-4c91-8509-eaf2cc21af7a"
+      }
+    },
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
@@ -21,7 +26,8 @@
         "foregroundImage": "./assets/adaptive-icon.png",
         "backgroundColor": "#2D7D46"
       },
-      "edgeToEdgeEnabled": true
+      "edgeToEdgeEnabled": true,
+      "package": "com.realsolutions.hydroponicplaybook"
     },
     "web": {
       "favicon": "./assets/favicon.png",
